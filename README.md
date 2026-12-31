@@ -1,10 +1,10 @@
 # Discover for Qualia
 
-[![Discover for Qualia. Compare experiments in Qualia.](Discover-Cover.png)](https://e16163.github.io/Discover/Discover-Review.mp4?v=workspace)
+[![Discover for Qualia. Find the searches your update made worse.](Discover-Cover.png)](https://e16163.github.io/Discover/Discover-Review.mp4?v=explained)
 
-[Open the interactive demo](https://e16163.github.io/Discover/) · [Watch the 30-second walkthrough](https://e16163.github.io/Discover/Discover-Review.mp4?v=workspace) · [Read the report](https://e16163.github.io/Discover/dashboard.html)
+[Open the interactive demo](https://e16163.github.io/Discover/) · [Watch the 30-second walkthrough](https://e16163.github.io/Discover/Discover-Review.mp4?v=explained) · [Read the report](https://e16163.github.io/Discover/dashboard.html)
 
-Discover shows which searches a proposed fix rescues and which ones it breaks. Choose **See what changed**, then **Lost** to inspect the regressions. Switch methods to compare all three approaches.
+A search update can improve the average while burying papers people used to find. Discover compares each search before and after the change. In this run, a relevant paper entered the top five for 37 searches and fell out for three. The video illustrates the comparison. In the interactive demo, choose **See what changed**, then **Lost** to inspect the regressions. Switch methods to compare all three approaches.
 
 The workspace replays a saved SciFact experiment. It reads the individual ranks from `example/result.json` and checks the totals against `example/night.json`. The conversation is illustrative. To run it locally, serve this directory with `python3 -m http.server 8000` and open http://localhost:8000.
 
