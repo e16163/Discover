@@ -9,11 +9,12 @@ night = json.loads((root / "example/night.json").read_text())
 result = json.loads((root / "example/result.json").read_text())
 
 class Discover(unittest.TestCase):
-    def test_dashboard_matches_a_fresh_build(self):
-        self.assertEqual((root / "dashboard.html").read_text(encoding="utf-8"), mp.make(night))
+    def test_committed_pages_match_a_fresh_build(self):
+        for name in ("index.html", "dashboard.html"):
+            self.assertEqual((root / name).read_text(encoding="utf-8"), mp.make(night), name)
 
     def test_workspace_assets_and_featured_claim(self):
-        page = (root / "index.html").read_text(encoding="utf-8")
+        page = (root / "inspect.html").read_text(encoding="utf-8")
         for name in ("workspace.js", "workspace.css"):
             self.assertIn(name, page)
             self.assertTrue((root / name).is_file())

@@ -1,14 +1,10 @@
 # Discover for Qualia
 
-[![Discover for Qualia. New papers become experiments while you sleep.](Discover-Cover.png)](https://e16163.github.io/Discover/Discover-Review.mp4?v=overnight)
+Wake up to progress on your research.
 
-[Open the interactive demo](https://e16163.github.io/Discover/) · [Watch the 30-second walkthrough](https://e16163.github.io/Discover/Discover-Review.mp4?v=overnight) · [Read the report](https://e16163.github.io/Discover/dashboard.html)
+While you sleep, Discover finds new papers that might fix what your project is stuck on. It tests up to three of them and shows you what worked in the morning.
 
-Give Qualia a research problem before bed. Discover looks for recent papers, selects up to three ideas worth testing on your project, and writes a morning report with the evidence for each one.
-
-[Walk through one night](https://e16163.github.io/Discover/) or [inspect the individual searches](https://e16163.github.io/Discover/inspect.html). The demo replays an experiment run outside Qualia. The video illustrates the intended workflow. No live jobs run on this site.
-
-The comparison workspace replays a saved SciFact experiment. It reads the individual ranks from `example/result.json` and checks the totals against `example/night.json`. The conversation is illustrative. To run it locally, serve this directory with `python3 -m http.server 8000` and open http://localhost:8000.
+[See a real morning](https://e16163.github.io/Discover/) · [Look through the individual searches](https://e16163.github.io/Discover/inspect.html)
 
 ## Use it
 
