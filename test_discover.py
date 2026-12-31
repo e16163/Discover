@@ -1,17 +1,17 @@
 """Run with: python -m unittest"""
-import copy, importlib.util, json, unittest
+import copy, importlib.util, json, subprocess, sys, tempfile, unittest
 from pathlib import Path
 
 root = Path(__file__).parent
 spec = importlib.util.spec_from_file_location("make_page", root / "skills/discover/make_page.py")
 mp = importlib.util.module_from_spec(spec); spec.loader.exec_module(mp)
-night = json.loads((root / "example/night.json").read_text())
+night = json.loads((root / "example/discover/nights/2026-12-31.json").read_text())
 result = json.loads((root / "example/result.json").read_text())
 
 class Discover(unittest.TestCase):
     def test_committed_pages_match_a_fresh_build(self):
         for name in ("index.html", "dashboard.html"):
-            self.assertEqual((root / name).read_text(encoding="utf-8"), mp.make(night), name)
+            self.assertEqual((root / name).read_text(encoding="utf-8"), mp.make([night], project="example"), name)
 
     def test_workspace_assets_and_featured_claim(self):
         page = (root / "inspect.html").read_text(encoding="utf-8")
@@ -42,19 +42,34 @@ class Discover(unittest.TestCase):
     def test_bad_numbers_and_links_are_refused(self):
         for key, value in (("after", 9999), ("idea", "x" * 25), ("paper", {"title": "x", "url": "javascript:alert(1)"})):
             bad = copy.deepcopy(night); bad["results"][0][key] = value
-            with self.assertRaises(AssertionError): mp.make(bad)
+            with self.assertRaises(AssertionError): mp.make([bad])
 
     def test_paper_text_cannot_become_markup(self):
         for key, value in (("title", "<script>alert(1)</script>"), ("apply", '"><script>alert(1)</script>')):
             bad = copy.deepcopy(night); bad["results"][0][key] = value
-            self.assertNotIn("<script>alert(1)", mp.make(bad))
+            self.assertNotIn("<script>alert(1)", mp.make([bad]))
 
     def test_report_reads_without_scripts(self):
-        body = mp.make(night).split("<script>")[0]
+        body = mp.make([night], project="example").split("<script>")[0]
         for text in (night["headline"], "341", night["results"][2]["title"]): self.assertIn(text, body)
 
+    def test_page_keeps_skipped_papers_and_earlier_nights(self):
+        old = copy.deepcopy(night); old["headline"] = "An older headline"
+        page = mp.make([old, night], [{"title": "Skipped one", "url": "javascript:x", "status": "rejected", "reason": "Too slow"}, {"title": "Tested one", "status": "tested"}])
+        for text in ("An older headline", "Skipped one", "Too slow"): self.assertIn(text, page)
+        self.assertNotIn("Tested one", page); self.assertNotIn("javascript:x", page)
+        self.assertIn("What are you stuck on?", mp.make([]))
+
+    def test_second_run_of_the_day_shows_first(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp) / "project/discover"; (folder / "nights").mkdir(parents=True)
+            for name, headline in (("2026-12-31", "Morning run"), ("2026-12-31-2", "Evening run")):
+                (folder / f"nights/{name}.json").write_text(json.dumps({**night, "headline": headline}), encoding="utf-8")
+            subprocess.run([sys.executable, root / "skills/discover/make_page.py", folder], check=True)
+            self.assertIn("<h1>Evening run</h1>", (folder / "dashboard.html").read_text(encoding="utf-8"))
+
     def test_page_needs_nothing_from_the_network(self):
-        page = mp.make(night)
+        page = mp.make([night], project="example")
         self.assertIn('name="qualia-dashboard" content="1"', page)
         self.assertNotIn(".woff2)", page); self.assertNotIn("src=", page)
 

@@ -8,11 +8,12 @@ While you sleep, Discover finds new papers that might fix what your project is s
 
 ## Use it
 
-1. In Qualia, ask: "Copy the skills/discover folder from https://github.com/e16163/Discover into this workspace. Then create a personal skill named discover from its SKILL.md."
-2. In your project, type `/discover`.
-3. To run it nightly, ask Qualia to make a daily routine that follows the discover skill. Schedules need Qualia Cloud. On a local workspace, press **Run now**.
+1. In Qualia, ask: "Copy the skills/discover folder from https://github.com/e16163/Discover into this workspace. Create a personal skill named discover from its SKILL.md. Then make a routine called Discover that follows it on my project, with dashboard.html as its output."
+2. Click **discover** in the sidebar to open the Discover page.
+3. Type what you're stuck on and press **Find and test fixes**. Leave it running. The page shows what worked, and **Try this fix** puts an agent on the winner.
+4. To run it every night, add a daily schedule to the routine. Schedules need Qualia Cloud.
 
-Each run writes one `dashboard.html`, which you open from Files. The [skill](skills/discover/SKILL.md) is the whole procedure, and you can read or edit it.
+The page keeps the papers it skipped, with the reason for each, and your earlier results. The [skill](skills/discover/SKILL.md) is the whole procedure, and you can read or edit it.
 
 ## How it avoids fooling you
 
@@ -53,7 +54,8 @@ The scripts run the models on an Apple GPU. Change `mps` to `cuda` or `cpu` else
 - SPECTER3 and CRVE were both developed partly on SciFact's standard test questions. The example avoids those questions, but the papers being searched are the same.
 - Merging the two searches follows SciRet, which used a different model.
 - One night on one dataset doesn't show how often Discover will find something useful.
-- Inside Qualia, the page's button adds the winning fix to your Ideas. Anywhere else, it copies the request.
+- The page's buttons start agents inside Qualia. Anywhere else, they copy the request.
+- Qualia doesn't let add-ons create their own sidebar tab. Discover appears there as a routine.
 
 Run the tests with `python -m unittest`.
 

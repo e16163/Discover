@@ -21,8 +21,9 @@ h2 { font-size: 24px; line-height: 30px; letter-spacing: -.02em; margin-bottom: 
 p { max-width: 66ch; }
 a { color: var(--link, var(--blue)); text-decoration: none; }
 a:hover { text-decoration: underline; }
-.date, dt { font-size: 11px; line-height: 16px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted-foreground, var(--muted-text)); }
-.date { font-weight: 500; }
+.label, dt { font-size: 11px; line-height: 16px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted-foreground, var(--muted-text)); }
+.label { font-weight: 500; }
+.label::after { content: attr(data-now); }
 section { border-top: 1px solid var(--border, var(--line)); margin-top: 40px; padding-top: 32px; }
 dl { display: flex; margin: 24px 0; }
 dl div { flex: 1; padding-left: 16px; border-left: 1px solid var(--border, var(--line)); }
@@ -31,49 +32,84 @@ dd { margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; font-varia
 .quiet { color: var(--muted-foreground, var(--muted-text)); font-size: 14px; line-height: 22px; margin-top: 8px; }
 button { height: 28px; padding: 0 8px; margin-top: 24px; border: 0; border-radius: 6px; background: var(--primary, var(--button)); color: var(--primary-foreground, var(--on-button)); font: 500 14px/20px Inter, system-ui, sans-serif; cursor: pointer; }
 button:disabled { opacity: .6; cursor: default; }
-button:focus-visible, a:focus-visible { outline: 2px solid var(--link, var(--blue)); outline-offset: 2px; }
-textarea { display: block; width: 100%; height: 120px; margin-top: 12px; padding: 8px; border: 1px solid var(--border, var(--line)); border-radius: 6px; background: transparent; color: inherit; font: 14px/20px Inter, system-ui, sans-serif; }
+button:focus-visible, a:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 2px solid var(--link, var(--blue)); outline-offset: 2px; }
+textarea { display: block; width: 100%; margin-top: 12px; padding: 8px 12px; border: 1px solid var(--border, var(--line)); border-radius: 6px; background: transparent; color: inherit; font: 15px/24px Inter, system-ui, sans-serif; resize: vertical; }
+section > button { margin-top: 16px; }
+[role=status]:empty { display: none; }
+[role=status] button { height: auto; margin: 0 0 0 6px; padding: 0; background: none; color: var(--link, var(--blue)); font: inherit; }
+summary { cursor: pointer; padding: 6px 0; }
+ul { margin: 4px 0 16px; padding: 0; list-style: none; color: var(--muted-foreground, var(--muted-text)); font-size: 14px; line-height: 22px; }
+li { max-width: 72ch; padding: 6px 0; }
 @media (max-width: 560px) { main { padding-top: 32px; } h1 { font-size: 30px; line-height: 36px; } dl { flex-wrap: wrap; row-gap: 16px; } dl div { flex: 0 0 50%; } dl div:nth-child(odd) { padding-left: 0; border: 0; } }
 </style>
 </head>
 <body>
-<main>{}</main>
+<main></main>
 <script>
-// The report is plain HTML so it can be read before Qualia is allowed to run this script. Only the button needs it.
-for (const button of document.querySelectorAll("button")) {
-  const { idea, apply } = button.dataset;
+// The page is plain HTML, so it can be read before Qualia lets this script run. Only the buttons need it.
+const problem = document.getElementById("problem");
+const buttons = [...document.querySelectorAll("button[data-idea]")];
+const asks = new Map(buttons.map((button) => [button, button.id === "start" ? startRequest : () => button.dataset.ask]));
+let app;
+
+function startRequest() {
+  const words = problem.value.trim() || "Pick the biggest failure you can count.";
+  return "Follow the discover skill on the project folder " + document.getElementById("start").dataset.project + ". If that skill isn't installed, follow skills/discover/SKILL.md.\n\nWhat I'm stuck on, in my words: " + words + "\n\nWork from start to finish without asking me questions. When the page is rebuilt, mark this idea completed.";
+}
+
+function say(button, text, label, act) {
   const status = button.nextElementSibling;
-  let inQualia = false;
-  window.qualia?.ready.then(() => {
-    inQualia = window.qualia.viewer.canWrite;
-    if (inQualia) button.textContent = "Add to Ideas";
-  });
+  status.textContent = text;
+  if (!label) return;
+  const link = status.appendChild(document.createElement("button"));
+  link.textContent = label;
+  link.onclick = act;
+}
+
+function update(ideas) {
+  for (const button of buttons) {
+    const idea = ideas.filter((i) => i.title === button.dataset.idea).sort((a, b) => a.createdAt < b.createdAt ? 1 : -1)[0];
+    if (!idea) continue;
+    const isRun = button.id === "start", watch = () => app.open({ agent: idea.agent.id });
+    const busy = !["completed", "failed"].includes(idea.status);
+    button.disabled = busy;
+    if (isRun) document.querySelector(".label").dataset.now = busy ? " · Working now" : "";
+    if (busy && idea.activity?.needsInput) say(button, "It has a question for you.", "Answer", watch);
+    else if (busy) say(button, isRun ? "Discover is working. You can leave. This page updates when it's done." : "An agent is working on this.", idea.agent && "Watch", watch);
+    else if (idea.status === "failed") say(button, "The last try stopped early" + (idea.resultSummary ? ": " + idea.resultSummary : "."), idea.agent && "See why", watch);
+    else if (!isRun) say(button, "Done" + (idea.resultSummary ? ": " + idea.resultSummary : "."), idea.agent && "See what changed", watch);
+    else say(button, "");
+  }
+}
+
+for (const button of buttons) {
   button.onclick = async () => {
-    if (inQualia) {
+    const text = asks.get(button)();
+    if (app) {
       button.disabled = true;
       try {
-        await window.qualia.ideas.create({ title: idea, objective: apply });
-        button.textContent = "Added to Ideas";
-        status.textContent = "";
+        await app.ideas.create({ title: button.dataset.idea, objective: text });
+        say(button, "Starting.");
       } catch (error) {
         button.disabled = false;
-        status.textContent = "Qualia couldn't add it: " + error.message;
+        say(button, "Qualia couldn't start it: " + error.message);
       }
       return;
     }
     try {
-      await navigator.clipboard.writeText(apply);
-      button.textContent = "Copied. Paste it into Qualia chat";
+      await navigator.clipboard.writeText(text);
+      say(button, "Copied. Paste it into Qualia chat.");
     } catch {
-      if (status.querySelector("textarea")) return;
-      const area = status.appendChild(document.createElement("textarea"));
-      area.readOnly = true;
-      area.value = apply;
-      area.setAttribute("aria-label", "Request to paste into Qualia chat");
-      area.select();
+      say(button, "Copy this into Qualia chat: " + text);
     }
   };
 }
+
+window.qualia?.ready.then(() => {
+  if (!window.qualia.viewer.canWrite) return;
+  app = window.qualia;
+  app.ideas.subscribe(update);
+});
 </script>
 </body>
 </html>

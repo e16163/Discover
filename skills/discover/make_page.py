@@ -1,4 +1,6 @@
-"""Turn night.json into one self-contained dashboard. Usage: python make_page.py night.json dashboard.html"""
+"""Build the Discover page. Usage: python make_page.py PROJECT/discover [more places to write it]
+
+Reads nights/*.json (oldest first by name) and history.json from that folder and writes dashboard.html there."""
 import base64, json, sys
 from html import escape as e
 from pathlib import Path
@@ -14,23 +16,46 @@ def check(night):
         assert r["paper"]["url"].startswith("https://"), f"{name}: the paper needs an https link"
         if r.get("apply"): assert 0 < len(r["idea"]) <= 24 and "\n" not in r["idea"] and len(r["apply"]) <= 16000, f"{name}: Qualia allows 24 characters for an idea title and 16,000 for its text"
 
+def link(paper):
+    url = paper.get("url") or ""
+    return f'<a href="{e(url)}" target="_blank" rel="noopener">{e(paper["title"])}</a>' if url.startswith("https://") else e(paper["title"])
+
 def section(r):
     stats = "".join(f"<div><dt>{k.title()}</dt><dd>{int(r[k])}</dd></div>" for k in ("before", "after", "fixed", "broke"))
     example = f"<p>{e(r['example'])}</p>" if r.get("example") else ""
-    button = f"""<button data-idea="{e(r['idea'])}" data-apply="{e(r['apply'])}">Copy request for Qualia</button><div class="quiet" role="status"></div>""" if r.get("apply") else ""
-    paper = f"""<a href="{e(r['paper']['url'])}" target="_blank" rel="noopener">{e(r['paper']['title'])}</a>"""
-    return f"""<section><h2>{e(r['title'])}</h2><p>{e(r['summary'])}</p><dl>{stats}</dl>{example}<p class="quiet">{e(r['verdict'])} Paper: {paper}</p>{button}</section>\n"""
+    button = f"""<button data-idea="{e(r['idea'])}" data-ask="{e(r['apply'])}">Try this fix</button><p class="quiet" role="status"></p>""" if r.get("apply") else ""
+    return f"""<section><h2>{e(r['title'])}</h2><p>{e(r['summary'])}</p><dl>{stats}</dl>{example}<p class="quiet">{e(r['verdict'])} Paper: {link(r['paper'])}</p>{button}</section>\n"""
 
-def make(night):
-    check(night)
+def make(nights, papers=(), project="this project"):
+    for night in nights: check(night)
     here = Path(__file__).parent
     page = (here / "page.html").read_text(encoding="utf-8")
     for font in ("inter", "newsreader"):
         data = base64.b64encode((here / f"{font}.woff2").read_bytes()).decode()
         page = page.replace(f"url({font}.woff2)", f"url(data:font/woff2;base64,{data})")
-    notes = "".join(f'<p class="quiet">{e(n)}</p>' for n in night["notes"])
-    body = f"""<p class="date">Discover · {e(night['date'])}</p><h1>{e(night['headline'])}</h1><p>{e(night['stuck'])}</p>\n""" + "".join(map(section, night["results"])) + f"<section>{notes}</section>"
-    return page.replace("<main>{}</main>", f"<main>{body}</main>")
+    last = nights[-1] if nights else None
+    if last:
+        body = f"""<p class="label">Discover · {e(last['date'])}</p><h1>{e(last['headline'])}</h1><p>{e(last['stuck'])}</p>\n""" + "".join(map(section, last["results"]))
+        ask = "What should it work on next?"
+    else:
+        body, ask = '<p class="label">Discover</p><h1>Wake up to progress on your research</h1><p>Discover finds new papers that might fix what your project is stuck on, tests them, and shows you what worked.</p>\n', "What are you stuck on?"
+    body += f"""<section><h2><label for="problem">{ask}</label></h2><textarea id="problem" rows="3" placeholder="My search misses papers that use different words for the same thing">{e((last or {}).get("problem", ""))}</textarea><button id="start" data-idea="Discover run" data-project="{e(project)}">Find and test fixes</button><p class="quiet" role="status"></p></section>\n"""
+    skipped = [p for p in papers if p.get("status") != "tested"]
+    more = ""
+    if skipped:
+        rows = "".join(f"<li>{link(p)}<br>{e(p.get('reason', ''))}</li>" for p in reversed(skipped))
+        more += f"<details><summary>Papers it read and skipped ({len(skipped)})</summary><ul>{rows}</ul></details>"
+    if len(nights) > 1:
+        rows = "".join(f"<li>{e(n['headline'])}<br>{e(n['date'])}</li>" for n in reversed(nights[:-1]))
+        more += f"<details><summary>Earlier results ({len(nights) - 1})</summary><ul>{rows}</ul></details>"
+    if last and last["notes"]:
+        more += "<details><summary>How this was tested</summary><ul>" + "".join(f"<li>{e(n)}</li>" for n in last["notes"]) + "</ul></details>"
+    return page.replace("<main></main>", f"<main>{body}{more and f'<section>{more}</section>'}</main>")
 
 if __name__ == "__main__":
-    Path(sys.argv[2]).write_text(make(json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))), encoding="utf-8")
+    folder = Path(sys.argv[1])
+    history = folder / "history.json"
+    nights = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(folder.glob("nights/*.json"), key=lambda p: p.stem)]
+    papers = json.loads(history.read_text(encoding="utf-8"))["papers"] if history.exists() else []
+    page = make(nights, papers, folder.parent.as_posix())
+    for place in [folder / "dashboard.html", *map(Path, sys.argv[2:])]: place.write_text(page, encoding="utf-8")

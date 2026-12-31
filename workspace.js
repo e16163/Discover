@@ -175,7 +175,7 @@ function workspace(data, night) {
 async function loadRun() {
   if (window.savedRun) return window.savedRun;
   return Promise.all(
-    ["result", "night"].map(async (name) => {
+    ["result", "discover/nights/2026-12-31"].map(async (name) => {
       const response = await fetch("./example/" + name + ".json");
       if (!response.ok) throw Error("Could not load " + name);
       return response.json();
