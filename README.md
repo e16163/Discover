@@ -4,16 +4,22 @@ Wake up to progress on your research.
 
 While you sleep, Discover finds new papers that might fix what your project is stuck on. It tests up to three of them and shows you what worked in the morning.
 
-[Watch the 30-second demo](https://e16163.github.io/Discover/Discover-Review.mp4?v=routes) · [Open Discover](https://e16163.github.io/Discover/?v=routes) · [Inspect the searches](https://e16163.github.io/Discover/inspect.html)
+[Watch the 30-second demo](https://e16163.github.io/Discover/Discover-Review.mp4?v=cities) · [Open Discover](https://e16163.github.io/Discover/?v=cities) · [Inspect the searches](https://e16163.github.io/Discover/inspect.html)
 
-The video replays the traveling salesman problem with two classic papers. Run `python3 routes.py` to reproduce all four routes and verify the optimum independently. The three alternatives use the same 14 cities from TSPLIB. This historical illustration was run locally. The actual nightly skill looks for recent papers and uses held-out examples, as shown in the SciFact report. The public page copies prompts for your workspace. It does not run experiments in the browser.
+The video replays the traveling salesman problem with two classic papers. Run `python3 routes.py` to reproduce all four routes and verify the optimum independently. The three alternatives use the same 14 U.S. city centers with rounded great-circle distances. This historical illustration was run locally. The actual nightly skill looks for recent papers and uses held-out examples, as shown in the SciFact report. The public page copies prompts for your workspace. It does not run experiments in the browser.
+
+## Three ideas each morning
+
+[The nightly runner](skills/discover/daily.py) collects recent arXiv papers and filters past sources. The Qualia agent reads the methods, selects up to three distinct approaches and writes project-specific experiments. The runner then checks for repeated methods and missing test cases, compares each method with the original and builds the morning report. Only a statistically supported winner gets a button to try it. If there are fewer than three usable ideas, report fewer.
+
+The runner needs a Qualia agent or a researcher to implement the experiments. It cannot turn arbitrary papers into code on its own. See [the protocol and file formats](skills/discover/SKILL.md).
 
 ## Use it
 
-1. In Qualia, ask: "Copy the skills/discover folder from https://github.com/e16163/Discover into this workspace. Create a personal skill named discover from its SKILL.md. Then make a routine called Discover that follows it on my project, with dashboard.html as its output."
+1. In Qualia, ask: "Copy the entire skills/discover folder including daily.py and the fonts from https://github.com/e16163/Discover into this workspace. Create a personal skill named discover from its SKILL.md. Then make a routine called Discover that follows it on my project, with dashboard.html as its output. On Qualia Cloud, schedule it for 6 AM daily in my time zone."
 2. Click **discover** in the sidebar to open the Discover page.
 3. Type what you're stuck on and press **Find and test fixes**. Leave it running. The page shows what worked, and **Try this fix** puts an agent on the winner.
-4. To run it every night, add a daily schedule to the routine. Schedules need Qualia Cloud.
+4. Confirm the daily time in Qualia Cloud. On a local workspace use **Run now**.
 
 The page keeps the papers it skipped, with the reason for each, and your earlier results. The [skill](skills/discover/SKILL.md) is the whole procedure, and you can read or edit it.
 
