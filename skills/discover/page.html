@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="qualia-dashboard" content="1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discover</title>
+<style>
+@font-face { font-family: Inter; src: url(inter.woff2) format("woff2"); font-weight: 100 900; }
+@font-face { font-family: Newsreader; src: url(newsreader.woff2) format("woff2"); font-weight: 500; }
+:root { color-scheme: light dark; --bg: #fff; --text: #212529; --muted: #717178; --line: #dededf; --link: #0062eb; --button: #1c2024; --on-button: #fff; }
+@media (prefers-color-scheme: dark) { :root { --bg: #141418; --text: #ececef; --muted: #a1a1a8; --line: #2a2a32; --link: #4d94ff; --button: #ececef; --on-button: #141418; } }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--bg); color: var(--text); font: 15px/26px Inter, system-ui, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
+h1, h2 { font-family: Newsreader, Georgia, serif; font-weight: 500; text-wrap: balance; }
+h1 { font-size: 40px; line-height: 45px; letter-spacing: -.02em; margin: 8px 0 16px; }
+h2 { font-size: 24px; line-height: 30px; letter-spacing: -.02em; margin-bottom: 8px; }
+p { max-width: 66ch; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.date, dt { font-size: 11px; line-height: 16px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.date { font-weight: 500; }
+section { border-top: 1px solid var(--line); margin-top: 40px; padding-top: 32px; }
+dl { display: flex; margin: 24px 0; }
+dl div { flex: 1; padding-left: 16px; border-left: 1px solid var(--line); }
+dl div:first-child { padding-left: 0; border: 0; }
+dd { margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.quiet { color: var(--muted); font-size: 14px; line-height: 22px; margin-top: 8px; }
+button { height: 28px; padding: 0 8px; margin-top: 24px; border: 0; border-radius: 6px; background: var(--button); color: var(--on-button); font: 500 14px/20px Inter, system-ui, sans-serif; cursor: pointer; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+textarea { display: block; width: 100%; height: 120px; margin-top: 12px; padding: 8px; border: 1px solid var(--line); border-radius: 6px; background: transparent; color: inherit; font: 14px/20px Inter, system-ui, sans-serif; }
+@media (max-width: 560px) { main { padding-top: 32px; } h1 { font-size: 30px; line-height: 36px; } dl { flex-wrap: wrap; row-gap: 16px; } dl div { flex: 0 0 50%; } dl div:nth-child(odd) { padding-left: 0; border: 0; } }
+</style>
+</head>
+<body>
+<main></main>
+<script type="application/json" id="night">{}</script>
+<script>
+const night = JSON.parse(document.getElementById("night").textContent);
+const main = document.querySelector("main");
+function add(parent, tag, text, cls) {
+  const node = document.createElement(tag);
+  if (text != null) node.textContent = text;
+  if (cls) node.className = cls;
+  return parent.appendChild(node);
+}
+add(main, "p", "Discover · " + night.date, "date");
+add(main, "h1", night.headline);
+add(main, "p", night.stuck);
+for (const r of night.results) {
+  const box = add(main, "section");
+  add(box, "h2", r.title);
+  add(box, "p", r.summary);
+  const stats = add(box, "dl");
+  for (const [label, value] of [["Before", r.before], ["After", r.after], ["Fixed", r.fixed], ["Broke", r.broke]]) {
+    const cell = add(stats, "div");
+    add(cell, "dt", label);
+    add(cell, "dd", value);
+  }
+  if (r.example) add(box, "p", r.example);
+  const source = add(box, "p", r.verdict + " Paper: ", "quiet");
+  const link = add(source, "a", r.paper.title);
+  link.href = r.paper.url;
+  link.target = "_blank";
+  link.rel = "noopener";
+  if (r.apply) {
+    const button = add(box, "button", "Copy request for Qualia");
+    button.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(r.apply);
+        button.textContent = "Copied. Paste it into Qualia chat";
+      } catch {
+        if (box.querySelector("textarea")) return;
+        const area = add(box, "textarea");
+        area.readOnly = true;
+        area.value = r.apply;
+        area.setAttribute("aria-label", "Request to paste into Qualia chat");
+        area.select();
+      }
+    };
+  }
+}
+const foot = add(main, "section");
+for (const line of night.notes) add(foot, "p", line, "quiet");
+</script>
+</body>
+</html>

@@ -1,0 +1,3656 @@
+{
+ "questions": 403,
+ "before": 307,
+ "fixes": {
+  "crve": {
+   "after": 321,
+   "fixed": 17,
+   "broke": 3,
+   "p": 0.0025768280029296875,
+   "worked": true
+  },
+  "specter3": {
+   "after": 339,
+   "fixed": 46,
+   "broke": 14,
+   "p": 4.223704562267977e-05,
+   "worked": true
+  },
+  "merged": {
+   "after": 341,
+   "fixed": 37,
+   "broke": 3,
+   "p": 1.946500560734421e-08,
+   "worked": true
+  }
+ },
+ "rows": [
+  {
+   "id": "1000",
+   "claim": "Pyridostatin stabilizes the G - quadruplex in the telomeric region.",
+   "paper": "Targeting BRCA1 and BRCA2 Deficiencies with G-Quadruplex-Interacting Compounds",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1001",
+   "claim": "R2D2 stops miRNA production by increasing the selectivity of Dcr2 for long dsRNA.",
+   "paper": "Phosphate and R2D2 restrict the substrate specificity of Dicer-2, an ATP-driven ribonuclease.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1003",
+   "claim": "RAD52 is involved in break-induced DNA replication (BIR).",
+   "paper": "Mammalian RAD52 Functions in Break-Induced Replication Repair of Collapsed DNA Replication Forks",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1004",
+   "claim": "RANK-RANKL pathway signalling has no known association with development of Aire-expressing medullary thymic epithelial cells.",
+   "paper": "RANK signals from CD4+3\u2212 inducer cells regulate development of Aire-expressing epithelial cells in the thymic medulla",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1005",
+   "claim": "RANK-RANKL pathway signalling is linked to development of Aire-expressing medullary thymic epithelial cells.",
+   "paper": "RANK signals from CD4+3\u2212 inducer cells regulate development of Aire-expressing epithelial cells in the thymic medulla",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1009",
+   "claim": "RUNX1 is downregulated or mutated in TLX1 T-ALL.",
+   "paper": "Reverse engineering of TLX oncogenic transcriptional networks identifies RUNX1 as tumor suppressor in T-ALL",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1018",
+   "claim": "Rapid phosphotransfer rates are correlated with histidine kinase regulator specificity.",
+   "paper": "Using Structural Information to Change the Phosphotransfer Specificity of a Two-Component Chemotaxis Signalling Complex",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 2,
+   "merged": 2
+  },
+  {
+   "id": "1023",
+   "claim": "Recognition of start codons depends on the translation initiation factor IF3.",
+   "paper": "Large-Scale Movements of IF3 and tRNA during Bacterial Translation Initiation",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1025",
+   "claim": "Reduced levels of lipolysis leads to higher P38 phosphorylation in adipose tissue.",
+   "paper": "Activation of AMPK\u03b12 in adipocytes is essential for nicotine-induced insulin resistance in vivo",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1032",
+   "claim": "Reduction of purity of cytoplasmic membranes isolated from overexpressors is indicated by stronger spots for OmpA in 2D BN-PAGE gels.",
+   "paper": "Identification of a Multicomponent Complex Required for Outer Membrane Biogenesis in Escherichia coli",
+   "bm25": 36,
+   "crve": 41,
+   "specter3": 2,
+   "merged": 4
+  },
+  {
+   "id": "1033",
+   "claim": "Reduction of purity of cytoplasmic membranes isolated from overexpressors is indicated by stronger spots for OmpF in 2D BN-PAGE gels.",
+   "paper": "Identification of a Multicomponent Complex Required for Outer Membrane Biogenesis in Escherichia coli",
+   "bm25": 36,
+   "crve": 41,
+   "specter3": 2,
+   "merged": 3
+  },
+  {
+   "id": "1034",
+   "claim": "Removal of H3K9me3 by ectopic expression of other H3K9 demethylases decreases reprogramming efficiency in SCNT experiments.",
+   "paper": "H3K9 demethylase KDM4E is an epigenetic regulator for bovine embryonic development and a defective factor for nuclear reprogramming.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 2,
+   "merged": 1
+  },
+  {
+   "id": "1035",
+   "claim": "Removal of H3K9me3 by ectopic expression of other H3K9 demethylases improves reprogramming efficiency in SCNT experiments.",
+   "paper": "H3K9 demethylase KDM4E is an epigenetic regulator for bovine embryonic development and a defective factor for nuclear reprogramming.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 2,
+   "merged": 1
+  },
+  {
+   "id": "1036",
+   "claim": "Removal of H3K9me3 improves reprogramming efficiency in human somatic cell nuclear transfer experiments.",
+   "paper": "H3K9 demethylase KDM4E is an epigenetic regulator for bovine embryonic development and a defective factor for nuclear reprogramming.",
+   "bm25": 2,
+   "crve": 2,
+   "specter3": 2,
+   "merged": 2
+  },
+  {
+   "id": "1037",
+   "claim": "Replacement of OCT4 and SOX2 genes with GATA3 has the ability to reprogram human cells.",
+   "paper": "Reprogramming of human fibroblasts to pluripotency with lineage specifiers.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1038",
+   "claim": "Replacement of OCT4 and SOX2 genes with GATA3 is not capable of reprogramming human cells.",
+   "paper": "Reprogramming of human fibroblasts to pluripotency with lineage specifiers.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "104",
+   "claim": "Allogeneic mechanical circulatory support is not as effective as autologous mechanical circulatory support for treating acute myocardial infarction.",
+   "paper": "Comparison of allogeneic vs autologous bone marrow\u2013derived mesenchymal stem cells delivered by transendocardial injection in patients with ischemic cardiomyopathy: the POSEIDON randomized trial.",
+   "bm25": 4,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1042",
+   "claim": "Repressing IL-18 has negative effects on atherosclerotic lesion composition and progression.",
+   "paper": "Expression of interleukin-18 in human atherosclerotic plaques and relation to plaque instability.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1046",
+   "claim": "Ribosomal protein (RP) expression is controlled in part by stress-activated regulators.",
+   "paper": "Exploiting the yeast stress-activated signaling network to inform on stress biology and disease signaling",
+   "bm25": 33,
+   "crve": 37,
+   "specter3": 22,
+   "merged": 18
+  },
+  {
+   "id": "1050",
+   "claim": "Risedronate increases risk of vertebral and non-vertebral fractures.",
+   "paper": "Effects of risedronate treatment on vertebral and nonvertebral fractures in women with postmenopausal osteoporosis: a randomized controlled trial. Vertebral Efficacy With Risedronate Therapy (VERT) Study Group.",
+   "bm25": 2,
+   "crve": 2,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1054",
+   "claim": "Risk of cardiovascular events can be cut by a third by using antihypertensive drug therapy among hemodialysis patients.",
+   "paper": "Cardiovascular protection with antihypertensive drugs in dialysis patients: systematic review and meta-analysis.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1055",
+   "claim": "Risk-adjusted mortality rates are similar in teaching and non-teaching hospitals.",
+   "paper": "Patient Outcomes with Teaching Versus Nonteaching Healthcare: A Systematic Review",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1065",
+   "claim": "Satellite cell dysfunction is a key factor in sarcopenia development.",
+   "paper": "Inducible depletion of satellite cells in adult, sedentary mice impairs muscle regenerative capacity without affecting sarcopenia",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1070",
+   "claim": "Self-advocacy training is effective at decreasing homelessness.",
+   "paper": "Mental health problems of homeless children and families: longitudinal study.",
+   "bm25": 6,
+   "crve": 4,
+   "specter3": 4,
+   "merged": 4
+  },
+  {
+   "id": "1081",
+   "claim": "Side effects associated with antidepressants do not represent a mortality risk to postmenopausal women.",
+   "paper": "Antidepressant use and risk of adverse outcomes in older people: population based cohort study",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1084",
+   "claim": "Side effects associated with antidepressants increases risk of stroke.",
+   "paper": "Antidepressant use and risk of adverse outcomes in older people: population based cohort study",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1085",
+   "claim": "Side effects associated with antidepressants lower risk of myocardial infarction.",
+   "paper": "Antidepressant use and risk of adverse outcomes in older people: population based cohort study",
+   "bm25": 2,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1091",
+   "claim": "Sn is present on mature DCs during inflammation in vivo.",
+   "paper": "Siglec-1 Is a Novel Dendritic Cell Receptor That Mediates HIV-1 Trans-Infection Through Recognition of Viral Membrane Gangliosides",
+   "bm25": 4,
+   "crve": 5,
+   "specter3": 31,
+   "merged": 10
+  },
+  {
+   "id": "1096",
+   "claim": "Specialized functional cell types can be derived from human pluripotent stem cells.",
+   "paper": "Complex Tissue and Disease Modeling using hiPSCs.",
+   "bm25": 37,
+   "crve": 42,
+   "specter3": 215,
+   "merged": 83
+  },
+  {
+   "id": "1098",
+   "claim": "Stacking is more stable when a purine is present in the +5 position (C1698).",
+   "paper": "Decoding Mammalian Ribosome-mRNA States by Translational GTPase Complexes",
+   "bm25": 1141,
+   "crve": 1264,
+   "specter3": 105,
+   "merged": 196
+  },
+  {
+   "id": "1101",
+   "claim": "Stiff substrates encourage mesodermal differentiation by degrading beta-catenin in an integrin-dependent manner.",
+   "paper": "Tissue Mechanics Orchestrate Wnt-Dependent Human Embryonic Stem Cell Differentiation.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1102",
+   "claim": "Stiff substrates inhibit mesodermal differentiation by degrading beta-catenin in an integrin-dependent manner.",
+   "paper": "Tissue Mechanics Orchestrate Wnt-Dependent Human Embryonic Stem Cell Differentiation.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1103",
+   "claim": "Stroke patients with prior use of direct oral anticoagulants have a higher risk of in-hospital mortality than stroke patients with prior use of warfarin.",
+   "paper": "Association of Intracerebral Hemorrhage Among Patients Taking Non\u2013Vitamin K Antagonist vs Vitamin K Antagonist Oral Anticoagulants With In-Hospital Mortality",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1109",
+   "claim": "Suboptimal nutrition is a leading cause of premature death",
+   "paper": "The state of US health, 1990-2010: burden of diseases, injuries, and risk factors.",
+   "bm25": 14,
+   "crve": 16,
+   "specter3": 10,
+   "merged": 13
+  },
+  {
+   "id": "111",
+   "claim": "Androgenetic haploid mouse embryonic stem cells (ESCs) can be derived and genetically manipulated in vitro.",
+   "paper": "Generation of Genetically Modified Mice by Oocyte Injection of Androgenetic Haploid Embryonic Stem Cells",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1111",
+   "claim": "Sudden death can occur in patients with complex ventricular arrhythmias.",
+   "paper": "Myocardial muscarinic receptor upregulation and normal response to isoproterenol in denervated hearts by familial amyloid polyneuropathy.",
+   "bm25": 5,
+   "crve": 6,
+   "specter3": 14,
+   "merged": 3
+  },
+  {
+   "id": "1112",
+   "claim": "Sudden death can occur in patients with orthostatic hypertension without cardiac conduction abnormalities.",
+   "paper": "Myocardial muscarinic receptor upregulation and normal response to isoproterenol in denervated hearts by familial amyloid polyneuropathy.",
+   "bm25": 2,
+   "crve": 3,
+   "specter3": 15,
+   "merged": 2
+  },
+  {
+   "id": "1114",
+   "claim": "Surfactin producing cells and exopolymer producing cells cooperate to generate \"Van Gogh\" bundles that have sliding abilities on specialized media.",
+   "paper": "From Cell Differentiation to Cell Collectives: Bacillus subtilis Uses Division of Labor to Migrate",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1118",
+   "claim": "Sweet taste receptors on the tongue are deactivated by between 1 and 10 mM glucose.",
+   "paper": "Detection of sweet and umami taste in the absence of taste receptor T1r3.",
+   "bm25": 3,
+   "crve": 2,
+   "specter3": 1,
+   "merged": 2
+  },
+  {
+   "id": "112",
+   "claim": "Angiotensin converting enzyme inhibitors are associated with decreased risk for functional renal insufficiency.",
+   "paper": "Renal considerations in angiotensin converting enzyme inhibitor therapy: a statement for healthcare professionals from the Council on the Kidney in Cardiovascular Disease and the Council for High Blood Pressure Research of the American Heart Association.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1127",
+   "claim": "Systemic lupus erythematosus is a risk factor for cardiovascular disease.",
+   "paper": "Development and validation of QRISK3 risk prediction algorithms to estimate future risk of cardiovascular disease: prospective cohort study",
+   "bm25": 5,
+   "crve": 4,
+   "specter3": 2,
+   "merged": 2
+  },
+  {
+   "id": "1128",
+   "claim": "T cell receptor /CD3 microdomains are required to induce the immunologic synapse.",
+   "paper": "Full activation of the T cell receptor requires both clustering and conformational changes at CD3.",
+   "bm25": 9,
+   "crve": 8,
+   "specter3": 1,
+   "merged": 3
+  },
+  {
+   "id": "1133",
+   "claim": "TMEM27 is a marker for beta cells.",
+   "paper": "Tmem27: a cleaved and shed plasma membrane protein that stimulates pancreatic beta cell proliferation.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1138",
+   "claim": "TRAP+ osteoclasts regulate mature osteoblast maintenance.",
+   "paper": "PDGF-BB secreted by preosteoclasts induces angiogenesis during coupling with osteogenesis",
+   "bm25": 2381,
+   "crve": 2486,
+   "specter3": 3,
+   "merged": 41
+  },
+  {
+   "id": "1139",
+   "claim": "Taking 400mg of \u03b1-tocopheryl acetate does not prevent prostate cancer.",
+   "paper": "Vitamins E and C in the prevention of prostate and total cancer in men: the Physicians' Health Study II randomized controlled trial.",
+   "bm25": 2,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1141",
+   "claim": "Taking 400mg of \u03b1-tocopheryl acetate in combination with vitamin C reduces the risk of prostate cancer.",
+   "paper": "Vitamins E and C in the prevention of prostate and total cancer in men: the Physicians' Health Study II randomized controlled trial.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1145",
+   "claim": "Taxation of sugar-sweetened beverages reduced the incidence rate of type II diabetes in India.",
+   "paper": "Averting Obesity and Type 2 Diabetes in India through Sugar-Sweetened Beverage Taxation: An Economic-Epidemiologic Modeling Study",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1153",
+   "claim": "The C-type lectin receptor (CLEC-2) rearranges the actin cytoskeleton in dendritic cells to promote efficient motility along stromal surfaces.",
+   "paper": "Podoplanin-Rich Stromal Networks Induce Dendritic Cell Motility via Activation of the C-type Lectin Receptor CLEC-2",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1156",
+   "claim": "The DESMOND program caused substantial weight loss in most participants.",
+   "paper": "Effectiveness of a diabetes education and self management programme (DESMOND) for people with newly diagnosed type 2 diabetes mellitus: three year follow-up of a cluster randomised controlled trial in primary care",
+   "bm25": 5,
+   "crve": 5,
+   "specter3": 1,
+   "merged": 2
+  },
+  {
+   "id": "1157",
+   "claim": "The DESMOND program demonstrates no significant impact on biochemical outcomes.",
+   "paper": "Effectiveness of a diabetes education and self management programme (DESMOND) for people with newly diagnosed type 2 diabetes mellitus: three year follow-up of a cluster randomised controlled trial in primary care",
+   "bm25": 2,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1158",
+   "claim": "The DESMOND program demonstrates no significant impact on lifestyles outcomes.",
+   "paper": "Effectiveness of a diabetes education and self management programme (DESMOND) for people with newly diagnosed type 2 diabetes mellitus: three year follow-up of a cluster randomised controlled trial in primary care",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1159",
+   "claim": "The DESMOND program demonstrates no significant impact on weight loss.",
+   "paper": "Effectiveness of a diabetes education and self management programme (DESMOND) for people with newly diagnosed type 2 diabetes mellitus: three year follow-up of a cluster randomised controlled trial in primary care",
+   "bm25": 2,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1162",
+   "claim": "The DdrB protein from Deinococcus radiodurans functions as a pentamer.",
+   "paper": "The structure of DdrB from Deinococcus: a new fold for single-stranded DNA binding proteins",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1168",
+   "claim": "The HSV-2 infection is typically asymptomatic.",
+   "paper": "Persistence of HIV-1 Receptor-Positive Cells after HSV-2 Reactivation: A Potential Mechanism for Increased HIV-1 Acquisition",
+   "bm25": 1,
+   "crve": 2,
+   "specter3": 2,
+   "merged": 1
+  },
+  {
+   "id": "1170",
+   "claim": "The NF-\u03baB essential modulator gene induces intestinal inflammation by promoting receptor-interacting protein (RIP) kinase 1 kinase activity-mediated epithelial cell death.",
+   "paper": "NEMO Prevents RIP Kinase 1-Mediated Epithelial Cell Death and Chronic Intestinal Inflammation by NF-\u03baB-Dependent and -Independent Functions",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1171",
+   "claim": "The NF-\u03baB essential modulator gene prevents intestinal inflammation by inhibiting receptor-interacting protein (RIP) kinase 1 kinase activity-mediated epithelial cell death.",
+   "paper": "NEMO Prevents RIP Kinase 1-Mediated Epithelial Cell Death and Chronic Intestinal Inflammation by NF-\u03baB-Dependent and -Independent Functions",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1173",
+   "claim": "The PDPN gene deactivates the C-type lectin receptor (CLEC-2).",
+   "paper": "Podoplanin-Rich Stromal Networks Induce Dendritic Cell Motility via Activation of the C-type Lectin Receptor CLEC-2",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1174",
+   "claim": "The PPR MDA5 has twenty N-terminal CARD domains.",
+   "paper": "Immune signaling by RIG-I-like receptors.",
+   "bm25": 54,
+   "crve": 67,
+   "specter3": 8,
+   "merged": 7
+  },
+  {
+   "id": "1176",
+   "claim": "The PRDM1 gene is a key determinant of primordial germ cells.",
+   "paper": "The Germ Cell Determinant Blimp1 Is Not Required for Derivation of Pluripotent Stem Cells",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1177",
+   "claim": "The PRDM1 gene, when combined with the PRDM14 gene, plays an important role during primordial germ cell specification.",
+   "paper": "The Germ Cell Determinant Blimp1 Is Not Required for Derivation of Pluripotent Stem Cells",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1178",
+   "claim": "The PRR MDA5 has a C-terminal domain.",
+   "paper": "Immune signaling by RIG-I-like receptors.",
+   "bm25": 60,
+   "crve": 65,
+   "specter3": 4,
+   "merged": 7
+  },
+  {
+   "id": "1181",
+   "claim": "The RANK-RANK-Ligand (RANKL) pathway is involved in the development of Aire-expressing medullary thymic epithelial cells (mTECs).",
+   "paper": "RANK signals from CD4+3\u2212 inducer cells regulate development of Aire-expressing epithelial cells in the thymic medulla",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1184",
+   "claim": "The US health care system can save up to $5 billion if 7% of patients waiting for kidney transplants participate in the optimized national kidney paired donation program.",
+   "paper": "Kidney paired donation and optimizing the use of live donor organs.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1190",
+   "claim": "The amount of publicly available DNA data doubles every 10 months.",
+   "paper": "The EMBL nucleotide sequence database.",
+   "bm25": 462,
+   "crve": 158,
+   "specter3": 2,
+   "merged": 15
+  },
+  {
+   "id": "1195",
+   "claim": "The artifactual C-terminal helix swapping in the StART domain is observed in the Ups1-Mdm35 heterodimer of the StARkin superfamily.",
+   "paper": "Structural and mechanistic insights into phospholipid transfer by Ups1\u2013Mdm35 in mitochondria",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 2,
+   "merged": 1
+  },
+  {
+   "id": "1205",
+   "claim": "The combination of physical examinations with C-reactive protein values do not improve the accuracy of radiographic verified pneumonia predictions.",
+   "paper": "Use of serum C reactive protein and procalcitonin concentrations in addition to symptoms and signs to predict pneumonia in patients presenting to primary care with acute cough: diagnostic study",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1209",
+   "claim": "The deamination of cytidine to uridine on the minus strand of viral DNA can inactivate the viral genome by inducing G-to-A mutations.",
+   "paper": "Broad antiretroviral defence by human APOBEC3G through lethal editing of nascent reverse transcripts",
+   "bm25": 3,
+   "crve": 3,
+   "specter3": 3,
+   "merged": 3
+  },
+  {
+   "id": "123",
+   "claim": "Antiretroviral therapy increases rates of tuberculosis across a broad range of CD4 strata.",
+   "paper": "Antiretroviral Therapy for Prevention of Tuberculosis in Adults with HIV: A Systematic Review and Meta-Analysis",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 2,
+   "merged": 1
+  },
+  {
+   "id": "1230",
+   "claim": "The minor G allele of FOXO3 downregulates pro-inflammatory cytokines.",
+   "paper": "Human SNP Links Differential Outcomes in Inflammatory and Infectious Disease to a FOXO3-Regulated Pathway",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1231",
+   "claim": "The minor G allele of FOXO3 is related to less severe symptoms of Crohn's Disease.",
+   "paper": "Human SNP Links Differential Outcomes in Inflammatory and Infectious Disease to a FOXO3-Regulated Pathway",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1234",
+   "claim": "The minor G allele of FOXO3 up-regulates IL-10.",
+   "paper": "Human SNP Links Differential Outcomes in Inflammatory and Infectious Disease to a FOXO3-Regulated Pathway",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1235",
+   "claim": "The morphology change from large white adipocytes to small brown adipocytes is a sign of decreased energy expenditure potential in white adipose tissue.",
+   "paper": "Human \u2018brite / beige\u2019 adipocytes develop from capillary networks and their implantation improves metabolic homeostasis in mice",
+   "bm25": 8,
+   "crve": 6,
+   "specter3": 2,
+   "merged": 3
+  },
+  {
+   "id": "1236",
+   "claim": "The morphology change from large white adipocytes to small brown adipocytes is a sign of increased energy expenditure potential in white adipose tissue.",
+   "paper": "Human \u2018brite / beige\u2019 adipocytes develop from capillary networks and their implantation improves metabolic homeostasis in mice",
+   "bm25": 9,
+   "crve": 7,
+   "specter3": 2,
+   "merged": 4
+  },
+  {
+   "id": "1237",
+   "claim": "The most prevalent adverse events to Semaglutide are cardiovascular.",
+   "paper": "Effect of Oral Semaglutide Compared With Placebo and Subcutaneous Semaglutide on Glycemic Control in Patients With Type 2 Diabetes: A Randomized Clinical Trial",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1238",
+   "claim": "The most prevalent adverse events to Semaglutide are gastrointestinal.",
+   "paper": "Effect of Oral Semaglutide Compared With Placebo and Subcutaneous Semaglutide on Glycemic Control in Patients With Type 2 Diabetes: A Randomized Clinical Trial",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1239",
+   "claim": "The myocardial cell lineage originally develops from cardiac progenitors of exclusively endodermal origin.",
+   "paper": "Human cardiovascular progenitor cells develop from a KDR+ embryonic-stem-cell-derived population",
+   "bm25": 7,
+   "crve": 3,
+   "specter3": 3,
+   "merged": 2
+  },
+  {
+   "id": "1246",
+   "claim": "The one-child policy has created a hospitable environment for female infants.",
+   "paper": "Perinatal mortality in rural China: retrospective cohort study.",
+   "bm25": 6,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1248",
+   "claim": "The peak incidence of fractures occurs during pubertal growth spurt in early adolescents.",
+   "paper": "Incidence of childhood distal forearm fractures over 30 years: a population-based study.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1249",
+   "claim": "The peak incidence of fractures occurs in toddlers.",
+   "paper": "Incidence of childhood distal forearm fractures over 30 years: a population-based study.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1253",
+   "claim": "The predominant localization of Linc00173 is in mononuclear macrophage nuclei.",
+   "paper": "The non-coding RNA landscape of human hematopoiesis and leukemia",
+   "bm25": 18,
+   "crve": 19,
+   "specter3": 4,
+   "merged": 2
+  },
+  {
+   "id": "1254",
+   "claim": "The proliferative capacity of neural progenitors differs across species.",
+   "paper": "2D and 3D Stem Cell Models of Primate Cortical Development Identify Species-Specific Differences in Progenitor Behavior Contributing to Brain Size.",
+   "bm25": 9,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 2
+  },
+  {
+   "id": "1255",
+   "claim": "The proliferative capacity of progenitors is regulated cell-autonomously.",
+   "paper": "2D and 3D Stem Cell Models of Primate Cortical Development Identify Species-Specific Differences in Progenitor Behavior Contributing to Brain Size.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 31,
+   "merged": 1
+  },
+  {
+   "id": "1258",
+   "claim": "The recruitment of Wdr5 to its target loci depends on Kat8.",
+   "paper": "The histone acetyltransferase MOF is a key regulator of the embryonic stem cell core transcriptional network.",
+   "bm25": 1,
+   "crve": 2,
+   "specter3": 9,
+   "merged": 2
+  },
+  {
+   "id": "1260",
+   "claim": "The relationship between a breast cancer patient's capacity to metabolize tamoxifen and treatment outcome is independent of the patient's genetic make-up.",
+   "paper": "Association between CYP2D6 polymorphisms and outcomes among women with early stage breast cancer treated with tamoxifen.",
+   "bm25": 2,
+   "crve": 2,
+   "specter3": 1,
+   "merged": 2
+  },
+  {
+   "id": "1263",
+   "claim": "The repeat-variable diresidue (RVD) in the loop of Transcription-Activator Like (TAL) effectors specifies the nucleotides-amino acid contact at the target promoter element.",
+   "paper": "Structural basis for sequence-specific recognition of DNA by TAL effectors.",
+   "bm25": 2,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1265",
+   "claim": "The risk of breast cancer among parous women decreases with placental weight of pregnancies.",
+   "paper": "Pregnancy characteristics and maternal risk of breast cancer.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1269",
+   "claim": "The risk of female prisoners harming themselves is ten times that of male prisoners.",
+   "paper": "Self-harm in prisons in England and Wales: an epidemiological study of prevalence, risk factors, clustering, and subsequent suicide",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1275",
+   "claim": "The tip of the inner tube of the toxic type VI secretion system (T6SS) antibacterial effector in Escherichia coli (E. coli) is decorated with VgrG and PAAR proteins.",
+   "paper": "A view to a kill: the bacterial type VI secretion system.",
+   "bm25": 3,
+   "crve": 2,
+   "specter3": 2,
+   "merged": 2
+  },
+  {
+   "id": "1276",
+   "claim": "The tissue surrounding the granuloma in an immune cell induces an anti-inflammatory immune response.",
+   "paper": "Inflammatory signaling in human Tuberculosis granulomas is spatially organized",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 2,
+   "merged": 1
+  },
+  {
+   "id": "1291",
+   "claim": "There is no association between HNF4A mutations and diabetes risks.",
+   "paper": "Macrosomia and Hyperinsulinaemic Hypoglycaemia in Patients with Heterozygous Mutations in the HNF4A Gene",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1293",
+   "claim": "There is no increased risk of hypospadias with clomiphene.",
+   "paper": "Use of clomifene during early pregnancy and risk of hypospadias: population based case-control study.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1294",
+   "claim": "There is no known interaction between Pioneer factor OCT3/4 and major chromatin remodeling factors.",
+   "paper": "Oct4 links multiple epigenetic pathways to the pluripotency network",
+   "bm25": 35,
+   "crve": 15,
+   "specter3": 10,
+   "merged": 11
+  },
+  {
+   "id": "1297",
+   "claim": "There was an estimated 30 million cases of pneumonia in young children worldwide in 2010.",
+   "paper": "Global and regional burden of hospital admissions for severe acute lower respiratory infections in young children in 2010: a systematic analysis",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1310",
+   "claim": "Traditional reviews are biased in their interpretations.",
+   "paper": "Systematic reviews from astronomy to zoology: myths and misconceptions.",
+   "bm25": 107,
+   "crve": 40,
+   "specter3": 1,
+   "merged": 5
+  },
+  {
+   "id": "1312",
+   "claim": "Transcription factor EB induces transcription of pro-inflammatory cytokines in macrophages infected with Staphylococcus aureus.",
+   "paper": "Innate host defense requires TFEB-mediated transcription of cytoprotective and antimicrobial genes.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1322",
+   "claim": "Transplanted human glial progenitor cells can mature in their host animal.",
+   "paper": "Forebrain engraftment by human glial progenitor cells enhances synaptic plasticity and learning in adult mice.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1323",
+   "claim": "Treatment with a protein named FN impairs regenerative abilities of aged muscles.",
+   "paper": "Loss of fibronectin from the aged stem cell niche affects the regenerative capacity of skeletal muscle in mice",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1324",
+   "claim": "Treatment with a protein named FN restores regenerative abilities of aged muscles.",
+   "paper": "Loss of fibronectin from the aged stem cell niche affects the regenerative capacity of skeletal muscle in mice",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1325",
+   "claim": "Treatment with the EC uptake inhibitor AM404 resulted in a dose-dependent decrease in the expression of immobility.",
+   "paper": "Functional role of high-affinity anandamide transport, as revealed by selective inhibition.",
+   "bm25": 15,
+   "crve": 19,
+   "specter3": 26,
+   "merged": 1
+  },
+  {
+   "id": "1327",
+   "claim": "Tuberculosis incidence occurs at higher rates in more sparsely populated areas in the UK.",
+   "paper": "Ecological analysis of ethnic differences in relation between tuberculosis and poverty.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1328",
+   "claim": "Tuberculosis-induced granulomas express different immune system protein signatures than the surrounding tissue.",
+   "paper": "Inflammatory signaling in human Tuberculosis granulomas is spatially organized",
+   "bm25": 1,
+   "crve": 2,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1330",
+   "claim": "Tumor development occurs in conjunction with suppression of pro-inflammatory cytokines.",
+   "paper": "Paraneoplastic thrombocytosis: the secrets of tumor self-promotion.",
+   "bm25": 583,
+   "crve": 667,
+   "specter3": 150,
+   "merged": 265
+  },
+  {
+   "id": "1331",
+   "claim": "Tumor development occurs in conjunction with upregulation of pro-inflammatory cytokines.",
+   "paper": "Paraneoplastic thrombocytosis: the secrets of tumor self-promotion.",
+   "bm25": 514,
+   "crve": 593,
+   "specter3": 86,
+   "merged": 162
+  },
+  {
+   "id": "134",
+   "claim": "Assessing treatment adherence is more beneficial to clinical practice than measuring routine outcomes.",
+   "paper": "Anxiety",
+   "bm25": 14,
+   "crve": 4,
+   "specter3": 6,
+   "merged": 6
+  },
+  {
+   "id": "1342",
+   "claim": "Understanding epigenetic regulation of replication is essential for the reational design of episomally replicating vectors.",
+   "paper": "Global Reorganization of Replication Domains During Embryonic Stem Cell Differentiation",
+   "bm25": 33,
+   "crve": 24,
+   "specter3": 1,
+   "merged": 6
+  },
+  {
+   "id": "1345",
+   "claim": "Up-regulation of the p53 pathway and related molecular events speeds cancer progression.",
+   "paper": "Senescent Cells, Tumor Suppression, and Organismal Aging: Good Citizens, Bad Neighbors",
+   "bm25": 87,
+   "crve": 53,
+   "specter3": 40,
+   "merged": 50
+  },
+  {
+   "id": "1347",
+   "claim": "Upon viral challenge, influenza-specific memory CD4+ T cells greatly diminish the early production of inflammatory chemokines in the lung.",
+   "paper": "Memory CD4+ T cells induce innate responses independently of pathogen",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1348",
+   "claim": "Upon viral challenge, influenza-specific memory CD4+ T cells greatly enhance the early production of inflammatory chemokines in the lung.",
+   "paper": "Memory CD4+ T cells induce innate responses independently of pathogen",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1355",
+   "claim": "V-9302 inhibits antitumor responses by decreasing cell death and oxidative stress.",
+   "paper": "Pharmacological Blockade of ASCT2-dependent Glutamine Transport Leads To Anti-tumor Efficacy in Preclinical Models",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 8,
+   "merged": 1
+  },
+  {
+   "id": "1360",
+   "claim": "Varenicline monotherapy is more effective after 26 weeks of treatment compared to combination nicotine replacement therapies with varenicline or bupropion.",
+   "paper": "Combination varenicline and bupropion SR for tobacco-dependence treatment in cigarette smokers: a randomized trial.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1364",
+   "claim": "Venules have less significant tunica adventitia than arterioles.",
+   "paper": "Scaffold-based three-dimensional human fibroblast culture provides a structural matrix that supports angiogenesis in infarcted heart tissue.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 157,
+   "merged": 7
+  },
+  {
+   "id": "1367",
+   "claim": "Vitamin D deficiency effects birth weight.",
+   "paper": "Association between maternal serum 25-hydroxyvitamin D level and pregnancy and neonatal outcomes: systematic review and meta-analysis of observational studies.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1371",
+   "claim": "Vitamin D is an important factor in the relationship between calcium and parathyroid hormone.",
+   "paper": "Relationship between serum parathyroid hormone levels, vitamin D sufficiency, and calcium intake.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1372",
+   "claim": "Walking in traffic areas in London did not improve lung function in elderly adults.",
+   "paper": "Respiratory and cardiovascular responses to walking down a traffic-polluted road compared with walking in a traffic-free area in participants aged 60 years and older with chronic lung or heart disease and age-matched healthy controls: a randomised, crossover study",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1373",
+   "claim": "Walking in traffic areas in London improves lung function in elderly adults.",
+   "paper": "Respiratory and cardiovascular responses to walking down a traffic-polluted road compared with walking in a traffic-free area in participants aged 60 years and older with chronic lung or heart disease and age-matched healthy controls: a randomised, crossover study",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1374",
+   "claim": "Weighed food records (WFR) result in high completion since they're cheap to run and impose low participant burden.",
+   "paper": "Accuracy of weighed dietary records in studies of diet and health.",
+   "bm25": 3,
+   "crve": 2,
+   "specter3": 2,
+   "merged": 2
+  },
+  {
+   "id": "1375",
+   "claim": "Weighed food records (WFR) result in poor completion since they're costly to run and impose high participant burden.",
+   "paper": "Accuracy of weighed dietary records in studies of diet and health.",
+   "bm25": 2,
+   "crve": 2,
+   "specter3": 2,
+   "merged": 2
+  },
+  {
+   "id": "1376",
+   "claim": "Whole brain radiotherapy increases the occurrence of new brain metastases.",
+   "paper": "Stereotactic radiosurgery plus whole-brain radiation therapy vs stereotactic radiosurgery alone for treatment of brain metastases: a randomized controlled trial.",
+   "bm25": 5,
+   "crve": 3,
+   "specter3": 1,
+   "merged": 2
+  },
+  {
+   "id": "1380",
+   "claim": "Women with a lower birth weight are more likely to develop breast cancer later in life.",
+   "paper": "Intrauterine environments and breast cancer risk: meta-analysis and systematic review",
+   "bm25": 3,
+   "crve": 2,
+   "specter3": 2,
+   "merged": 2
+  },
+  {
+   "id": "1383",
+   "claim": "aPKCz causes tumour suppression by affecting glutamine metabolism.",
+   "paper": "Control of Nutrient Stress-Induced Metabolic Reprogramming by PKC\u03b6 in Tumorigenesis",
+   "bm25": 19,
+   "crve": 4,
+   "specter3": 1,
+   "merged": 6
+  },
+  {
+   "id": "1386",
+   "claim": "cSMAC formation represses weak ligand signalling.",
+   "paper": "The stimulatory potency of T cell antigens is influenced by the formation of the immunological synapse.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1387",
+   "claim": "eRNAs influence is linked to senescence, aging, and carcinogenesis.",
+   "paper": "eRNAs are required for p53-dependent enhancer activity and gene transcription.",
+   "bm25": 2,
+   "crve": 4,
+   "specter3": 4,
+   "merged": 2
+  },
+  {
+   "id": "1390",
+   "claim": "mcm 5 s 2 U is required for proper decoding of NNR codons in eukaryotes.",
+   "paper": "Mechanistic characterization of the sulfur-relay system for eukaryotic 2-thiouridine biogenesis at tRNA wobble positions",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 2,
+   "merged": 1
+  },
+  {
+   "id": "1394",
+   "claim": "miRNAs regulate a unique suite of mRNAs to maintain homeostasis in cells.",
+   "paper": "microRNAs: A Safeguard against Turmoil?",
+   "bm25": 169,
+   "crve": 178,
+   "specter3": 7,
+   "merged": 30
+  },
+  {
+   "id": "1397",
+   "claim": "p16INK4A degradation is  linked to an abnormal wound response caused by the microinvasive step of advanced Oral Potentially Malignant Lesions (OPMLs).",
+   "paper": "Monitoring Tumorigenesis and Senescence In Vivo with a p16INK4a-Luciferase Model",
+   "bm25": 291,
+   "crve": 93,
+   "specter3": 8,
+   "merged": 16
+  },
+  {
+   "id": "1398",
+   "claim": "p16INK4A degradation is encoded by CDKN2A.",
+   "paper": "Monitoring Tumorigenesis and Senescence In Vivo with a p16INK4a-Luciferase Model",
+   "bm25": 12,
+   "crve": 9,
+   "specter3": 6,
+   "merged": 2
+  },
+  {
+   "id": "14",
+   "claim": "5'-nucleotidase metabolizes 6MP.",
+   "paper": "Relapse specific mutations in NT5C2 in childhood acute lymphoblastic leukemia",
+   "bm25": 4,
+   "crve": 3,
+   "specter3": 8,
+   "merged": 5
+  },
+  {
+   "id": "1405",
+   "claim": "taa1 tar1 tar2 triple mutants in Arabidopsis do not make root meristem during embryogenesis.",
+   "paper": "TAA1-Mediated Auxin Biosynthesis Is Essential for Hormone Crosstalk and Plant Development",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "1406",
+   "claim": "\u03b2-sheet opening occurs during pleurotolysin pore formation.",
+   "paper": "Conformational Changes during Pore Formation by the Perforin-Related Protein Pleurotolysin",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "155",
+   "claim": "BCL-2 activation antagonizes the apoptotic effects of c-Myc.",
+   "paper": "Antiapoptotic BCL-2 is required for maintenance of a model leukemia.",
+   "bm25": 1,
+   "crve": 2,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "156",
+   "claim": "BCL-2 promotes the apoptotic effects of c-Myc.",
+   "paper": "Antiapoptotic BCL-2 is required for maintenance of a model leukemia.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "157",
+   "claim": "BLM gene encodes RecQ-class DNA helicase.",
+   "paper": "The Bloom's syndrome gene product is homologous to RecQ helicases",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 3,
+   "merged": 1
+  },
+  {
+   "id": "159",
+   "claim": "BRCA 1 mutation carriers' risk of breast and ovarian cancer depends on where the mutation is located.",
+   "paper": "Association of type and location of BRCA1 and BRCA2 mutations with risk of breast and ovarian cancer.",
+   "bm25": 2,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "161",
+   "claim": "Bacteriophagaes MS2 and Q\u03b2 are members of the Leviviridae.",
+   "paper": "Asymmetric cryo-EM reconstruction of phage MS2 reveals genome structure in situ",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "166",
+   "claim": "Bariatric surgery leads to negative outcomes in mental health.",
+   "paper": "Mental Health Conditions Among Patients Seeking and Undergoing Bariatric Surgery: A Meta-analysis.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "167",
+   "claim": "Bariatric surgery leads to positive outcomes in mental health.",
+   "paper": "Mental Health Conditions Among Patients Seeking and Undergoing Bariatric Surgery: A Meta-analysis.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "172",
+   "claim": "Basophils promote disease development in patients with systemic lupus erythematosus (SLE).",
+   "paper": "BASOPHILS AND THE T HELPER 2 ENVIRONMENT CAN PROMOTE THE DEVELOPMENT OF LUPUS NEPHRITIS",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "177",
+   "claim": "Binding of p53 to enhancer regions (p53BERs) regulates the activity of p53 transcription and cell cycle arrest through the production of p53-dependent eRNAs.",
+   "paper": "eRNAs are required for p53-dependent enhancer activity and gene transcription.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "178",
+   "claim": "Birth-weight is negatively associated with breast cancer.",
+   "paper": "Intrauterine environments and breast cancer risk: meta-analysis and systematic review",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "182",
+   "claim": "Bone Marrow (BM) transplantation is used to treat acute myeloid leukemia (AML)",
+   "paper": "Tetraspanin 3 Is Required for the Development and Propagation of Acute Myelogenous Leukemia.",
+   "bm25": 14,
+   "crve": 14,
+   "specter3": 27,
+   "merged": 16
+  },
+  {
+   "id": "184",
+   "claim": "Bone marrow cells don't contribute to adult macrophage compartments.",
+   "paper": "Tissue-resident macrophages self-maintain locally throughout adult life with minimal contribution from circulating monocytes.",
+   "bm25": 3,
+   "crve": 2,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "189",
+   "claim": "Broadly HIV-1 Neutralizing Antibodies (bnAb) 10EB have no affinity for phospholipids.",
+   "paper": "Broad and potent neutralization of HIV-1 by a gp41-specific human antibody",
+   "bm25": 4,
+   "crve": 3,
+   "specter3": 1,
+   "merged": 2
+  },
+  {
+   "id": "196",
+   "claim": "C2 works synergistically with A-769662 to activate dephosphorylated AMPK.",
+   "paper": "Structural basis of allosteric and synergistic activation of AMPK by furan-2-phosphonic derivative C2 binding.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "197",
+   "claim": "CCL19 is a ligand for CCR7.",
+   "paper": "Immobilized chemokine fields and soluble chemokine gradients cooperatively shape migration patterns of dendritic cells.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "199",
+   "claim": "CCL19 is predominantly present within dLNs.",
+   "paper": "Immobilized chemokine fields and soluble chemokine gradients cooperatively shape migration patterns of dendritic cells.",
+   "bm25": 1,
+   "crve": 2,
+   "specter3": 2,
+   "merged": 1
+  },
+  {
+   "id": "2",
+   "claim": "1 in 5 million in UK have abnormal PrP positivity.",
+   "paper": "Prevalent abnormal prion protein in human appendixes after bovine spongiform encephalopathy epizootic: large scale survey",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "201",
+   "claim": "CD28 signals regulate trafficking of murine auto-reactive T cells into target tissues.",
+   "paper": "CD28 and ITK signals regulate autoreactive T cell trafficking",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "204",
+   "claim": "CDK6 shows impaired binding to loss-of-function variants of p18 INK4C.",
+   "paper": "Feedback Circuit among INK4 Tumor Suppressors Constrains Human Glioblastoma Development",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 2,
+   "merged": 2
+  },
+  {
+   "id": "205",
+   "claim": "CDK6 shows improved binding to loss-of-function variants of p18 INK4C.",
+   "paper": "Feedback Circuit among INK4 Tumor Suppressors Constrains Human Glioblastoma Development",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "21",
+   "claim": "70% of burn patients are admitted for hospitalization and further treatment after appearing at hospital emergency wards or outpatient clinics.",
+   "paper": "ABC of burns. Introduction.",
+   "bm25": 3,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "224",
+   "claim": "Cancer-associated fibroblasts (CAFs) are constituents of tumor microenvironments",
+   "paper": "Microenvironmental regulation of tumor progression and metastasis",
+   "bm25": 22,
+   "crve": 21,
+   "specter3": 12,
+   "merged": 15
+  },
+  {
+   "id": "225",
+   "claim": "Cancer-associated fibroblasts (CAFs) have no known interaction with cancer cells in the formation and activation of CAFs.",
+   "paper": "Microenvironmental regulation of tumor progression and metastasis",
+   "bm25": 565,
+   "crve": 169,
+   "specter3": 25,
+   "merged": 63
+  },
+  {
+   "id": "226",
+   "claim": "Cancer-associated fibroblasts (CAFs) interact with cancer cells to mediate formation and activation of CAFs.",
+   "paper": "Microenvironmental regulation of tumor progression and metastasis",
+   "bm25": 611,
+   "crve": 182,
+   "specter3": 23,
+   "merged": 63
+  },
+  {
+   "id": "227",
+   "claim": "Cancers that initially benefit from epidermal growth factor receptor targeted therapies later become refractory through several mechanisms.",
+   "paper": "The quest to overcome resistance to EGFR-targeted therapies in cancer",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "228",
+   "claim": "Cardiac tissue-resident macrophages directly contribute to electrical activity.",
+   "paper": "Macrophages Facilitate Electrical Conduction in the Heart",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "229",
+   "claim": "Carriers of HNF4A mutations are at reduced risk for diabetes.",
+   "paper": "Macrosomia and Hyperinsulinaemic Hypoglycaemia in Patients with Heterozygous Mutations in the HNF4A Gene",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "235",
+   "claim": "Cell autonomous sex determination in somatic cells occurs in Galliformes.",
+   "paper": "Somatic sex identity is cell-autonomous in the chicken",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "241",
+   "claim": "Cellular clocks are associated with mitosis timing in NIH 3T3 cells.",
+   "paper": "Phase locking and multiple oscillating attractors for the coupled mammalian clock and cell cycle.",
+   "bm25": 19,
+   "crve": 4,
+   "specter3": 1,
+   "merged": 4
+  },
+  {
+   "id": "242",
+   "claim": "Cellular clocks are not predictive of mitosis timing in NIH 3T3 cells.",
+   "paper": "Phase locking and multiple oscillating attractors for the coupled mammalian clock and cell cycle.",
+   "bm25": 20,
+   "crve": 4,
+   "specter3": 1,
+   "merged": 4
+  },
+  {
+   "id": "243",
+   "claim": "Cellular differentiation of embryonic stem cells is accompanied by changes in replication timing, transcription and nuclear localization.",
+   "paper": "Global Reorganization of Replication Domains During Embryonic Stem Cell Differentiation",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "244",
+   "claim": "Certain immunomodulator-human dialyzable leukocyte extract (hDLE) peptides are recognized by toll-like receptors (TLRs) on macrophages and dendritic cells.",
+   "paper": "TLR activation triggers the rapid differentiation of monocytes into macrophages and dendritic cells",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "245",
+   "claim": "Charcoal is an effective treatment for acute paraquat poisoning.",
+   "paper": "Effect of activated charcoal hemoperfusion on renal function in patients with paraquat poisoning.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "246",
+   "claim": "Charcoal shows no benefit for acute paraquat poisoning.",
+   "paper": "Effect of activated charcoal hemoperfusion on renal function in patients with paraquat poisoning.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "253",
+   "claim": "Chinese individuals with TT homozygosity in the MTHFR gene are less vulnerable to strokes caused by low levels of folate intake.",
+   "paper": "The effect of folate fortification on folic acid-based homocysteine-lowering intervention and stroke risk: a meta-analysis.",
+   "bm25": 3,
+   "crve": 3,
+   "specter3": 2,
+   "merged": 3
+  },
+  {
+   "id": "254",
+   "claim": "Chinese individuals with TT homozygosity in the MTHFR gene are more vulnerable to strokes caused by low levels of folate intake.",
+   "paper": "The effect of folate fortification on folic acid-based homocysteine-lowering intervention and stroke risk: a meta-analysis.",
+   "bm25": 3,
+   "crve": 3,
+   "specter3": 2,
+   "merged": 3
+  },
+  {
+   "id": "259",
+   "claim": "Chronic HIV stimulation of B cells leads to the premature exhaustion of B cells.",
+   "paper": "Antibody-Based HIV-1 Vaccines: Recent Developments and Future Directions",
+   "bm25": 20,
+   "crve": 20,
+   "specter3": 14,
+   "merged": 10
+  },
+  {
+   "id": "265",
+   "claim": "Clathrin stabilizes the spindle fiber apparatus during mitosis.",
+   "paper": "Clathrin is required for the function of the mitotic spindle",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "272",
+   "claim": "Combination nicotine replacement therapies with varenicline or bupropion are more effective after 12 weeks of reatment compared to varenicline monotherapy.",
+   "paper": "Combination varenicline and bupropion SR for tobacco-dependence treatment in cigarette smokers: a randomized trial.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "277",
+   "claim": "Commelina yellow mottle virus (ComYMV) has three typical badnavirus ORFs, capable of encoding proteins 23, 15, and 216 kD.",
+   "paper": "Properties of Commelina yellow mottle virus's complete DNA sequence, genomic discontinuities and transcript suggest that it is a pararetrovirus.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "278",
+   "claim": "Commelina yellow mottle virus' (ComYMV) genome consists of 2140 baise pairs.",
+   "paper": "Properties of Commelina yellow mottle virus's complete DNA sequence, genomic discontinuities and transcript suggest that it is a pararetrovirus.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "28",
+   "claim": "A T helper 2 cell (Th2) environment impedes disease development in patients with systemic lupus erythematosus (SLE).",
+   "paper": "BASOPHILS AND THE T HELPER 2 ENVIRONMENT CAN PROMOTE THE DEVELOPMENT OF LUPUS NEPHRITIS",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "285",
+   "claim": "Continued HHV-8 transmission among MSM in San Francisco may be explained by urogenital contact.",
+   "paper": "Prevalence of Kaposi sarcoma-associated herpesvirus infection in homosexual men at beginning of and during the HIV epidemic.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "286",
+   "claim": "Converting apoE4 to apoE3 by gene editing prevents the pathology associated with apoE4 in human iPSCderived neurons.",
+   "paper": "Gain of toxic Apolipoprotein E4 effects in Human iPSC-Derived Neurons Is Ameliorated by a Small-Molecule Structure Corrector",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "287",
+   "claim": "Converting apoE4 to apoE3 by gene editing worsens the pathology associated with apoE4 in human iPSCderived neurons.",
+   "paper": "Gain of toxic Apolipoprotein E4 effects in Human iPSC-Derived Neurons Is Ameliorated by a Small-Molecule Structure Corrector",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "293",
+   "claim": "Crossover hot spots are found within gene promoters in Saccharomyces cerevisiae.",
+   "paper": "Mapping Meiotic Single-Strand DNA Reveals a New Landscape of DNA Double-Strand Breaks in Saccharomyces cerevisiae",
+   "bm25": 2,
+   "crve": 2,
+   "specter3": 11,
+   "merged": 1
+  },
+  {
+   "id": "296",
+   "claim": "Cyclin A2 destruction is necessary to switch from unstable to stable kt-mt attachments in mitosis.",
+   "paper": "Cyclin A Regulates Kinetochore-Microtubules to Promote Faithful Chromosome Segregation",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "299",
+   "claim": "Cytochrome c is transferred from cytosol to the mitochondrial intermembrane space during apoptosis.",
+   "paper": "At the gates of death.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "30",
+   "claim": "A breast cancer patient's capacity to metabolize tamoxifen influences treatment outcome.",
+   "paper": "Association between CYP2D6 polymorphisms and outcomes among women with early stage breast cancer treated with tamoxifen.",
+   "bm25": 2,
+   "crve": 2,
+   "specter3": 2,
+   "merged": 2
+  },
+  {
+   "id": "301",
+   "claim": "Cytosolic proteins bind to iron-responsive elements on mRNAs coding for TFRC1.",
+   "paper": "Mitochondrial iron chelation ameliorates cigarette-smoke induced bronchitis and emphysema in mice",
+   "bm25": 3,
+   "crve": 3,
+   "specter3": 19,
+   "merged": 4
+  },
+  {
+   "id": "304",
+   "claim": "DMS3 protein enables Pol V transcription in vivo.",
+   "paper": "Noncoding Transcription by RNA Polymerase Pol IVb/Pol V Mediates Transcriptional Silencing of Overlapping and Adjacent Genes",
+   "bm25": 1,
+   "crve": 3,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "305",
+   "claim": "DRD1 proteins enable Pol V transcription in vivo.",
+   "paper": "Noncoding Transcription by RNA Polymerase Pol IVb/Pol V Mediates Transcriptional Silencing of Overlapping and Adjacent Genes",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "310",
+   "claim": "De novo assembly of sequence data has fewer specific contigs than unassembled sequence data.",
+   "paper": "A culture-independent sequence-based metagenomics approach to the investigation of an outbreak of Shiga-toxigenic Escherichia coli O104:H4.",
+   "bm25": 6,
+   "crve": 6,
+   "specter3": 7,
+   "merged": 5
+  },
+  {
+   "id": "313",
+   "claim": "De novo assembly of sequence data has shorter contigs than unassembled sequence data.",
+   "paper": "A culture-independent sequence-based metagenomics approach to the investigation of an outbreak of Shiga-toxigenic Escherichia coli O104:H4.",
+   "bm25": 6,
+   "crve": 6,
+   "specter3": 11,
+   "merged": 6
+  },
+  {
+   "id": "315",
+   "claim": "Decrease of p62 in prostate tumor stroma results in defective autophagy.",
+   "paper": "p62/SQSTM1 by Binding to Vitamin D Receptor Inhibits Hepatic Stellate Cell Activity, Fibrosis, and Liver Cancer.",
+   "bm25": 19,
+   "crve": 22,
+   "specter3": 9,
+   "merged": 9
+  },
+  {
+   "id": "335",
+   "claim": "Deregulation of HAND2 is a crucial step in endometrial carcinogenesis in mice.",
+   "paper": "Role of DNA Methylation and Epigenetic Silencing of HAND2 in Endometrial Cancer Development",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "342",
+   "claim": "Diabetic patients with acute coronary syndrome experience decreased short-term and long-term risk for bleeding events.",
+   "paper": "Impact of diabetes on long-term prognosis in patients with unstable angina and non-Q-wave myocardial infarction: results of the OASIS (Organization to Assess Strategies for Ischemic Syndromes) Registry.",
+   "bm25": 2,
+   "crve": 2,
+   "specter3": 1,
+   "merged": 2
+  },
+  {
+   "id": "346",
+   "claim": "Differentiation of progenitor cells to myeloid cells is skewed upon activation of insulin signaling.",
+   "paper": "Direct sensing of systemic and nutritional signals by hematopoietic progenitors in Drosophila",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "347",
+   "claim": "Differentiation of progenitor cells to myeloid cells is skewed when insulin signaling is suppressed.",
+   "paper": "Direct sensing of systemic and nutritional signals by hematopoietic progenitors in Drosophila",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "355",
+   "claim": "Drosophila supracellular actomyosin structures are found at boundaries in wing imaginal discs.",
+   "paper": "Localization and requirement for Myosin II at the dorsal-ventral compartment boundary of the Drosophila wing.",
+   "bm25": 4,
+   "crve": 3,
+   "specter3": 2,
+   "merged": 2
+  },
+  {
+   "id": "356",
+   "claim": "Dscam1 acts as a hypervariable pattern-recognition receptor for the immune system.",
+   "paper": "AgDscam, a Hypervariable Immunoglobulin Domain-Containing Receptor of the       Anopheles gambiae Innate Immune System     ",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "357",
+   "claim": "During non-homologous end joining, the ligation step is not as tolerant of disrepairs and other distortions when joining 3' of strand breaks as compared to 5' strand breaks.",
+   "paper": "The fidelity of the ligation step determines how ends are resolved during Nonhomologous end joining",
+   "bm25": 7,
+   "crve": 3,
+   "specter3": 1,
+   "merged": 3
+  },
+  {
+   "id": "358",
+   "claim": "During non-homologous end joining, the ligation step is not as tolerant of disrepairs and other distortions when joining 5' of strand breaks as compared to 3' strand breaks.",
+   "paper": "The fidelity of the ligation step determines how ends are resolved during Nonhomologous end joining",
+   "bm25": 7,
+   "crve": 3,
+   "specter3": 1,
+   "merged": 2
+  },
+  {
+   "id": "361",
+   "claim": "During the primary early antibody response activated B cells migrate toward the inner-and outer follicular areas where oxysterol accumulation is generated by stromal cells.",
+   "paper": "Finding the right niche: B-cell migration in the early phases of T-dependent antibody responses.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "366",
+   "claim": "ERAP1 SNPs are epistatic to HLA alleles for ankylosing spondylitis.",
+   "paper": "Major histocompatibility complex associations of ankylosing spondylitis are complex and involve further epistasis with ERAP1",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "372",
+   "claim": "Eilat virus (EILV) produced in mosquitos elicits rapid and long-lasting neutralizing antibodies in nonhuman primates.",
+   "paper": "A chikungunya fever vaccine utilizing an insect-specific virus platform",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "379",
+   "claim": "Enhanced early production of inflammatory chemokines damages viral control in the lung.",
+   "paper": "Memory CD4+ T cells induce innate responses independently of pathogen",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "381",
+   "claim": "Environmental factors can influence the development of breast cancer.",
+   "paper": "Gene\u2013environment interactions in 7610 women with breast cancer: prospective evidence from the Million Women Study",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "383",
+   "claim": "Epidemiological disease burden from noncommunicable diseases is more prevalent in high economic settings.",
+   "paper": "Global, regional, and national comparative risk assessment of 79 behavioural, environmental and occupational, and metabolic risks or clusters of risks, 1990\u20132015: a systematic analysis for the Global Burden of Disease Study 2015",
+   "bm25": 23,
+   "crve": 23,
+   "specter3": 2,
+   "merged": 6
+  },
+  {
+   "id": "389",
+   "claim": "Ethanol stress increases the expression of IBP in bacteria.",
+   "paper": "Regulatory and metabolic rewiring during laboratory evolution of ethanol tolerance in E. coli",
+   "bm25": 3,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "390",
+   "claim": "Ethanol stress increases the expression of PSP in bacteria.",
+   "paper": "Regulatory and metabolic rewiring during laboratory evolution of ethanol tolerance in E. coli",
+   "bm25": 3,
+   "crve": 1,
+   "specter3": 4,
+   "merged": 1
+  },
+  {
+   "id": "391",
+   "claim": "Ethanol stress increases the expression of SRL in bacteria.",
+   "paper": "Regulatory and metabolic rewiring during laboratory evolution of ethanol tolerance in E. coli",
+   "bm25": 3,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "392",
+   "claim": "Ethanol stress lowers the expression of PSP in bacteria.",
+   "paper": "Regulatory and metabolic rewiring during laboratory evolution of ethanol tolerance in E. coli",
+   "bm25": 3,
+   "crve": 1,
+   "specter3": 4,
+   "merged": 1
+  },
+  {
+   "id": "393",
+   "claim": "Ethanol stress reduces the expression of SRL in bacteria.",
+   "paper": "Regulatory and metabolic rewiring during laboratory evolution of ethanol tolerance in E. coli",
+   "bm25": 3,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "394",
+   "claim": "Excess gestational weight gain is associated with obesity-related pregnancy outcomes.",
+   "paper": "Effects of interventions in pregnancy on maternal weight and obstetric outcomes: meta-analysis of randomised evidence",
+   "bm25": 2,
+   "crve": 2,
+   "specter3": 3,
+   "merged": 2
+  },
+  {
+   "id": "396",
+   "claim": "Exercise increases cancer mortality rates among Chinese citizens.",
+   "paper": "Combined Impact of Lifestyle-Related Factors on Total and Cause-Specific Mortality among Chinese Women: Prospective Cohort Study",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 2,
+   "merged": 1
+  },
+  {
+   "id": "397",
+   "claim": "Exercise reduces cancer mortality rates among Chinese citizens.",
+   "paper": "Combined Impact of Lifestyle-Related Factors on Total and Cause-Specific Mortality among Chinese Women: Prospective Cohort Study",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 3,
+   "merged": 1
+  },
+  {
+   "id": "398",
+   "claim": "Exhaustion of B cells contributes to poor Ab response in HIV-infected individuals.",
+   "paper": "Antibody-Based HIV-1 Vaccines: Recent Developments and Future Directions",
+   "bm25": 60,
+   "crve": 61,
+   "specter3": 3,
+   "merged": 14
+  },
+  {
+   "id": "400",
+   "claim": "Exposure to fine particulate air pollution is unrelated to anxiety prevalence.",
+   "paper": "The relation between past exposure to fine particulate air pollution and prevalent anxiety: observational cohort study",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "406",
+   "claim": "F4/80+ macrophages regulate mature osteoblast maintenance.",
+   "paper": "PDGF-BB secreted by preosteoclasts induces angiogenesis during coupling with osteogenesis",
+   "bm25": 2553,
+   "crve": 1664,
+   "specter3": 7,
+   "merged": 56
+  },
+  {
+   "id": "41",
+   "claim": "A high microerythrocyte count protects against severe anemia in homozygous alpha (+)- thalassemia trait subjects.",
+   "paper": "Increased Microerythrocyte Count in Homozygous \u03b1+-Thalassaemia Contributes to Protection against Severe Malarial Anaemia",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "418",
+   "claim": "Fibroblast Growth Factor is a ligand which signals through receptor tyrosine kinases.",
+   "paper": "Sprouty1 Regulates Reversible Quiescence of a Self-Renewing Adult Muscle Stem Cell Pool during Regeneration",
+   "bm25": 74,
+   "crve": 71,
+   "specter3": 232,
+   "merged": 111
+  },
+  {
+   "id": "425",
+   "claim": "For every 1,000 children with cerebral palsy, more than 300 of them are premature or underweight at birth.",
+   "paper": "Changes in the prevalence of cerebral palsy for children born very prematurely within a population-based program over 30 years.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "429",
+   "claim": "Formation of N-terminal pyroglutamate by glutamine cyclase (GC) competes with NTAQ1 for Nt-Gln substrates.",
+   "paper": "Glutamine-specific N-terminal amidase, a component of the N-end rule pathway.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "43",
+   "claim": "A low percentage of hematopoietic progenitor cells are susceptible to HIV-1 infection ex vivo.",
+   "paper": "HIV\u20131 Infects Multipotent Progenitor Cells Causing Cell Death and Establishing Latent Cellular Reservoirs",
+   "bm25": 2,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 2
+  },
+  {
+   "id": "430",
+   "claim": "FoxO3a activation in neuronal death is inhibited by reactive oxygen species (ROS).",
+   "paper": "Stress-dependent regulation of FOXO transcription factors by the SIRT1 deacetylase.",
+   "bm25": 101,
+   "crve": 63,
+   "specter3": 3,
+   "merged": 21
+  },
+  {
+   "id": "44",
+   "claim": "A mutation in HNF4A leads to an increased risk of developing diabetes by the age of 14 years.",
+   "paper": "Macrosomia and Hyperinsulinaemic Hypoglycaemia in Patients with Heterozygous Mutations in the HNF4A Gene",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "444",
+   "claim": "GATA3 regulates cell cycle progression in bone marrow hematopoietic stem cells.",
+   "paper": "GATA-3 regulates hematopoietic stem cell maintenance and cell-cycle entry.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "445",
+   "claim": "GATA3 regulates self-renewal capacity in bone marrow hematopoietic stem cells.",
+   "paper": "GATA-3 regulates hematopoietic stem cell maintenance and cell-cycle entry.",
+   "bm25": 9,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 3
+  },
+  {
+   "id": "449",
+   "claim": "Gastric lavage is an effective treatment for acute paraquat poisoning.",
+   "paper": "Effect of activated charcoal hemoperfusion on renal function in patients with paraquat poisoning.",
+   "bm25": 7,
+   "crve": 7,
+   "specter3": 7,
+   "merged": 7
+  },
+  {
+   "id": "45",
+   "claim": "A mutation in HNF4A leads to an increased risk of diabetes by the age of 14 years.",
+   "paper": "Macrosomia and Hyperinsulinaemic Hypoglycaemia in Patients with Heterozygous Mutations in the HNF4A Gene",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "455",
+   "claim": "Genes involved in pre-mRNA splicing have a significant impact on genome stability.",
+   "paper": "A genome-wide siRNA screen reveals diverse cellular processes and pathways that mediate genome stability.",
+   "bm25": 14,
+   "crve": 14,
+   "specter3": 2,
+   "merged": 7
+  },
+  {
+   "id": "456",
+   "claim": "Genes regulated by Esrrb transcription factor are sensitive to Mbd3 function.",
+   "paper": "An Oct4-Centered Protein Interaction Network in Embryonic Stem Cells",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 9,
+   "merged": 2
+  },
+  {
+   "id": "46",
+   "claim": "A single nucleotide variant the gene DGKK is strongly associated with increased risk of hypospadias.",
+   "paper": "Common variants in DGKK are strongly associated with risk of hypospadias",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "461",
+   "claim": "Genetic deletion of JAM-A increases gut permeability.",
+   "paper": "Compromised intestinal epithelial barrier induces adaptive immune compensation that protects from colitis.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "463",
+   "claim": "Genomic aberrations of metastases provide information for targeted therapy.",
+   "paper": "Evolution of metastasis revealed by mutational landscapes of chemically induced skin cancers",
+   "bm25": 10,
+   "crve": 6,
+   "specter3": 6,
+   "merged": 4
+  },
+  {
+   "id": "466",
+   "claim": "Genomic sequences involved in alternative splicing responsible for Hutchinson-Gilford progeria syndrome (HGPS) are abundant in the ''progerinonly'' allele of Lmna knock-in models.",
+   "paper": "Reversal of the cellular phenotype in the premature aging disease Hutchinson-Gilford progeria syndrome",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "469",
+   "claim": "Glial calcium waves influence seizures.",
+   "paper": "An Excitatory Loop with Astrocytes Contributes to Drive Neurons to Seizure Threshold",
+   "bm25": 7,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 2
+  },
+  {
+   "id": "47",
+   "claim": "A strong bias in the phage genome locations where the spacers were derived has been observed in many CRISPR subtypes that confer the immunity to phage.",
+   "paper": "Strong bias in the bacterial CRISPR elements that confer immunity to phage.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "470",
+   "claim": "Glioblastoma multiforme (GBM) is characterized by extensive invasion, rapid growth, necrosis, and angiogenesis.",
+   "paper": "Guanylate binding protein 1 is a novel effector of EGFR-driven invasion in glioblastoma",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 4,
+   "merged": 1
+  },
+  {
+   "id": "473",
+   "claim": "Glycan adaptation involves insertion-deletion events.",
+   "paper": "Broad neutralization coverage of HIV by multiple highly potent antibodies",
+   "bm25": 1967,
+   "crve": 261,
+   "specter3": 1824,
+   "merged": 2302
+  },
+  {
+   "id": "474",
+   "claim": "Glycan adaptation is rarely observed in the B-cell repertoire.",
+   "paper": "Broad neutralization coverage of HIV by multiple highly potent antibodies",
+   "bm25": 339,
+   "crve": 27,
+   "specter3": 125,
+   "merged": 164
+  },
+  {
+   "id": "479",
+   "claim": "Gpr124 increases BBB breakdown in mouse models of ischemic stroke.",
+   "paper": "Gpr124 is essential for blood\u2013brain barrier integrity in central nervous system disease",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "480",
+   "claim": "Gpr124 suppresses BBB breakdown in mouse models of ischemic stroke.",
+   "paper": "Gpr124 is essential for blood\u2013brain barrier integrity in central nervous system disease",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "482",
+   "claim": "Guanine nucleotide exchange factors (GEFs) mediate RhoA activation in response to tensional forces on fibronectin-binding integrins.",
+   "paper": "The Rho GEFs LARG and GEF-H1 regulate the mechanical response to force on integrins",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "483",
+   "claim": "H.pylori-mediated gastric cancer occurs due to the accumulation of mutations in host epithelial cells.",
+   "paper": "Helicobacter pylori infection triggers aberrant expression of activation-induced cytidine deaminase in gastric epithelium",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 2,
+   "merged": 1
+  },
+  {
+   "id": "488",
+   "claim": "HAND2 methylation is a key step in early endometrial carcinogenesis.",
+   "paper": "Role of DNA Methylation and Epigenetic Silencing of HAND2 in Endometrial Cancer Development",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "489",
+   "claim": "HIV trans-activator protein (TAT) effectively transports large and small molecules across cellular membranes into larger populations of neurons.",
+   "paper": "Suppression of inflammatory and neuropathic pain by uncoupling CRMP-2 from the presynaptic Ca2+ channel complex",
+   "bm25": 6,
+   "crve": 6,
+   "specter3": 12,
+   "merged": 8
+  },
+  {
+   "id": "490",
+   "claim": "HNF4A mutations are associated with macrosomia in infancy.",
+   "paper": "Macrosomia and Hyperinsulinaemic Hypoglycaemia in Patients with Heterozygous Mutations in the HNF4A Gene",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "494",
+   "claim": "HSCT-T dosage may not be diagnostic if the onset of symptoms occurs less than 3 hours before AMI.",
+   "paper": "Diagnostic accuracy of single baseline measurement of Elecsys Troponin T high-sensitive assay for diagnosis of acute myocardial infarction in emergency department: systematic review and meta-analysis",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "495",
+   "claim": "Having a main partner improves HIV outcomes.",
+   "paper": "Stable partnership and progression to AIDS or death in HIV infected patients receiving highly active antiretroviral therapy: Swiss HIV cohort study.",
+   "bm25": 6,
+   "crve": 3,
+   "specter3": 1,
+   "merged": 2
+  },
+  {
+   "id": "498",
+   "claim": "Having a main partner worsens HIV outcomes.",
+   "paper": "Stable partnership and progression to AIDS or death in HIV infected patients receiving highly active antiretroviral therapy: Swiss HIV cohort study.",
+   "bm25": 7,
+   "crve": 6,
+   "specter3": 1,
+   "merged": 2
+  },
+  {
+   "id": "499",
+   "claim": "HbA1c consistently overestimates glycemic control in black individuals with Sickle cell trait (SCT).",
+   "paper": "Association of Sickle Cell Trait With Hemoglobin A1c in African Americans",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "500",
+   "claim": "Headaches are correlated with cognitive impairment.",
+   "paper": "Headache, migraine, and structural brain lesions and function: population based Epidemiology of Vascular Ageing-MRI study",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "504",
+   "claim": "Healthy volunteers exhibit rapid and transient increase of cellular ATP after being bolus-injected with fructose.",
+   "paper": "Alterations in liver ATP homeostasis in human nonalcoholic steatohepatitis: a pilot study.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 2,
+   "merged": 1
+  },
+  {
+   "id": "505",
+   "claim": "Helicobacter pylori-induced aberrant NF-kB-dependent expression of activation-induced cytidine deaminase contributes to the mutagenesis of host DNA.",
+   "paper": "Helicobacter pylori infection triggers aberrant expression of activation-induced cytidine deaminase in gastric epithelium",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "529",
+   "claim": "Human embryonic stem cells give rise to cell types from all three embryonic germ layers.",
+   "paper": "Establishment and in vitro differentiation of a new embryonic stem cell line from human blastocyst.",
+   "bm25": 3,
+   "crve": 2,
+   "specter3": 2,
+   "merged": 2
+  },
+  {
+   "id": "530",
+   "claim": "Human embryonic stem cells give rise to cell types from the outer embryonic germ layer, but not the other two layers.",
+   "paper": "Establishment and in vitro differentiation of a new embryonic stem cell line from human blastocyst.",
+   "bm25": 3,
+   "crve": 2,
+   "specter3": 3,
+   "merged": 3
+  },
+  {
+   "id": "531",
+   "claim": "Human embryonic stem cells have the capacity to give rise to differentiated progeny representative of all three embryonic germ layers.",
+   "paper": "Clonally derived human embryonic stem cell lines maintain pluripotency and proliferative potential for prolonged periods of culture.",
+   "bm25": 2,
+   "crve": 1,
+   "specter3": 2,
+   "merged": 2
+  },
+  {
+   "id": "537",
+   "claim": "Hypocretin neurones suppress panicprone state in rats.",
+   "paper": "A KEY ROLE FOR OREXIN IN PANIC ANXIETY",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "545",
+   "claim": "IFIT1 speeds viral replication by allowing for the proliferation of mis-capped viral RNAs.",
+   "paper": "A Conserved Histidine in the RNA Sensor RIG-I Controls Immune Tolerance to N1-2'O-Methylated Self RNA.",
+   "bm25": 6,
+   "crve": 6,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "548",
+   "claim": "IL-6 signaling plays a major role in atherosclerotic cardiovascular disease.",
+   "paper": "Interleukin-6 receptor pathways in coronary heart disease: a collaborative meta-analysis of 82 studies",
+   "bm25": 78,
+   "crve": 53,
+   "specter3": 1,
+   "merged": 7
+  },
+  {
+   "id": "550",
+   "claim": "ITAM phosphorylation allows for the transfer of the T cell receptor (TCR) signal from the echo-domain to the cytoplasmic tail of the T cell receptor (TCR).",
+   "paper": "Full activation of the T cell receptor requires both clustering and conformational changes at CD3.",
+   "bm25": 2,
+   "crve": 4,
+   "specter3": 4,
+   "merged": 2
+  },
+  {
+   "id": "553",
+   "claim": "IgA plasma cells that are specific for transglutaminase 2 are scarce in the duodenal mucosa of celiac disease patients when the disease is active.",
+   "paper": "High abundance of plasma cells secreting transglutaminase 2\u2013specific IgA autoantibodies with limited somatic hypermutation in celiac disease intestinal lesions",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "555",
+   "claim": "Immune complex triggered cell death leads to extracellular release of nuclear DNA.",
+   "paper": "Neutrophil extracellular traps enriched in oxidized mitochondrial DNA are interferogenic and contribute to lupus-like disease",
+   "bm25": 7,
+   "crve": 7,
+   "specter3": 2,
+   "merged": 3
+  },
+  {
+   "id": "557",
+   "claim": "Immune complex triggered cell death leads to sequestration of oxidized mitochondrial DNA.",
+   "paper": "Neutrophil extracellular traps enriched in oxidized mitochondrial DNA are interferogenic and contribute to lupus-like disease",
+   "bm25": 2,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "559",
+   "claim": "Immune responses in immune cells are geographically segregated.",
+   "paper": "Inflammatory signaling in human Tuberculosis granulomas is spatially organized",
+   "bm25": 399,
+   "crve": 404,
+   "specter3": 128,
+   "merged": 221
+  },
+  {
+   "id": "565",
+   "claim": "In S. cerevisiae, the absence of RNA surveillance pathways causes sensitivity to high iron conditions.",
+   "paper": "Multiple RNA surveillance pathways limit aberrant expression of iron uptake mRNAs and prevent iron toxicity in S. cerevisiae.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "566",
+   "claim": "In S. cerevisiae, the absence of RNA surveillance pathways reduces sensitivity to high iron conditions.",
+   "paper": "Multiple RNA surveillance pathways limit aberrant expression of iron uptake mRNAs and prevent iron toxicity in S. cerevisiae.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "568",
+   "claim": "In a naive state, blocking Wingless-Int-1 secretion from mouse embryonic stem cells inhibits self-renewal of the mouse embryonic stem cells.",
+   "paper": "Embryonic stem cells require Wnt proteins to prevent differentiation to epiblast stem cells",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "572",
+   "claim": "In chronic viral infections or tumors, peptides that selectively inhibit PTPRS can be utilized to boost insufficient activity of pDCs.",
+   "paper": "Modulation of the proteoglycan receptor PTP\u03c3 promotes recovery after spinal cord injury",
+   "bm25": 309,
+   "crve": 324,
+   "specter3": 11,
+   "merged": 21
+  },
+  {
+   "id": "573",
+   "claim": "In domesticated populations of Saccharomyces cerevisiae, segmental aneuploidy is very common.",
+   "paper": "Domestication and Divergence of Saccharomyces cerevisiae Beer Yeasts",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 14,
+   "merged": 2
+  },
+  {
+   "id": "574",
+   "claim": "In domesticated populations of Saccharomyces cerevisiae, segmental aneuploidy occurs infrequently.",
+   "paper": "Domestication and Divergence of Saccharomyces cerevisiae Beer Yeasts",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 18,
+   "merged": 1
+  },
+  {
+   "id": "576",
+   "claim": "In melanoma, anti-CTLA-4 treatment reinvigorates exhausted PD-1+Eomes+CD8 T cells.",
+   "paper": "Radiation and Dual Checkpoint Blockade Activates Non-Redundant Immune Mechanisms in Cancer",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "58",
+   "claim": "APOE4 expression in iPSC-derived neurons results in decreased tau phosphorylation.",
+   "paper": "Gain of toxic Apolipoprotein E4 effects in Human iPSC-Derived Neurons Is Ameliorated by a Small-Molecule Structure Corrector",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "580",
+   "claim": "In pediatric tissue, most T cells are naive T cell emigrants from the thymus.",
+   "paper": "Early life compartmentalization of human T cell differentiation and regulatory function in mucosal and lymphoid tissues",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "582",
+   "claim": "In rhesus macaques, daily subcutaneous injections of emtricitabine are ineffective at protecting against rectally transmitted simian-human immunodeficiency virus.",
+   "paper": "Prevention of Rectal SHIV Transmission in Macaques by Daily or Intermittent Prophylaxis with Emtricitabine and Tenofovir ",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "584",
+   "claim": "In rhesus macaques, daily subcutaneous injections of tenofovir protects against rectally transmitted simian-human immunodeficiency virus.",
+   "paper": "Prevention of Rectal SHIV Transmission in Macaques by Daily or Intermittent Prophylaxis with Emtricitabine and Tenofovir ",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "588",
+   "claim": "In transgenic mice harboring green florescent protein under the control of the Sox2 promoter, more than 50 percent of the cells with green florescent colocalize with cell proliferation markers.",
+   "paper": "Cell Stem Cell Article In Vivo Fate Analysis Reveals the Multipotent and Self-Renewal Capacities of Sox2 + Neural Stem Cells in the Adult Hippocampus",
+   "bm25": 3,
+   "crve": 4,
+   "specter3": 1,
+   "merged": 2
+  },
+  {
+   "id": "591",
+   "claim": "Incidence of 10/66 dementia is higher than the incidence of DSM-IV dementia.",
+   "paper": "Dementia incidence and mortality in middle-income countries, and associations with indicators of cognitive reserve: a 10/66 Dementia Research Group population-based cohort study",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "592",
+   "claim": "Incidence of 10/66 dementia is lower than the incidence of DSM-IV dementia.",
+   "paper": "Dementia incidence and mortality in middle-income countries, and associations with indicators of cognitive reserve: a 10/66 Dementia Research Group population-based cohort study",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "60",
+   "claim": "ART has no effect on the infectiveness of HIV-positive people.",
+   "paper": "HIV Treatment as Prevention: Systematic Comparison of Mathematical Models of the Potential Impact of Antiretroviral Therapy on HIV Incidence in South Africa",
+   "bm25": 3,
+   "crve": 2,
+   "specter3": 1,
+   "merged": 2
+  },
+  {
+   "id": "602",
+   "claim": "Increase of p62 in prostate tumor stroma results in defective autophagy.",
+   "paper": "p62/SQSTM1 by Binding to Vitamin D Receptor Inhibits Hepatic Stellate Cell Activity, Fibrosis, and Liver Cancer.",
+   "bm25": 20,
+   "crve": 24,
+   "specter3": 9,
+   "merged": 10
+  },
+  {
+   "id": "603",
+   "claim": "Increased LDL receptors plays a role in the reduction of plasma Lp(a).",
+   "paper": "Effects of PCSK9 Inhibition With Alirocumab on Lipoprotein Metabolism in Healthy Humans",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "609",
+   "claim": "Increased flux of microbial products provokes immune responses.",
+   "paper": "Compromised intestinal epithelial barrier induces adaptive immune compensation that protects from colitis.",
+   "bm25": 107,
+   "crve": 140,
+   "specter3": 55,
+   "merged": 54
+  },
+  {
+   "id": "61",
+   "claim": "ART substantially reduces infectiveness of HIV-positive people.",
+   "paper": "HIV Treatment as Prevention: Systematic Comparison of Mathematical Models of the Potential Impact of Antiretroviral Therapy on HIV Incidence in South Africa",
+   "bm25": 2,
+   "crve": 1,
+   "specter3": 2,
+   "merged": 2
+  },
+  {
+   "id": "610",
+   "claim": "Increased flux of microbial products suppresses immune responses.",
+   "paper": "Compromised intestinal epithelial barrier induces adaptive immune compensation that protects from colitis.",
+   "bm25": 146,
+   "crve": 178,
+   "specter3": 45,
+   "merged": 65
+  },
+  {
+   "id": "611",
+   "claim": "Increased lipolysis leads to higher P38 phosphorylation in adipose tissue.",
+   "paper": "Activation of AMPK\u03b12 in adipocytes is essential for nicotine-induced insulin resistance in vivo",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "612",
+   "claim": "Increased microtubule acetylation exacerbates LRRK2 Roc-COR domain mutation induced locomotor deficits.",
+   "paper": "Increasing microtubule acetylation rescues axonal transport and locomotor deficits caused by LRRK2 Roc-COR domain mutations",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "614",
+   "claim": "Increased microtubule acetylation repairs interference of axonal transport caused by LRRK2 Roc-COR domain mutations.",
+   "paper": "Increasing microtubule acetylation rescues axonal transport and locomotor deficits caused by LRRK2 Roc-COR domain mutations",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "615",
+   "claim": "Increased microtubule acetylation worsens interference of axonal transport caused by LRRK2 Roc-COR domain mutations.",
+   "paper": "Increasing microtubule acetylation rescues axonal transport and locomotor deficits caused by LRRK2 Roc-COR domain mutations",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "618",
+   "claim": "Increased purity of cytoplasmic membranes isolated from overexpressors is indicated by stronger spots for OmpF in 2D BN-PAGE gels.",
+   "paper": "Identification of a Multicomponent Complex Required for Outer Membrane Biogenesis in Escherichia coli",
+   "bm25": 38,
+   "crve": 42,
+   "specter3": 2,
+   "merged": 2
+  },
+  {
+   "id": "621",
+   "claim": "Individuals with Alzheimers who participate in six months of physical activity improve cognitive function for up to 18 months.",
+   "paper": "Effect of physical activity on cognitive function in older adults at risk for Alzheimer disease: a randomized trial.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "622",
+   "claim": "Individuals with low serum vitamin D concentrations have decreased risk of multiple sclerosis.",
+   "paper": "Past exposure to sun, skin phenotype, and risk of multiple sclerosis: case-control study.",
+   "bm25": 16,
+   "crve": 10,
+   "specter3": 2,
+   "merged": 6
+  },
+  {
+   "id": "624",
+   "claim": "Induced hepatic stem cells possess the potential to differentiate into cholangiocytic cells.",
+   "paper": "Reprogramming fibroblasts into bipotential hepatic stem cells by defined factors.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "625",
+   "claim": "Induced hepatic stem cells possess the potential to differentiate into hepatocytic cells.",
+   "paper": "Reprogramming fibroblasts into bipotential hepatic stem cells by defined factors.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "631",
+   "claim": "Inhibiting HDAC6 increases survival of mice with ARID1A mutated tumors.",
+   "paper": "ARID1A-mutated ovarian cancers depend on HDAC6 activity",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "632",
+   "claim": "Inhibiting focal adhesion formation enables cells to convert mechanical strain into eventual scarring.",
+   "paper": "Focal adhesion kinase links mechanical force to skin fibrosis via inflammatory signaling",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "633",
+   "claim": "Inhibiting focal adhesion formation increases the rate at which cells convert mechanical strain into inflammation and fibrosis.",
+   "paper": "Focal adhesion kinase links mechanical force to skin fibrosis via inflammatory signaling",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "635",
+   "claim": "Inhibiting glucose-6-phospate dehydrogenase improves lipogenesis by deactivating LKB1-AMPK signaling.",
+   "paper": "6-phosphogluconate dehydrogenase links oxidative PPP, lipogenesis and tumor growth by inhibiting LKB1-AMPK signaling",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "638",
+   "claim": "Input from  mental and physical health care professionals is not effective at decreasing homelessness.",
+   "paper": "Mental health problems of homeless children and families: longitudinal study.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 3,
+   "merged": 2
+  },
+  {
+   "id": "640",
+   "claim": "Inside the body, falciparum parasites reproduce asexually.",
+   "paper": "Malaria biology and disease pathogenesis: insights for new treatments",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 2,
+   "merged": 1
+  },
+  {
+   "id": "647",
+   "claim": "Integrated care is ineffective at tackling multiple comorbidities.",
+   "paper": "Functional outcomes of multi-condition collaborative care and successful ageing: results of randomised trial",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "648",
+   "claim": "Integrated care is successful at tackling multiple comorbidities.",
+   "paper": "Functional outcomes of multi-condition collaborative care and successful ageing: results of randomised trial",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "651",
+   "claim": "Interferon stimulated genes (ISGs) Irf1, Irg1, Ifi27, and Rsad2 encourage West Nile virus replication in cortical neurons.",
+   "paper": "Differential innate immune response programs in neuronal subtypes determine susceptibility to infection in the brain by positive stranded RNA viruses",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "652",
+   "claim": "Interferon stimulated genes (ISGs) Irf1, Irg1, Ifi27, and Rsad2 inhibit West Nile virus replication in cortical neurons.",
+   "paper": "Differential innate immune response programs in neuronal subtypes determine susceptibility to infection in the brain by positive stranded RNA viruses",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "653",
+   "claim": "Interleukin-18 plays an important role in the pathogenesis of atherosclerosis.",
+   "paper": "Interleukin 18 function in atherosclerosis is mediated by the interleukin 18 receptor and the Na-Cl co-transporter",
+   "bm25": 3,
+   "crve": 5,
+   "specter3": 2,
+   "merged": 2
+  },
+  {
+   "id": "657",
+   "claim": "Intramembrane cleavage by signal peptide peptidase aids in the degradation of proteins with a complex membrane orientation.",
+   "paper": "Ubiquitin-dependent intramembrane rhomboid protease promotes ERAD of membrane proteins.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "665",
+   "claim": "KRT17 modulates the expression of the transcriptional regulator AIRE in diseased epithelia.",
+   "paper": "Keratin-dependent regulation of Aire and gene expression in skin tumor keratinocytes",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "67",
+   "claim": "Activated Cdk5 phosphorylates the ATM protein in response to DNA damage.",
+   "paper": "Phosphorylation of ATM by Cdk5 mediates DNA damage signaling and regulates neuronal death",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "68",
+   "claim": "Activated Cdk5 regulates DNA damage-induced neuronal death.",
+   "paper": "Phosphorylation of ATM by Cdk5 mediates DNA damage signaling and regulates neuronal death",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "685",
+   "claim": "Lamins are associated with nuclear membrane structure maintenance.",
+   "paper": "Autophagy mediates degradation of nuclear lamina",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 3,
+   "merged": 1
+  },
+  {
+   "id": "686",
+   "claim": "Lamins are found within the inner layer of the mitochondrial membrane of all cells.",
+   "paper": "Autophagy mediates degradation of nuclear lamina",
+   "bm25": 6,
+   "crve": 6,
+   "specter3": 9,
+   "merged": 3
+  },
+  {
+   "id": "687",
+   "claim": "Lamins are found within the inner layer of the nuclear membrane of all cells.",
+   "paper": "Autophagy mediates degradation of nuclear lamina",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 2,
+   "merged": 1
+  },
+  {
+   "id": "688",
+   "claim": "Lamins have no effect on nuclear membrane structure maintenance.",
+   "paper": "Autophagy mediates degradation of nuclear lamina",
+   "bm25": 1,
+   "crve": 2,
+   "specter3": 3,
+   "merged": 2
+  },
+  {
+   "id": "69",
+   "claim": "Activation of PPM1D enhances p53 function.",
+   "paper": "Exome sequencing identifies somatic gain-of-function PPM1D mutations in brainstem gliomas",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "694",
+   "claim": "Lice attenuated SIV vaccines induce a stronger antigen-specific T cell response in lymph node cells.",
+   "paper": "Lymph node T cell responses predict the efficacy of live attenuated SIV vaccines",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "698",
+   "claim": "Lmna knock-in models are appropriate for testing therapeutic approaches against Hutchinson-Gilford progeria syndrome (HGPS).",
+   "paper": "Reversal of the cellular phenotype in the premature aging disease Hutchinson-Gilford progeria syndrome",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "703",
+   "claim": "Localization of PIN1 in the roots of Arabidopsis requires VPS9a",
+   "paper": "Generation of cell polarity in plants links endocytosis, auxin distribution and cell fate decisions",
+   "bm25": 3,
+   "crve": 3,
+   "specter3": 1,
+   "merged": 2
+  },
+  {
+   "id": "713",
+   "claim": "Low expression of miR7a does not repress target genes or exert a biological function in ovaries.",
+   "paper": "Assessing the ceRNA hypothesis with quantitative measurements of miRNA and target abundance.",
+   "bm25": 13,
+   "crve": 8,
+   "specter3": 26,
+   "merged": 3
+  },
+  {
+   "id": "714",
+   "claim": "Low expression of miR7a does not repress target genes or exert a biological function in testis.",
+   "paper": "Assessing the ceRNA hypothesis with quantitative measurements of miRNA and target abundance.",
+   "bm25": 13,
+   "crve": 8,
+   "specter3": 28,
+   "merged": 5
+  },
+  {
+   "id": "717",
+   "claim": "Low nucleosome occupancy correlates with high methylation levels across species.",
+   "paper": "Dnmt1-Independent CG Methylation Contributes to Nucleosome Positioning in Diverse Eukaryotes",
+   "bm25": 2,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "736",
+   "claim": "MFGE8 regulates fat absorption by binding to av-Beta3 and av-Beta5 integrins.",
+   "paper": "Mfge8 promotes obesity by mediating the uptake of dietary fats and serum fatty acids",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "737",
+   "claim": "MICAL redox enzymes regulate actin dynamics in many cell types.",
+   "paper": "Differential regulation of actin microfilaments by human MICAL proteins.",
+   "bm25": 2,
+   "crve": 2,
+   "specter3": 2,
+   "merged": 2
+  },
+  {
+   "id": "738",
+   "claim": "MICAL redox enzymes regulate actin dynamics.",
+   "paper": "Differential regulation of actin microfilaments by human MICAL proteins.",
+   "bm25": 2,
+   "crve": 2,
+   "specter3": 2,
+   "merged": 2
+  },
+  {
+   "id": "740",
+   "claim": "MUC1-C activates the NF-\u03baB p65 signaling pathway by interacting with I\u03baB kinase \u00df.",
+   "paper": "MUC1 oncoprotein activates the I\u03baB kinase \u03b2 complex and constitutive NF-\u03baB signalling",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "749",
+   "claim": "Major antigen-induced signals from the T cell receptor and secondary signals from costimulatory receptors are required for T cell activation.",
+   "paper": "CD28 Costimulation: From Mechanism to Therapy.",
+   "bm25": 52,
+   "crve": 29,
+   "specter3": 25,
+   "merged": 31
+  },
+  {
+   "id": "751",
+   "claim": "Major vault protein (MVP) leads to more aggressive tumors by regulating the sorting of tumor suppressive miR-193a into extracellular vesicles (EVs).",
+   "paper": "MVP-mediated exosomal sorting of miR-193a promotes colon cancer progression",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "752",
+   "claim": "Major vault protein regulates sorting of tumor suppressive miR-193a into EVs.",
+   "paper": "MVP-mediated exosomal sorting of miR-193a promotes colon cancer progression",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "758",
+   "claim": "Marmosets have a brain region homologous to Broca's area.",
+   "paper": "Responses of primate frontal cortex neurons during natural vocal communication.",
+   "bm25": 3,
+   "crve": 3,
+   "specter3": 4,
+   "merged": 3
+  },
+  {
+   "id": "762",
+   "claim": "Measuring routine outcomes is more beneficial to clinical practice than assessing treatment adherence.",
+   "paper": "Anxiety",
+   "bm25": 14,
+   "crve": 4,
+   "specter3": 2,
+   "merged": 4
+  },
+  {
+   "id": "764",
+   "claim": "Medications to treat obesity are highly effective.",
+   "paper": "Long term pharmacotherapy for obesity and overweight: updated meta-analysis.",
+   "bm25": 87,
+   "crve": 101,
+   "specter3": 1,
+   "merged": 13
+  },
+  {
+   "id": "765",
+   "claim": "Medications to treat obesity do not have side effects.",
+   "paper": "Long term pharmacotherapy for obesity and overweight: updated meta-analysis.",
+   "bm25": 69,
+   "crve": 91,
+   "specter3": 2,
+   "merged": 14
+  },
+  {
+   "id": "766",
+   "claim": "Medications to treat obesity have unwanted side effects.",
+   "paper": "Long term pharmacotherapy for obesity and overweight: updated meta-analysis.",
+   "bm25": 72,
+   "crve": 45,
+   "specter3": 2,
+   "merged": 11
+  },
+  {
+   "id": "771",
+   "claim": "Metastatic colorectal cancer treated with a single agent fluoropyrimidines resulted in similar efficacy and better quality of life when compared with oxaliplatin-based chemotherapy in elderly patients.",
+   "paper": "Chemotherapy options in elderly and frail patients with metastatic colorectal cancer (MRC FOCUS2): an open-label, randomised factorial trial",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "772",
+   "claim": "Mice are incapable of producing neutralizing antibodies in reponse to the Chikungunya virus (CHIKV) produced in mosquitos.",
+   "paper": "A chikungunya fever vaccine utilizing an insect-specific virus platform",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "774",
+   "claim": "Mice defective for deoxyribonucleic acid (DNA) polymerase I (polI) fail to reveal increased sensitivity to ionizing radiation (IR).",
+   "paper": "Nonoverlapping functions of DNA polymerases mu, lambda, and terminal deoxynucleotidyltransferase during immunoglobulin V(D)J recombination in vivo.",
+   "bm25": 76,
+   "crve": 80,
+   "specter3": 40,
+   "merged": 36
+  },
+  {
+   "id": "776",
+   "claim": "Mice defective for deoxyribonucleic acid (DNA) polymerase m (polm) fail to reveal increased sensitivity to ionizing radiation (IR).",
+   "paper": "Nonoverlapping functions of DNA polymerases mu, lambda, and terminal deoxynucleotidyltransferase during immunoglobulin V(D)J recombination in vivo.",
+   "bm25": 86,
+   "crve": 88,
+   "specter3": 24,
+   "merged": 30
+  },
+  {
+   "id": "777",
+   "claim": "Mice defective for deoxyribonucleic acid (DNA) polymerase m (polm) reveal increased sensitivity to ionizing radiation (IR).",
+   "paper": "Nonoverlapping functions of DNA polymerases mu, lambda, and terminal deoxynucleotidyltransferase during immunoglobulin V(D)J recombination in vivo.",
+   "bm25": 79,
+   "crve": 81,
+   "specter3": 34,
+   "merged": 33
+  },
+  {
+   "id": "795",
+   "claim": "Mitochondria play a major role in apoptosis.",
+   "paper": "Mitochondria: Dynamic Organelles in Disease, Aging, and Development",
+   "bm25": 6,
+   "crve": 1,
+   "specter3": 8,
+   "merged": 3
+  },
+  {
+   "id": "797",
+   "claim": "Mitochondria play a major role in energy production.",
+   "paper": "Mitochondria: Dynamic Organelles in Disease, Aging, and Development",
+   "bm25": 7,
+   "crve": 7,
+   "specter3": 2,
+   "merged": 2
+  },
+  {
+   "id": "798",
+   "claim": "Mitochondria play a trivial role in calcium homeostasis.",
+   "paper": "Mitochondria: Dynamic Organelles in Disease, Aging, and Development",
+   "bm25": 4,
+   "crve": 3,
+   "specter3": 3,
+   "merged": 2
+  },
+  {
+   "id": "801",
+   "claim": "Monoclonal antibody targeting of N-cadherin encourages castration resistance.",
+   "paper": "Monoclonal antibody targeting of N-cadherin inhibits prostate cancer growth, metastasis and castration resistance",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "802",
+   "claim": "Monoclonal antibody targeting of N-cadherin encourages metastasis.",
+   "paper": "Monoclonal antibody targeting of N-cadherin inhibits prostate cancer growth, metastasis and castration resistance",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "803",
+   "claim": "Monoclonal antibody targeting of N-cadherin inhibits castration resistance.",
+   "paper": "Monoclonal antibody targeting of N-cadherin inhibits prostate cancer growth, metastasis and castration resistance",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "804",
+   "claim": "Monoclonal antibody targeting of N-cadherin inhibits growth.",
+   "paper": "Monoclonal antibody targeting of N-cadherin inhibits prostate cancer growth, metastasis and castration resistance",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "810",
+   "claim": "Mouse models can be generated using \"artificial spermatids.\"",
+   "paper": "Generation of Genetically Modified Mice by Oocyte Injection of Androgenetic Haploid Embryonic Stem Cells",
+   "bm25": 92,
+   "crve": 112,
+   "specter3": 2,
+   "merged": 10
+  },
+  {
+   "id": "812",
+   "claim": "Mutant mice lacking SVCT2 have severely reduced ascorbic acid levels in both brain and adrenals.",
+   "paper": "Ascorbic-acid transporter Slc23a1 is essential for vitamin C transport into the brain and for perinatal survival",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "815",
+   "claim": "Mutations in RIM1 decrease levels of IME1 RNA.",
+   "paper": "Molecular characterization of the yeast meiotic regulatory gene RIM1.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "816",
+   "claim": "Mutations in RIM1 raise levels of IME1 RNA.",
+   "paper": "Molecular characterization of the yeast meiotic regulatory gene RIM1.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "817",
+   "claim": "Myelin sheaths are lipid-rich cellular structures.",
+   "paper": "Label-free in vivo imaging of myelinated axons in health and disease with spectral confocal reflectance microscopy",
+   "bm25": 10,
+   "crve": 5,
+   "specter3": 4,
+   "merged": 2
+  },
+  {
+   "id": "818",
+   "claim": "Myelin sheaths play a role in action potential propagation.",
+   "paper": "Label-free in vivo imaging of myelinated axons in health and disease with spectral confocal reflectance microscopy",
+   "bm25": 6,
+   "crve": 8,
+   "specter3": 2,
+   "merged": 1
+  },
+  {
+   "id": "822",
+   "claim": "N348I mutations cause resistance to nevirapine.",
+   "paper": "N348I in the Connection Domain of HIV-1 Reverse Transcriptase Confers Zidovudine and Nevirapine Resistance",
+   "bm25": 2,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 2
+  },
+  {
+   "id": "825",
+   "claim": "N348I mutations reduce resistance to nevirapine.",
+   "paper": "N348I in the Connection Domain of HIV-1 Reverse Transcriptase Confers Zidovudine and Nevirapine Resistance",
+   "bm25": 2,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 2
+  },
+  {
+   "id": "835",
+   "claim": "NR5A2 does not play a role in development of endometrial tissues.",
+   "paper": "Liver receptor homolog-1 is essential for pregnancy",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "838",
+   "claim": "NR5A2 is important in reverse cholesterol transport in humans.",
+   "paper": "Liver receptor homolog-1 is essential for pregnancy",
+   "bm25": 4,
+   "crve": 5,
+   "specter3": 42,
+   "merged": 10
+  },
+  {
+   "id": "844",
+   "claim": "Neutrophil extracellular trap (NET) antigens may contain the targeted autoantigens PR3 and MPO.",
+   "paper": "Netting neutrophils in autoimmune small-vessel vasculitis",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "846",
+   "claim": "Neutrophils produce IL-1\u03b2 in response to large particles.",
+   "paper": "Reactive Oxygen Species Localization Programs Inflammation to Clear Microbes of Different Size",
+   "bm25": 2,
+   "crve": 1,
+   "specter3": 2,
+   "merged": 1
+  },
+  {
+   "id": "853",
+   "claim": "Nonhuman primates are incapable of producing neutralizing antibodies in reponse to the Eilat virus (EILV) produced in mosquitos.",
+   "paper": "A chikungunya fever vaccine utilizing an insect-specific virus platform",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "855",
+   "claim": "Noninvasive positive pressure ventilation is not predictive of acute respiratory failure after solid organ transplantation.",
+   "paper": "Noninvasive ventilation for treatment of acute respiratory failure in patients undergoing solid organ transplantation: a randomized trial.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "856",
+   "claim": "Nonsteroidal antinflammatory drugs are ineffective as cancer treatments.",
+   "paper": "Association of aspirin and NSAID use with risk of colorectal cancer according to genetic variants.",
+   "bm25": 16,
+   "crve": 4,
+   "specter3": 5,
+   "merged": 3
+  },
+  {
+   "id": "857",
+   "claim": "Nonsteroidal antinflammatory drugs show potential anticancer indications.",
+   "paper": "Association of aspirin and NSAID use with risk of colorectal cancer according to genetic variants.",
+   "bm25": 73,
+   "crve": 17,
+   "specter3": 3,
+   "merged": 5
+  },
+  {
+   "id": "858",
+   "claim": "Normal expression of RUNX1 causes tumorsupressing effects.",
+   "paper": "Reverse engineering of TLX oncogenic transcriptional networks identifies RUNX1 as tumor suppressor in T-ALL",
+   "bm25": 4,
+   "crve": 2,
+   "specter3": 1,
+   "merged": 3
+  },
+  {
+   "id": "860",
+   "claim": "Normal granulomas form in the absence of TNF in Zebrafish.",
+   "paper": "Tumor necrosis factor signaling mediates resistance to mycobacteria by inhibiting bacterial growth and macrophage death.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "861",
+   "claim": "Normal granulomas form in the presence of TNF in Zebrafish.",
+   "paper": "Tumor necrosis factor signaling mediates resistance to mycobacteria by inhibiting bacterial growth and macrophage death.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "867",
+   "claim": "Oat tolerant coeliac patients may have oat specific inflammatory cells in their small bowel mucosa.",
+   "paper": "The Molecular Basis for Oat Intolerance in Patients with Celiac Disease",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "877",
+   "claim": "Occipital activation levels are associated with auditory spatial performance in parietal regions of the brain.",
+   "paper": "A Functional Neuroimaging Study of Sound Localization: Visual Cortex Activity Predicts Performance in Early-Blind Individuals",
+   "bm25": 2,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "893",
+   "claim": "Osteocytes have an essential role in G-CSF induced HSPC mobilization.",
+   "paper": "Matrix-embedded osteocytes regulate mobilization of hematopoietic stem/progenitor cells.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "894",
+   "claim": "Osteoparthritis (OA) is characterized by degeneration of articular cartilage, joint edge, and subchondral bone hyperplasia.",
+   "paper": "Effect of glucosamine on pain-related disability in patients with chronic low back pain and degenerative lumbar osteoarthritis: a randomized controlled trial.",
+   "bm25": 34,
+   "crve": 36,
+   "specter3": 27,
+   "merged": 20
+  },
+  {
+   "id": "895",
+   "claim": "Over half of the gabonese children with Schimmelpenning-Feuerstein-Mims syndrome (SFM) had a plasma lactate of more than 5mmol/L.",
+   "paper": "Assessment of Volume Depletion in Children with Malaria",
+   "bm25": 2,
+   "crve": 3,
+   "specter3": 2,
+   "merged": 1
+  },
+  {
+   "id": "896",
+   "claim": "Overexpressing Cnp1 N-tail variants exacerbates the temperature-sensitive growth defect of scm3-139.",
+   "paper": "Fission Yeast Scm3: A CENP-A Receptor Required for Integrity of Subkinetochore Chromatin",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "897",
+   "claim": "Overexpressing Cnp1 N-tail variants rescues the temperature-sensitive growth defect of scm3-139.",
+   "paper": "Fission Yeast Scm3: A CENP-A Receptor Required for Integrity of Subkinetochore Chromatin",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "898",
+   "claim": "Oxidative DNA damage activates STING signalling.",
+   "paper": "Oxidative damage of DNA confers resistance to cytosolic nuclease TREX1 degradation and potentiates STING-dependent immune sensing.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "899",
+   "claim": "Oxidative DNA damage inhibits STING signalling.",
+   "paper": "Oxidative damage of DNA confers resistance to cytosolic nuclease TREX1 degradation and potentiates STING-dependent immune sensing.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "901",
+   "claim": "PCSK9 inhibitors decrease plasma Lp(a) levels.",
+   "paper": "Effects of PCSK9 Inhibition With Alirocumab on Lipoprotein Metabolism in Healthy Humans",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "908",
+   "claim": "PGE 2 suppresss intestinal tumor growth by altering the expression of tumor suppressing and DNA repair genes.",
+   "paper": "Prostaglandin E2 promotes intestinal tumor growth via DNA methylation",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "91",
+   "claim": "Aged patients are less susceptible to ischaemia/reperfusion injury.",
+   "paper": "Restoration of chaperone-mediated autophagy in aging liver improves cellular maintenance and hepatic function",
+   "bm25": 410,
+   "crve": 435,
+   "specter3": 8,
+   "merged": 22
+  },
+  {
+   "id": "919",
+   "claim": "Participants who quit smoking reduce lung cancer risk by approximately 50%.",
+   "paper": "Effect of smoking reduction on lung cancer risk.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "92",
+   "claim": "Aged patients are more susceptible to ischaemia/reperfusion injury.",
+   "paper": "Restoration of chaperone-mediated autophagy in aging liver improves cellular maintenance and hepatic function",
+   "bm25": 410,
+   "crve": 446,
+   "specter3": 8,
+   "merged": 26
+  },
+  {
+   "id": "923",
+   "claim": "Patients in stable partnerships have a slower progression from HIV to AIDS.",
+   "paper": "Stable partnership and progression to AIDS or death in HIV infected patients receiving highly active antiretroviral therapy: Swiss HIV cohort study.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "925",
+   "claim": "Patients in stable partnerships progress from HIV to death at the same rate as patients not in partnerships.",
+   "paper": "Stable partnership and progression to AIDS or death in HIV infected patients receiving highly active antiretroviral therapy: Swiss HIV cohort study.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "928",
+   "claim": "Patients with microcytosis and higher erythrocyte count are more vulnerable to severe malarial anaemia when infected with Plasmodium falciparum.",
+   "paper": "Increased Microerythrocyte Count in Homozygous \u03b1+-Thalassaemia Contributes to Protection against Severe Malarial Anaemia",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "929",
+   "claim": "Patients with microcytosis and higher erythrocyte count were more resistant to severe malarial anaemia when infected with Plasmodium falciparum.",
+   "paper": "Increased Microerythrocyte Count in Homozygous \u03b1+-Thalassaemia Contributes to Protection against Severe Malarial Anaemia",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "930",
+   "claim": "Patients with panic anxiety show decreased CSF levels of hypocretin.",
+   "paper": "A KEY ROLE FOR OREXIN IN PANIC ANXIETY",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "933",
+   "claim": "Pediatric SCD patients with vaso-occlusive crisis show increased morphine use after breathing 80 ppm iNO for 4 hours.",
+   "paper": "Preliminary assessment of inhaled nitric oxide for acute vaso-occlusive crisis in pediatric patients with sickle cell disease.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "934",
+   "claim": "Perigenital skin is not the primary site of HIV acquisition.",
+   "paper": "Persistence of HIV-1 Receptor-Positive Cells after HSV-2 Reactivation: A Potential Mechanism for Increased HIV-1 Acquisition",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "938",
+   "claim": "Persister cells provide relapse resistance in cancer patients.",
+   "paper": "A framework for understanding and targeting residual disease in oncogene-driven solid cancers",
+   "bm25": 68,
+   "crve": 34,
+   "specter3": 2,
+   "merged": 15
+  },
+  {
+   "id": "939",
+   "claim": "Persistor cells are one reason for incomplete responses to Tyrosine kinase inhibitor (TKI) therapy in cancer patients.",
+   "paper": "A framework for understanding and targeting residual disease in oncogene-driven solid cancers",
+   "bm25": 77,
+   "crve": 80,
+   "specter3": 1,
+   "merged": 13
+  },
+  {
+   "id": "942",
+   "claim": "Phase information is useful for predicting donor-recipient matches in organ transplantation.",
+   "paper": "MHC Haplotype Matching for Unrelated Hematopoietic Cell Transplantation",
+   "bm25": 2,
+   "crve": 3,
+   "specter3": 4,
+   "merged": 3
+  },
+  {
+   "id": "944",
+   "claim": "Physical activity does not improve cognitive function in individuals with Alzheimers.",
+   "paper": "Effect of physical activity on cognitive function in older adults at risk for Alzheimer disease: a randomized trial.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "95",
+   "claim": "Albendazole is used to treat soil-transmitted helminths.",
+   "paper": "\u201cRapid-Impact Interventions\u201d: How a Policy of Integrated Control for Africa's Neglected Tropical Diseases Could Benefit the Poor",
+   "bm25": 2507,
+   "crve": 2552,
+   "specter3": 9,
+   "merged": 29
+  },
+  {
+   "id": "952",
+   "claim": "Pioglitazone use is not associated with an increased risk of prostate cancer.",
+   "paper": "Pioglitazone Use and Risk of Bladder Cancer and Other Common Cancers in Persons With Diabetes.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "953",
+   "claim": "Pioglitazone use is significantly associated with an increased risk of pancreatic cancer.",
+   "paper": "Pioglitazone Use and Risk of Bladder Cancer and Other Common Cancers in Persons With Diabetes.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "954",
+   "claim": "Pioglitazone use is significantly associated with an increased risk of prostate cancer.",
+   "paper": "Pioglitazone Use and Risk of Bladder Cancer and Other Common Cancers in Persons With Diabetes.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "955",
+   "claim": "Pioneer factor OCT3/4 interacts with major chromatin remodeling factors.",
+   "paper": "An Oct4-Centered Protein Interaction Network in Embryonic Stem Cells",
+   "bm25": 37,
+   "crve": 21,
+   "specter3": 11,
+   "merged": 12
+  },
+  {
+   "id": "963",
+   "claim": "Pre-mRNAs associated with spliceosomal components are less stable than unassociated splicing substrates.",
+   "paper": "Analyzing mechanisms of alternative pre-mRNA splicing using in vitro splicing assays.",
+   "bm25": 5,
+   "crve": 6,
+   "specter3": 3,
+   "merged": 4
+  },
+  {
+   "id": "964",
+   "claim": "Pre-mRNAs associated with spliceosomal components are more stable than unassociated splicing substrates.",
+   "paper": "Analyzing mechanisms of alternative pre-mRNA splicing using in vitro splicing assays.",
+   "bm25": 5,
+   "crve": 6,
+   "specter3": 1,
+   "merged": 4
+  },
+  {
+   "id": "969",
+   "claim": "PrimPol degrades short DNA replication intermediates on the leading strand during DNA replication.",
+   "paper": "PrimPol, an Archaic Primase/Polymerase Operating in Human Cells",
+   "bm25": 3,
+   "crve": 3,
+   "specter3": 3,
+   "merged": 3
+  },
+  {
+   "id": "970",
+   "claim": "PrimPol generates short DNA replication intermediates on the leading strand during DNA replication.",
+   "paper": "PrimPol, an Archaic Primase/Polymerase Operating in Human Cells",
+   "bm25": 3,
+   "crve": 3,
+   "specter3": 3,
+   "merged": 3
+  },
+  {
+   "id": "972",
+   "claim": "Primary cervical cancer screening with HPV detection has lower longitudinal sensitivity than conventional cytology to detect cervical intraepithelial neoplasia grade 2.",
+   "paper": "Efficacy of human papillomavirus testing for the detection of invasive cervical cancers and cervical intraepithelial neoplasia: a randomised controlled trial.",
+   "bm25": 2,
+   "crve": 2,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "973",
+   "claim": "Primary cervical cytology screening with HPV detection has higher longitudinal sensitivity to detect severe cervical intraepithelial neoplasia than conventional cytology.",
+   "paper": "Rate of cervical cancer, severe intraepithelial neoplasia, and adenocarcinoma in situ in primary HPV DNA screening with cytology triage: randomised study within organised screening programme.",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 3,
+   "merged": 2
+  },
+  {
+   "id": "976",
+   "claim": "Primary pro-inflammatory cytokines suppress secondary pro- and anti-inflammatory mediators.",
+   "paper": "Inter-individual variability and genetic influences on cytokine responses to bacteria and fungi",
+   "bm25": 430,
+   "crve": 446,
+   "specter3": 147,
+   "merged": 237
+  },
+  {
+   "id": "977",
+   "claim": "Pro-inflammatory cytokines are up regulated during tumor development.",
+   "paper": "Impact of TNF-alpha and IL-6 levels on development of cachexia in newly diagnosed NSCLC patients.",
+   "bm25": 158,
+   "crve": 150,
+   "specter3": 40,
+   "merged": 52
+  },
+  {
+   "id": "978",
+   "claim": "Pro-inflammatory cytokines are up repressed during tumor development.",
+   "paper": "Paraneoplastic thrombocytosis: the secrets of tumor self-promotion.",
+   "bm25": 445,
+   "crve": 537,
+   "specter3": 158,
+   "merged": 241
+  },
+  {
+   "id": "98",
+   "claim": "Alirocumab treatment reduces apo(a) fractional clearance rate.",
+   "paper": "Effects of PCSK9 Inhibition With Alirocumab on Lipoprotein Metabolism in Healthy Humans",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "988",
+   "claim": "Pseudoknots are not evolutionarily conserved in most eukaryotes.",
+   "paper": "Identification and analysis of ribonuclease P and MRP RNA in a broad range of eukaryotes",
+   "bm25": 15,
+   "crve": 7,
+   "specter3": 3,
+   "merged": 2
+  },
+  {
+   "id": "989",
+   "claim": "Pure neural progenitor cell (NPC) populations can only be obtained from cell cultures that undergo passaging, filtration, or other isolation and cell sorting methods.",
+   "paper": "Niche-Independent Symmetrical Self-Renewal of a Mammalian Tissue Stem Cell",
+   "bm25": 2,
+   "crve": 1,
+   "specter3": 2,
+   "merged": 2
+  },
+  {
+   "id": "990",
+   "claim": "Pyridostatin decreases telomere fragility in BRCA2-deficient cells.",
+   "paper": "Targeting BRCA1 and BRCA2 Deficiencies with G-Quadruplex-Interacting Compounds",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "992",
+   "claim": "Pyridostatin deregulates G2/M progression.",
+   "paper": "Targeting BRCA1 and BRCA2 Deficiencies with G-Quadruplex-Interacting Compounds",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "994",
+   "claim": "Pyridostatin encourages proliferation of homologous recombination - defective cells.",
+   "paper": "Targeting BRCA1 and BRCA2 Deficiencies with G-Quadruplex-Interacting Compounds",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "996",
+   "claim": "Pyridostatin induces checkpoint activation.",
+   "paper": "Targeting BRCA1 and BRCA2 Deficiencies with G-Quadruplex-Interacting Compounds",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "997",
+   "claim": "Pyridostatin induces double-strand breaks accumulation.",
+   "paper": "Targeting BRCA1 and BRCA2 Deficiencies with G-Quadruplex-Interacting Compounds",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "998",
+   "claim": "Pyridostatin prevents double-strand breaks accumulation.",
+   "paper": "Targeting BRCA1 and BRCA2 Deficiencies with G-Quadruplex-Interacting Compounds",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  },
+  {
+   "id": "999",
+   "claim": "Pyridostatin reduces proliferation of homologous recombination - defective cells.",
+   "paper": "Targeting BRCA1 and BRCA2 Deficiencies with G-Quadruplex-Interacting Compounds",
+   "bm25": 1,
+   "crve": 1,
+   "specter3": 1,
+   "merged": 1
+  }
+ ]
+}

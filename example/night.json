@@ -1,0 +1,37 @@
+{
+  "date": "December 31, 2026",
+  "headline": "Your search missed the right paper on 96 questions. A new method fixed 37 of them.",
+  "stuck": "This project searches 5,183 science abstracts for the paper that supports or refutes a claim. It matches words, so it misses papers that say the same thing differently. On 403 questions, the right paper was outside the top five 96 times.",
+  "questions": 403,
+  "results": [
+    {
+      "fix": "merged",
+      "title": "Combine word search with a science model",
+      "summary": "Run your current search and SPECTER3, a model released this month that matches by meaning, then merge the two lists.",
+      "before": 307, "after": 341, "fixed": 37, "broke": 3,
+      "example": "For the claim “Traditional reviews are biased in their interpretations”, the right paper moved from 107th to 5th.",
+      "verdict": "Recommended. It has the best total and broke only 3.",
+      "paper": { "title": "SciRet: A Compute-Aware Empirical Study of Retrieval and Reranking for Scientific RAG", "url": "https://arxiv.org/abs/2608.03860" },
+      "apply": "Add a second search to this project. Embed every document with allenai/specter3-base, formatted as \"Title: <title>\\n\\nAbstract: <abstract>\". Embed each question with the prompt \"Instruct: Given a scientific claim, find scientific papers using their title and abstract that support or refute it.\\nQuery: \". Merge its ranking with the current BM25 ranking by reciprocal rank fusion with k = 60. Keep the current search as the default until you have compared both on this project's own questions, and show me which questions got better and which got worse."
+    },
+    {
+      "fix": "specter3",
+      "title": "Use the science model alone",
+      "summary": "Replace word search with SPECTER3. It finds almost as many papers, but loses more that word search already had right.",
+      "before": 307, "after": 339, "fixed": 46, "broke": 14,
+      "verdict": "Clear gain.",
+      "paper": { "title": "SPECTER3: Embeddings for Scientific Search and Patent Retrieval", "url": "https://arxiv.org/abs/2612.23488" }
+    },
+    {
+      "fix": "crve",
+      "title": "Add related words to each question",
+      "summary": "Keep word search and add five terms from your own papers to each question. This is the smallest change to your current setup.",
+      "before": 307, "after": 321, "fixed": 17, "broke": 3,
+      "verdict": "Clear gain, but smaller.",
+      "paper": { "title": "CRVE: Low-Risk, LLM-Free Query Expansion for Lexical Retrieval from Stored Corpus Contexts", "url": "https://doi.org/10.3390/make8120461" }
+    }
+  ],
+  "notes": [
+    "These are real results from the public SciFact dataset. The 403 questions were locked away while the fixes were built, then scored once."
+  ]
+}

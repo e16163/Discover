@@ -1,0 +1,47 @@
+"""Run with: python -m unittest"""
+import copy, importlib.util, json, unittest
+from pathlib import Path
+
+root = Path(__file__).parent
+spec = importlib.util.spec_from_file_location("make_page", root / "skills/discover/make_page.py")
+mp = importlib.util.module_from_spec(spec); spec.loader.exec_module(mp)
+night = json.loads((root / "example/night.json").read_text())
+result = json.loads((root / "example/result.json").read_text())
+
+class Discover(unittest.TestCase):
+    def test_committed_pages_match_a_fresh_build(self):
+        for name in ("index.html", "dashboard.html"):
+            self.assertEqual((root / name).read_text(encoding="utf-8"), mp.make(night), name)
+
+    def test_page_numbers_come_from_the_scored_run(self):
+        self.assertEqual(night["questions"], result["questions"])
+        for r in night["results"]:
+            got = result["fixes"][r["fix"]]
+            self.assertEqual([r["before"], r["after"], r["fixed"], r["broke"]], [result["before"], got["after"], got["fixed"], got["broke"]])
+            self.assertTrue(got["worked"] or "apply" not in r)
+
+    def test_scored_run_adds_up_from_its_rows(self):
+        rows = result["rows"]
+        self.assertEqual(len(rows), result["questions"])
+        self.assertEqual(sum(r["bm25"] <= 5 for r in rows), result["before"])
+        for name, got in result["fixes"].items():
+            self.assertEqual(sum(r[name] <= 5 for r in rows), got["after"])
+            self.assertEqual(sum(r[name] <= 5 < r["bm25"] for r in rows), got["fixed"])
+            self.assertEqual(sum(r["bm25"] <= 5 < r[name] for r in rows), got["broke"])
+
+    def test_bad_numbers_and_links_are_refused(self):
+        for key, value in (("after", 9999), ("paper", {"title": "x", "url": "javascript:alert(1)"})):
+            bad = copy.deepcopy(night); bad["results"][0][key] = value
+            with self.assertRaises(AssertionError): mp.make(bad)
+
+    def test_paper_text_cannot_break_out_of_the_data_block(self):
+        bad = copy.deepcopy(night); bad["results"][0]["title"] = "</script><script>alert(1)</script>"
+        self.assertNotIn("<script>alert(1)", mp.make(bad))
+
+    def test_page_needs_nothing_from_the_network(self):
+        page = mp.make(night)
+        self.assertIn('name="qualia-dashboard" content="1"', page)
+        self.assertNotIn(".woff2)", page); self.assertNotIn("src=", page)
+
+if __name__ == "__main__":
+    unittest.main()

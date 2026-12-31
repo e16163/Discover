@@ -1,10 +1,47 @@
 ---
 name: discover
-description: Compare two search rankings or three training schedules using the local Discover dashboard.
+description: Find new papers that might fix what this project is stuck on, test them, and report what worked. Use for a nightly Discover run or when asked for new ideas to try.
 ---
 
-Use the project root containing dashboard.html and open that file as a dashboard. It needs no build step. If the source files changed, run `node build.mjs` there with Node 20 or later to rebuild dashboard.html and the standalone Discover.html. If either is user-edited, build in an empty output folder by calling the script with its absolute path.
+# Discover
 
-Choose Find another approach and Test all 225 searches. Inspect changes, including losses. For scheduling, choose Experiments and Compare schedules. For custom data, use only a user-approved set of numeric ranking triples. Keep private results local. Do not send data to remote services or assume access to user files.
+Run these steps without stopping to ask questions. Work in a new folder, `discover/YYYY-MM-DD/`. Leave the project's own files alone.
 
-Report the baseline, candidate, cutoff or budget, pairs, gains, losses and uncertainty. State that Cranfield is development data and scheduling is simulated. Distinguish the rule from its supporting reference. If dashboard execution is unavailable, build and offer the standalone Discover.html file.
+1. **Find one problem.** Read the project's recent results, Knowledge and failed ideas. Pick one failure you can count, such as "the right paper is missing from the top five on 90 of 403 questions". If nothing can be counted, say so and stop.
+2. **Split the examples.** If `discover/split.json` exists, reuse it. Otherwise put half the examples in an open half and seal the rest. Keep near-duplicates in the same half. Look at failures only in the open half.
+3. **Search for papers.** Look for papers from the last six months that address that failure. Search the project's field, then search again with the field's jargon removed, so other fields can turn up. arXiv and OpenAlex both work without an account. Skip anything listed in `discover/history.json`.
+4. **Pick up to three fixes.** Read each paper's method before you choose it. Skip a paper if you can't read the method, if it needs more compute than the user allowed, or if it was developed on your sealed examples.
+5. **Write the plan first.** In `plan.md`, name the fixes, the measure, and what counts as a win. A win needs a paired test with p below 0.05 divided by the number of fixes ever tested on this split, including tonight's.
+6. **Build and check.** Use the paper's published settings. Debug on the open half only. If the paper reports a score you can reproduce, compare yours with it.
+7. **Score the sealed half once.** Run every fix after all of them are final. Count what each one fixed and what it broke. Don't change a fix after seeing its score.
+8. **Make the page.** Write `night.json`, then run `python make_page.py night.json dashboard.html` with the script in this skill's folder. Open `dashboard.html` for the user.
+9. **Remember.** Add every paper you tested or rejected to `discover/history.json` with one line on why.
+
+Every number on the page must come from a file this run wrote. Report fixes that failed. If nothing helped, make that the headline.
+
+## night.json
+
+```json
+{
+  "date": "December 31, 2026",
+  "headline": "One sentence with the main result",
+  "stuck": "What the project was getting wrong, with the count",
+  "questions": 403,
+  "results": [
+    {
+      "title": "What was tried, in plain words",
+      "summary": "One or two sentences on how it works",
+      "before": 0, "after": 0, "fixed": 0, "broke": 0,
+      "example": "Optional. One real case that changed",
+      "verdict": "Clear gain. or No clear gain.",
+      "paper": { "title": "Paper title", "url": "https://..." },
+      "apply": "Only for the one fix you recommend, and only if it won. A request to paste into Qualia chat"
+    }
+  ],
+  "notes": ["How it was tested, and anything that limits the result"]
+}
+```
+
+## Run it every night
+
+In Qualia Cloud, ask: "Make a pipeline called Discover that follows the discover skill, outputs dashboard.html, and runs daily at 6 AM." On a local workspace, start the pipeline yourself with **Run now**.
