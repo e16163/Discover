@@ -41,14 +41,24 @@ summary { cursor: pointer; padding: 6px 0; }
 ul { margin: 4px 0 16px; padding: 0; list-style: none; color: var(--muted-foreground, var(--muted-text)); font-size: 14px; line-height: 22px; }
 li { max-width: 72ch; padding: 6px 0; }
 @media (max-width: 560px) { main { padding-top: 32px; } h1 { font-size: 30px; line-height: 36px; } dl { flex-wrap: wrap; row-gap: 16px; } dl div { flex: 0 0 50%; } dl div:nth-child(odd) { padding-left: 0; border: 0; } }
+nav { display:flex; flex-wrap:wrap; gap:10px 20px; align-items:center; font-size:14px }
+nav .label {margin:0 auto 0 0}
+.intro {border:0;padding-top:0}
+.intro textarea {box-sizing:border-box;margin-top:20px;padding:14px}
+section > button {height:36px;padding:0 14px}
+.label + h2 {margin-top:12px}
+@media(max-width:600px){nav .label{width:100%}}
 </style>
 </head>
 <body>
-<main><p class="label">Discover · December 31, 2026</p><h1>Your search missed the right paper on 96 questions. A new method fixed 37 of them.</h1><p>This project searches 5,183 science abstracts for the paper that supports or refutes a claim. It matches words, so it misses papers that say the same thing differently. On 403 questions, the right paper was outside the top five 96 times.</p>
-<section><h2>Combine word search with a science model</h2><p>Run your current search and SPECTER3, a model released this month that matches by meaning, then merge the two lists.</p><dl><div><dt>Before</dt><dd>307</dd></div><div><dt>After</dt><dd>341</dd></div><div><dt>Fixed</dt><dd>37</dd></div><div><dt>Broke</dt><dd>3</dd></div></dl><p>For the claim “Traditional reviews are biased in their interpretations”, the right paper moved from 107th to 5th.</p><p class="quiet">Recommended. It has the best total and broke only 3. Paper: <a href="https://arxiv.org/abs/2608.03860" target="_blank" rel="noopener">SciRet: A Compute-Aware Empirical Study of Retrieval and Reranking for Scientific RAG</a></p><button data-idea="Merge SPECTER3 with BM25" data-ask="Add a second search to this project. Embed every document with allenai/specter3-base, formatted as &quot;Title: &lt;title&gt;\n\nAbstract: &lt;abstract&gt;&quot;. Embed each question with the prompt &quot;Instruct: Given a scientific claim, find scientific papers using their title and abstract that support or refute it.\nQuery: &quot;. Merge its ranking with the current BM25 ranking by reciprocal rank fusion with k = 60. Keep the current search as the default until you have compared both on this project&#x27;s own questions, and show me which questions got better and which got worse.">Try this fix</button><p class="quiet" role="status"></p></section>
+<main>
+<nav><span class="label">Discover for Qualia</span><a href="Discover-Review.mp4?v=morning">Watch the 30-second demo</a><a href="https://github.com/e16163/Discover#use-it">Set up in Qualia</a></nav>
+<section class="intro"><h1><label for="problem">What are you stuck on?</label></h1><p>Each night, Discover looks for recent papers and tests up to three ideas on your project. In the morning, you can see what worked and decide what to try.</p><textarea id="problem" rows="3" placeholder="My search misses papers that use different words for the same thing"></textarea><button id="start" data-idea="Discover run" data-project=".">Find and test fixes</button><p class="quiet" role="status"></p><p class="quiet" id="hint">On this page, buttons copy instructions to paste into Qualia. Experiments run in your workspace.</p></section>
+<section><p class="label">Example morning report · SciFact</p><h2>Combining keywords and meaning worked best</h2><p>With keyword search, the right paper appeared in the top five for 307 of 403 questions. Adding a search by meaning raised that to 341.</p><p class="quiet">Saved results from a run outside Qualia. <a href="inspect.html">Explore the individual searches</a></p></section>
+<section><h2>Combine word search with a science model</h2><p>Run your current search and SPECTER3, a model that matches by meaning, then merge the two lists.</p><dl><div><dt>Before</dt><dd>307</dd></div><div><dt>After</dt><dd>341</dd></div><div><dt>Fixed</dt><dd>37</dd></div><div><dt>Broke</dt><dd>3</dd></div></dl><p>For the claim “Traditional reviews are biased in their interpretations”, the right paper moved from 107th to 5th.</p><p class="quiet">Recommended. It has the best total and broke only 3. Paper: <a href="https://arxiv.org/abs/2608.03860" target="_blank" rel="noopener">SciRet: A Compute-Aware Empirical Study of Retrieval and Reranking for Scientific RAG</a></p><button data-idea="Merge SPECTER3 with BM25" data-ask="Add a second search to this project. Embed every document with allenai/specter3-base, formatted as &quot;Title: &lt;title&gt;\n\nAbstract: &lt;abstract&gt;&quot;. Embed each question with the prompt &quot;Instruct: Given a scientific claim, find scientific papers using their title and abstract that support or refute it.\nQuery: &quot;. Merge its ranking with the current BM25 ranking by reciprocal rank fusion with k = 60. Keep the current search as the default until you have compared both on this project&#x27;s own questions, and show me which questions got better and which got worse.">Try this fix</button><p class="quiet" role="status"></p></section>
 <section><h2>Use the science model alone</h2><p>Replace word search with SPECTER3. It finds almost as many papers, but loses more that word search already had right.</p><dl><div><dt>Before</dt><dd>307</dd></div><div><dt>After</dt><dd>339</dd></div><div><dt>Fixed</dt><dd>46</dd></div><div><dt>Broke</dt><dd>14</dd></div></dl><p class="quiet">Clear gain. Paper: <a href="https://arxiv.org/abs/2612.23488" target="_blank" rel="noopener">SPECTER3: Embeddings for Scientific Search and Patent Retrieval</a></p></section>
 <section><h2>Add related words to each question</h2><p>Keep word search and add five terms from your own papers to each question. This is the smallest change to your current setup.</p><dl><div><dt>Before</dt><dd>307</dd></div><div><dt>After</dt><dd>321</dd></div><div><dt>Fixed</dt><dd>17</dd></div><div><dt>Broke</dt><dd>3</dd></div></dl><p class="quiet">Clear gain, but smaller. Paper: <a href="https://doi.org/10.3390/make8120461" target="_blank" rel="noopener">CRVE: Low-Risk, LLM-Free Query Expansion for Lexical Retrieval from Stored Corpus Contexts</a></p></section>
-<section><h2><label for="problem">What should it work on next?</label></h2><textarea id="problem" rows="3" placeholder="My search misses papers that use different words for the same thing"></textarea><button id="start" data-idea="Discover run" data-project="example">Find and test fixes</button><p class="quiet" role="status"></p></section>
+
 <section><details><summary>How this was tested</summary><ul><li>These are real results from the public SciFact dataset. The 403 questions were locked away while the fixes were built, then scored once.</li></ul></details></section></main>
 <script>
 // The page is plain HTML, so it can be read before Qualia lets this script run. Only the buttons need it.
@@ -59,7 +69,7 @@ let app;
 
 function startRequest() {
   const words = problem.value.trim() || "Pick the biggest failure you can count.";
-  return "Follow the discover skill on the project folder " + document.getElementById("start").dataset.project + ". If that skill isn't installed, follow skills/discover/SKILL.md.\n\nWhat I'm stuck on, in my words: " + words + "\n\nWork from start to finish without asking me questions. When the page is rebuilt, mark this idea completed.";
+  return "Follow the discover skill on the project folder " + document.getElementById("start").dataset.project + ". If that skill isn't installed, follow skills/discover/SKILL.md.\n\nWhat I'm stuck on, in my words: " + words + "\n\nTest up to three ideas separately and report the results. Leave the original project unchanged.";
 }
 
 function say(button, text, label, act) {
@@ -112,6 +122,7 @@ for (const button of buttons) {
 
 window.qualia?.ready.then(() => {
   if (!window.qualia.viewer.canWrite) return;
+  document.getElementById("hint").hidden = true;
   app = window.qualia;
   app.ideas.subscribe(update);
 });

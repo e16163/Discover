@@ -4,7 +4,9 @@ Wake up to progress on your research.
 
 While you sleep, Discover finds new papers that might fix what your project is stuck on. It tests up to three of them and shows you what worked in the morning.
 
-[See a real morning](https://e16163.github.io/Discover/) · [Look through the individual searches](https://e16163.github.io/Discover/inspect.html)
+[Watch the 30-second demo](https://e16163.github.io/Discover/Discover-Review.mp4?v=morning) · [Open Discover](https://e16163.github.io/Discover/?v=morning) · [Inspect the searches](https://e16163.github.io/Discover/inspect.html)
+
+The video illustrates the Qualia workflow using saved SciFact results. The public page copies prompts for your workspace. It does not run experiments in the browser.
 
 ## Use it
 
