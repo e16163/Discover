@@ -25,6 +25,8 @@ def section(r):
     stats = "".join(f"<div><dt>{k.title()}</dt><dd>{int(r[k])}</dd></div>" for k in ("before", "after", "fixed", "broke"))
     example = f"<p>{e(r['example'])}</p>" if r.get("example") else ""
     button = f"""<button data-idea="{e(r['idea'])}" data-ask="{e(r['apply'])}">Try this fix</button><p class="quiet" role="status"></p>""" if r.get("apply") else ""
+    published = e(r["paper"].get("published", ""))
+    source = f"Published {published} · " if published else ""
     return f"""<section><h2>{e(r['title'])}</h2><p>{e(r['summary'])}</p><dl>{stats}</dl>{example}<p class="quiet">{e(r['verdict'])} Paper: {link(r['paper'])}</p>{button}</section>\n"""
 
 def make(nights, papers=(), project="this project"):
@@ -37,6 +39,9 @@ def make(nights, papers=(), project="this project"):
     last = nights[-1] if nights else None
     if last:
         body = f"""<p class="label">Discover · {e(last['date'])}</p><h1>{e(last['headline'])}</h1><p>{e(last['stuck'])}</p>\n""" + "".join(map(section, last["results"]))
+        count = len(last["results"])
+        if count and last.get("daily"):
+            body = body.replace("</p><h1>", f" · {count} new {'idea' if count == 1 else 'ideas'} tested</p><h1>", 1)
         ask = "What should it work on next?"
     else:
         body, ask = '<p class="label">Discover</p><h1>Wake up to progress on your research</h1><p>Discover finds new papers that might fix what your project is stuck on, tests them, and shows you what worked.</p>\n', "What are you stuck on?"
