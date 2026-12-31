@@ -1,6 +1,8 @@
 # Discover for Qualia
 
-[Open the interactive demo](https://e16163.github.io/Discover/) · [Watch the 24-second walkthrough](https://e16163.github.io/Discover/Discover-Review.mp4) · [Read the report](https://e16163.github.io/Discover/dashboard.html)
+[![Discover for Qualia. Find the papers your search missed.](Discover-Cover.png)](https://e16163.github.io/Discover/Discover-Review.mp4?v=30)
+
+[Open the interactive demo](https://e16163.github.io/Discover/) · [Watch the 30-second walkthrough](https://e16163.github.io/Discover/Discover-Review.mp4?v=30) · [Read the report](https://e16163.github.io/Discover/dashboard.html)
 
 Discover shows which searches a proposed fix rescues and which ones it breaks. Choose **See what changed**, then **Lost** to inspect the regressions. Switch methods to compare all three approaches.
 
@@ -58,4 +60,3 @@ The scripts run the models on an Apple GPU. Change `mps` to `cuda` or `cpu` else
 Run the tests with `python -m unittest`.
 
 Discover is an independent project and isn't made by Quadrillion. The fonts are [Inter](skills/discover/inter-LICENSE.txt) and [Newsreader](skills/discover/newsreader-LICENSE.txt), both under the SIL Open Font License.
-
