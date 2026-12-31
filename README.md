@@ -4,7 +4,7 @@ Wake up to progress on your research.
 
 While you sleep, Discover finds new papers that might fix what your project is stuck on. It tests up to three of them and shows you what worked in the morning.
 
-[Watch the 30-second demo](https://e16163.github.io/Discover/Discover-Review.mp4?v=brief) · [Open Discover](https://e16163.github.io/Discover/?v=brief) · [Inspect the searches](https://e16163.github.io/Discover/inspect.html)
+[Watch the 30-second demo](https://e16163.github.io/Discover/Discover-Review.mp4?v=flow) · [Open Discover](https://e16163.github.io/Discover/?v=flow) · [Inspect the searches](https://e16163.github.io/Discover/inspect.html)
 
 The map uses [U.S. state boundaries](https://github.com/PublicaMundi/MappingAPI/blob/master/data/geojson/us-states.json) projected with the same Albers projection as the cities.
 
