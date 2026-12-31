@@ -8,17 +8,15 @@
   </head>
   <body>
     <header>
-      <span>◫　Paper search</span><span>Discover in Qualia</span
-      ><small>Independent demo</small>
+      <div>
+        <i class="lights" aria-hidden="true"></i><span id="status"> Independent demo</span>
+      </div>
+      <strong id="title">paper-search</strong>
+      <div id="window"></div>
     </header>
     <main>
       <aside id="side"></aside>
-      <section>
-        <div class="row">
-          <strong>Qualia</strong><small>Project demo</small>
-        </div>
-        <div id="chat"></div>
-      </section>
+      <section id="chat"></section>
       <figure>
         <nav id="nav"></nav>
         <article id="pane">
@@ -27,6 +25,11 @@
         </article>
       </figure>
     </main>
+    <dialog id="copy" aria-labelledby="copy-title">
+      <h3 id="copy-title"></h3>
+      <textarea id="copy-text" rows="8" readonly></textarea>
+      <form method="dialog"><button class="outline">Close</button></form>
+    </dialog>
     <script src="rankings.js"></script>
     <script src="compare.js"></script>
     <script src="experiments.js"></script>

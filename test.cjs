@@ -1,6 +1,9 @@
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
-const { readFileSync } = require("node:fs");
+const { mkdtempSync, readFileSync, rmSync } = require("node:fs");
+const { execFileSync } = require("node:child_process");
+const { tmpdir } = require("node:os");
+const { join } = require("node:path");
 const vm = require("node:vm");
 const { rows, compare, combine } = vm.runInNewContext(
   ["rankings.js", "compare.js"].map((f) => readFileSync(f, "utf8")).join("\n") +
@@ -102,4 +105,14 @@ test("every scheduler reads exactly 96 sequential observations", () => {
         if (name === "Tied") assert.equal(score, 0.7);
       }
     }
+});
+test("committed dashboard.html matches the source files", () => {
+  const dir = mkdtempSync(join(tmpdir(), "discover-"));
+  execFileSync(process.execPath, [join(__dirname, "build.mjs")], { cwd: dir });
+  const built = readFileSync(join(dir, "dashboard.html"), "utf8");
+  rmSync(dir, { recursive: true });
+  assert.ok(
+    built === readFileSync(join(__dirname, "dashboard.html"), "utf8"),
+    "Run node build.mjs and commit dashboard.html",
+  );
 });

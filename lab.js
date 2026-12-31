@@ -70,7 +70,7 @@ function analyze() {
               button(
                 "Export " + m.name,
                 () => download(result, m.name, cutoff),
-                "on",
+                "outline",
               )
             );
           })
@@ -84,7 +84,7 @@ function budget(scenario) {
   const mean = (i) =>
     (100 * runs.reduce((sum, r) => sum + r[i].score, 0)) / runs.length;
   const eligible = discover(["checkpoints", "fixed budget", "bounded scores"]);
-  return `<h1>Which run should get more time?</h1><p>Eight runs share 96 checkpoints. Each rule chooses one model. We score that choice using its hidden quality at checkpoint 120.</p><div class="row">${["Noisy", "Late", "Tied"].map((s, i) => button(["Noisy scores", "Late starter", "All tied"][i], () => openBudget(s), s === scenario ? "on" : "")).join("")}</div><h3>Average final quality</h3><small>120 simulated trials · higher is better</small>${["Equal", "Halving", "UCB"].map((name, i) => `<div class="row metric"><b>${name}</b><div class="bar green"><div style="width:${mean(i)}%"></div></div>${mean(i).toFixed(2)}%</div>`).join("")}<details><summary>Inspect the first trial</summary><p>Checkpoints spent per run, in order. Each row sums to 96.</p>${runs[0].map((r, i) => `<p>${["Equal", "Halving", "UCB"][i]} · selected run ${r.winner + 1}<br>${r.counts.join(" · ")}</p>`).join("")}Simulation seeds 7000–7119. Final scores exclude observation noise.</details>${eligible.map((m, i) => methodCard(m) + evidence(runs.map((r) => r[i + 1].score - r[0].score))).join("")}${button("Back to experiments", () => show(4), "on")}`;
+  return `<h1>Which run should get more time?</h1><p>Eight runs share 96 checkpoints. Each rule chooses one model. We score that choice using its hidden quality at checkpoint 120.</p><div class="row">${["Noisy", "Late", "Tied"].map((s, i) => button(["Noisy scores", "Late starter", "All tied"][i], () => openBudget(s), s === scenario ? "on" : "")).join("")}</div><h3>Average final quality</h3><small>120 simulated trials · higher is better</small>${["Equal", "Halving", "UCB"].map((name, i) => `<div class="row metric"><b>${name}</b><div class="bar green"><div style="width:${mean(i)}%"></div></div>${mean(i).toFixed(2)}%</div>`).join("")}<details><summary>Inspect the first trial</summary><p>Checkpoints spent per run, in order. Each row sums to 96.</p>${runs[0].map((r, i) => `<p>${["Equal", "Halving", "UCB"][i]} · selected run ${r.winner + 1}<br>${r.counts.join(" · ")}</p>`).join("")}Simulation seeds 7000–7119. Final scores exclude observation noise.</details>${eligible.map((m, i) => methodCard(m) + evidence(runs.map((r) => r[i + 1].score - r[0].score))).join("")}${button("Back to experiments", () => show(4), "outline")}`;
 }
 let scenario = "Noisy";
 function openBudget(value) {

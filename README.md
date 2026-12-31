@@ -18,7 +18,7 @@ One extra hit hides 37 changed outcomes. I would keep the baseline until a fresh
 
 ## Scope
 
-The workspace is a recreation of Qualia’s public project view. The chat and hypothesis are scripted. The browser computes both fusion methods and scores them against public judgments. The questions were used during development. These results do not establish generalization or scientific novelty.
+The workspace is an independent recreation of Qualia’s public project view and is not affiliated with Quadrillion. It follows your light or dark setting. The window icons are drawn for context and the chat and hypothesis are scripted. The browser computes both fusion methods and scores them against public judgments. The questions were used during development. These results do not establish generalization or scientific novelty.
 
 ## Reproduce
 
@@ -44,8 +44,14 @@ The simulations use seeds 7000–7119. The [halving](https://proceedings.mlr.pre
 
 ## Local dashboard
 
-Run `node build.mjs` to create Discover.html (standalone workspace) and dashboard.html (embedded version). Both include all data and scripts. Open the latter in a Qualia project using the [dashboard format](https://docs.quadrillion.ai/dashboards). For desktop use, link the skills folder following the [skills instructions](https://docs.quadrillion.ai/skills). Live Qualia import has not been verified.
+Download [dashboard.html](dashboard.html), put it in a Qualia project and open it from Files. It is a single file in the [dashboard format](https://docs.quadrillion.ai/dashboards) with all data, scripts and fonts included. It follows Qualia’s light or dark mode. Where Qualia’s sandbox blocks downloads and new tabs, it shows the CSV or link to copy instead.
+
+After changing the source, run `node build.mjs` to rebuild dashboard.html and Discover.html (standalone workspace). For desktop use, link the skills folder following the [skills instructions](https://docs.quadrillion.ai/skills). Live Qualia import has not been verified.
 
 Run `node --test test.cjs` for the engine. To reproduce the interaction tests use Node 24+, install jsdom 29.1.1 with `npm install --no-save --package-lock=false jsdom@29.1.1`, then run `node build.mjs && node --test test.cjs ui.test.cjs`. These tests exercise both generated pages and intercept downloads without opening a real browser.
 
 The offline method catalog contains four entries. Matching checks required operations and data availability. It cannot retrieve new papers, propose arbitrary implementations or certify novelty.
+
+## Credits
+
+[Inter](https://github.com/rsms/inter) is bundled under the [SIL Open Font License](inter-LICENSE.txt). Icon shapes come from [Lucide](https://lucide.dev/license) (ISC).
