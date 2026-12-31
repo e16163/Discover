@@ -12,6 +12,7 @@
       "example": "For the claim “Traditional reviews are biased in their interpretations”, the right paper moved from 107th to 5th.",
       "verdict": "Recommended. It has the best total and broke only 3.",
       "paper": { "title": "SciRet: A Compute-Aware Empirical Study of Retrieval and Reranking for Scientific RAG", "url": "https://arxiv.org/abs/2608.03860" },
+      "idea": "Merge SPECTER3 with BM25",
       "apply": "Add a second search to this project. Embed every document with allenai/specter3-base, formatted as \"Title: <title>\\n\\nAbstract: <abstract>\". Embed each question with the prompt \"Instruct: Given a scientific claim, find scientific papers using their title and abstract that support or refute it.\\nQuery: \". Merge its ranking with the current BM25 ranking by reciprocal rank fusion with k = 60. Keep the current search as the default until you have compared both on this project's own questions, and show me which questions got better and which got worse."
     },
     {

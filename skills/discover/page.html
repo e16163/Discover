@@ -8,28 +8,31 @@
 <style>
 @font-face { font-family: Inter; src: url(inter.woff2) format("woff2"); font-weight: 100 900; }
 @font-face { font-family: Newsreader; src: url(newsreader.woff2) format("woff2"); font-weight: 500; }
-:root { color-scheme: light dark; --bg: #fff; --text: #212529; --muted: #717178; --line: #dededf; --link: #0062eb; --button: #1c2024; --on-button: #fff; }
-@media (prefers-color-scheme: dark) { :root { --bg: #141418; --text: #ececef; --muted: #a1a1a8; --line: #2a2a32; --link: #4d94ff; --button: #ececef; --on-button: #141418; } }
+html { color-scheme: light dark; }
+:root { --bg: #fff; --text: #212529; --muted-text: #717178; --line: #dededf; --blue: #0062eb; --button: #1c2024; --on-button: #fff; }
+@media (prefers-color-scheme: dark) { :root { --bg: #141418; --text: #ececef; --muted-text: #a1a1a8; --line: #2a2a32; --blue: #4d94ff; --button: #ececef; --on-button: #141418; } }
+/* Inside Qualia, its own theme colors win. The values above are for everywhere else. */
 * { box-sizing: border-box; margin: 0; }
-body { background: var(--bg); color: var(--text); font: 15px/26px Inter, system-ui, sans-serif; }
+body { background: var(--background, var(--bg)); color: var(--foreground, var(--text)); font: 15px/26px Inter, system-ui, sans-serif; }
 main { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
 h1, h2 { font-family: Newsreader, Georgia, serif; font-weight: 500; text-wrap: balance; }
 h1 { font-size: 40px; line-height: 45px; letter-spacing: -.02em; margin: 8px 0 16px; }
 h2 { font-size: 24px; line-height: 30px; letter-spacing: -.02em; margin-bottom: 8px; }
 p { max-width: 66ch; }
-a { color: var(--link); text-decoration: none; }
+a { color: var(--link, var(--blue)); text-decoration: none; }
 a:hover { text-decoration: underline; }
-.date, dt { font-size: 11px; line-height: 16px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.date, dt { font-size: 11px; line-height: 16px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted-foreground, var(--muted-text)); }
 .date { font-weight: 500; }
-section { border-top: 1px solid var(--line); margin-top: 40px; padding-top: 32px; }
+section { border-top: 1px solid var(--border, var(--line)); margin-top: 40px; padding-top: 32px; }
 dl { display: flex; margin: 24px 0; }
-dl div { flex: 1; padding-left: 16px; border-left: 1px solid var(--line); }
+dl div { flex: 1; padding-left: 16px; border-left: 1px solid var(--border, var(--line)); }
 dl div:first-child { padding-left: 0; border: 0; }
 dd { margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; font-variant-numeric: tabular-nums; }
-.quiet { color: var(--muted); font-size: 14px; line-height: 22px; margin-top: 8px; }
-button { height: 28px; padding: 0 8px; margin-top: 24px; border: 0; border-radius: 6px; background: var(--button); color: var(--on-button); font: 500 14px/20px Inter, system-ui, sans-serif; cursor: pointer; }
-button:focus-visible, a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
-textarea { display: block; width: 100%; height: 120px; margin-top: 12px; padding: 8px; border: 1px solid var(--line); border-radius: 6px; background: transparent; color: inherit; font: 14px/20px Inter, system-ui, sans-serif; }
+.quiet { color: var(--muted-foreground, var(--muted-text)); font-size: 14px; line-height: 22px; margin-top: 8px; }
+button { height: 28px; padding: 0 8px; margin-top: 24px; border: 0; border-radius: 6px; background: var(--primary, var(--button)); color: var(--primary-foreground, var(--on-button)); font: 500 14px/20px Inter, system-ui, sans-serif; cursor: pointer; }
+button:disabled { opacity: .6; cursor: default; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--link, var(--blue)); outline-offset: 2px; }
+textarea { display: block; width: 100%; height: 120px; margin-top: 12px; padding: 8px; border: 1px solid var(--border, var(--line)); border-radius: 6px; background: transparent; color: inherit; font: 14px/20px Inter, system-ui, sans-serif; }
 @media (max-width: 560px) { main { padding-top: 32px; } h1 { font-size: 30px; line-height: 36px; } dl { flex-wrap: wrap; row-gap: 16px; } dl div { flex: 0 0 50%; } dl div:nth-child(odd) { padding-left: 0; border: 0; } }
 </style>
 </head>
@@ -48,6 +51,8 @@ function add(parent, tag, text, cls) {
 add(main, "p", "Discover · " + night.date, "date");
 add(main, "h1", night.headline);
 add(main, "p", night.stuck);
+async function show() {
+await window.qualia?.ready;
 for (const r of night.results) {
   const box = add(main, "section");
   add(box, "h2", r.title);
@@ -65,8 +70,22 @@ for (const r of night.results) {
   link.target = "_blank";
   link.rel = "noopener";
   if (r.apply) {
-    const button = add(box, "button", "Copy request for Qualia");
+    const inQualia = window.qualia?.viewer?.canWrite;
+    const button = add(box, "button", inQualia ? "Add to Ideas" : "Copy request for Qualia");
+    const status = add(box, "p", null, "quiet");
+    status.setAttribute("role", "status");
     button.onclick = async () => {
+      if (inQualia) {
+        button.disabled = true;
+        try {
+          await window.qualia.ideas.create({ title: r.idea, objective: r.apply });
+          button.textContent = "Added to Ideas";
+        } catch (error) {
+          button.disabled = false;
+          status.textContent = "Qualia couldn't add it: " + error.message;
+        }
+        return;
+      }
       try {
         await navigator.clipboard.writeText(r.apply);
         button.textContent = "Copied. Paste it into Qualia chat";
@@ -83,6 +102,8 @@ for (const r of night.results) {
 }
 const foot = add(main, "section");
 for (const line of night.notes) add(foot, "p", line, "quiet");
+}
+show();
 </script>
 </body>
 </html>

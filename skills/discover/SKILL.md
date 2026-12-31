@@ -14,7 +14,7 @@ Run these steps without stopping to ask questions. Work in a new folder, `discov
 5. **Write the plan first.** In `plan.md`, name the fixes, the measure, and what counts as a win. A win needs a paired test with p below 0.05 divided by the number of fixes ever tested on this split, including tonight's.
 6. **Build and check.** Use the paper's published settings. Debug on the open half only. If the paper reports a score you can reproduce, compare yours with it.
 7. **Score the sealed half once.** Run every fix after all of them are final. Count what each one fixed and what it broke. Don't change a fix after seeing its score.
-8. **Make the page.** Write `night.json`, then run `python make_page.py night.json dashboard.html` with the script in this skill's folder. Open `dashboard.html` for the user.
+8. **Make the page.** Write `night.json`, then run `python make_page.py night.json dashboard.html` using the script in this skill's folder. If the skill has no folder, use `skills/discover/` in the workspace. If that's missing too, copy it from https://github.com/e16163/Discover. Open `dashboard.html` for the user.
 9. **Remember.** Add every paper you tested or rejected to `discover/history.json` with one line on why.
 
 Every number on the page must come from a file this run wrote. Report fixes that failed. If nothing helped, make that the headline.
@@ -35,7 +35,8 @@ Every number on the page must come from a file this run wrote. Report fixes that
       "example": "Optional. One real case that changed",
       "verdict": "Clear gain. or No clear gain.",
       "paper": { "title": "Paper title", "url": "https://..." },
-      "apply": "Only for the one fix you recommend, and only if it won. A request to paste into Qualia chat"
+      "idea": "Goes with apply. A name for the idea, 24 characters at most",
+      "apply": "Only for the one fix you recommend, and only if it won. Full instructions for an agent. The page's button turns this into a Qualia idea"
     }
   ],
   "notes": ["How it was tested, and anything that limits the result"]
@@ -44,4 +45,4 @@ Every number on the page must come from a file this run wrote. Report fixes that
 
 ## Run it every night
 
-In Qualia Cloud, ask: "Make a pipeline called Discover that follows the discover skill, outputs dashboard.html, and runs daily at 6 AM." On a local workspace, start the pipeline yourself with **Run now**.
+In Qualia Cloud, ask: "Make a routine called Discover that follows the discover skill, outputs dashboard.html, and runs daily at 6 AM." On a local workspace, start the routine yourself with **Run now**.

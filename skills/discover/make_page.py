@@ -10,6 +10,7 @@ def check(night):
         assert r["after"] == r["before"] + r["fixed"] - r["broke"], f"{name}: before, after, fixed and broke disagree"
         assert 0 <= r["broke"] <= r["before"] <= total and 0 <= r["fixed"] <= total - r["before"], f"{name}: impossible counts"
         assert r["paper"]["url"].startswith("https://"), f"{name}: the paper needs an https link"
+        if "apply" in r: assert 0 < len(r["idea"]) <= 24 and "\n" not in r["idea"] and len(r["apply"]) <= 16000, f"{name}: Qualia allows 24 characters for an idea title and 16,000 for its text"
 
 def make(night):
     check(night)

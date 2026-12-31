@@ -40,7 +40,7 @@ class Discover(unittest.TestCase):
             self.assertEqual(sum(r["bm25"] <= 5 < r[name] for r in rows), got["broke"])
 
     def test_bad_numbers_and_links_are_refused(self):
-        for key, value in (("after", 9999), ("paper", {"title": "x", "url": "javascript:alert(1)"})):
+        for key, value in (("after", 9999), ("idea", "x" * 25), ("paper", {"title": "x", "url": "javascript:alert(1)"})):
             bad = copy.deepcopy(night); bad["results"][0][key] = value
             with self.assertRaises(AssertionError): mp.make(bad)
 

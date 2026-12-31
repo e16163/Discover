@@ -8,9 +8,9 @@ While you sleep, Discover finds new papers that might fix what your project is s
 
 ## Use it
 
-1. Add the `skills` folder in Qualia, following the [skills guide](https://docs.quadrillion.ai/skills).
-2. In your project, ask Qualia to "run the discover skill".
-3. To run it nightly, ask Qualia to make a daily pipeline that follows the discover skill. Schedules need Qualia Cloud. On a local workspace, press **Run now**.
+1. In Qualia, ask: "Copy the skills/discover folder from https://github.com/e16163/Discover into this workspace. Then create a personal skill named discover from its SKILL.md."
+2. In your project, type `/discover`.
+3. To run it nightly, ask Qualia to make a daily routine that follows the discover skill. Schedules need Qualia Cloud. On a local workspace, press **Run now**.
 
 Each run writes one `dashboard.html`, which you open from Files. The [skill](skills/discover/SKILL.md) is the whole procedure, and you can read or edit it.
 
@@ -53,7 +53,7 @@ The scripts run the models on an Apple GPU. Change `mps` to `cuda` or `cpu` else
 - SPECTER3 and CRVE were both developed partly on SciFact's standard test questions. The example avoids those questions, but the papers being searched are the same.
 - Merging the two searches follows SciRet, which used a different model.
 - One night on one dataset doesn't show how often Discover will find something useful.
-- The page's button copies a request to paste into Qualia chat. It doesn't change your project by itself.
+- Inside Qualia, the page's button adds the winning fix to your Ideas. Anywhere else, it copies the request.
 
 Run the tests with `python -m unittest`.
 
