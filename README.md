@@ -1,8 +1,8 @@
 # Discover for Qualia
 
-[![Discover for Qualia. Find the papers your search missed.](Discover-Cover.png)](https://e16163.github.io/Discover/Discover-Review.mp4?v=30)
+[![Discover for Qualia. Compare experiments in Qualia.](Discover-Cover.png)](https://e16163.github.io/Discover/Discover-Review.mp4?v=workspace)
 
-[Open the interactive demo](https://e16163.github.io/Discover/) · [Watch the 30-second walkthrough](https://e16163.github.io/Discover/Discover-Review.mp4?v=30) · [Read the report](https://e16163.github.io/Discover/dashboard.html)
+[Open the interactive demo](https://e16163.github.io/Discover/) · [Watch the 30-second walkthrough](https://e16163.github.io/Discover/Discover-Review.mp4?v=workspace) · [Read the report](https://e16163.github.io/Discover/dashboard.html)
 
 Discover shows which searches a proposed fix rescues and which ones it breaks. Choose **See what changed**, then **Lost** to inspect the regressions. Switch methods to compare all three approaches.
 
