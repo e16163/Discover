@@ -9,9 +9,18 @@ night = json.loads((root / "example/night.json").read_text())
 result = json.loads((root / "example/result.json").read_text())
 
 class Discover(unittest.TestCase):
-    def test_committed_pages_match_a_fresh_build(self):
-        for name in ("index.html", "dashboard.html"):
-            self.assertEqual((root / name).read_text(encoding="utf-8"), mp.make(night), name)
+    def test_dashboard_matches_a_fresh_build(self):
+        self.assertEqual((root / "dashboard.html").read_text(encoding="utf-8"), mp.make(night))
+
+    def test_workspace_assets_and_featured_claim(self):
+        page = (root / "index.html").read_text(encoding="utf-8")
+        for name in ("workspace.js", "workspace.css"):
+            self.assertIn(name, page)
+            self.assertTrue((root / name).is_file())
+        rows = result["rows"]
+        self.assertEqual(len({row["id"] for row in rows}), 403)
+        featured = next(row for row in rows if row["id"] == "1310")
+        self.assertEqual((featured["bm25"], featured["merged"]), (107, 5))
 
     def test_page_numbers_come_from_the_scored_run(self):
         self.assertEqual(night["questions"], result["questions"])

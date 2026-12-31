@@ -1,10 +1,10 @@
 # Discover for Qualia
 
-Wake up to progress on your research.
+[Open the interactive demo](https://e16163.github.io/Discover/) · [Watch the 24-second walkthrough](https://e16163.github.io/Discover/Discover-Review.mp4) · [Read the report](https://e16163.github.io/Discover/dashboard.html)
 
-While you sleep, Discover finds new papers that might fix what your project is stuck on. It tests up to three of them and shows you what worked in the morning.
+Discover shows which searches a proposed fix rescues and which ones it breaks. Choose **See what changed**, then **Lost** to inspect the regressions. Switch methods to compare all three approaches.
 
-[See a real morning](https://e16163.github.io/Discover/)
+The workspace replays a saved SciFact experiment. It reads the individual ranks from `example/result.json` and checks the totals against `example/night.json`. The conversation is illustrative. To run it locally, serve this directory with `python3 -m http.server 8000` and open http://localhost:8000.
 
 ## Use it
 
@@ -41,7 +41,7 @@ cd example
 pip install numpy scipy scikit-learn torch sentence-transformers PyStemmer
 curl -LO https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip && unzip scifact.zip -d data
 python encode.py && python final.py crve && python final.py specter3
-rm result.json && python final.py score && python robust.py
+mv result.json result.original.json && python final.py score && python robust.py
 ```
 
 The scripts run the models on an Apple GPU. Change `mps` to `cuda` or `cpu` elsewhere.
@@ -58,3 +58,4 @@ The scripts run the models on an Apple GPU. Change `mps` to `cuda` or `cpu` else
 Run the tests with `python -m unittest`.
 
 Discover is an independent project and isn't made by Quadrillion. The fonts are [Inter](skills/discover/inter-LICENSE.txt) and [Newsreader](skills/discover/newsreader-LICENSE.txt), both under the SIL Open Font License.
+
