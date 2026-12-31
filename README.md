@@ -1,12 +1,14 @@
 # Discover for Qualia
 
-[![Discover for Qualia. Find the searches your update made worse.](Discover-Cover.png)](https://e16163.github.io/Discover/Discover-Review.mp4?v=explained)
+[![Discover for Qualia. New papers become experiments while you sleep.](Discover-Cover.png)](https://e16163.github.io/Discover/Discover-Review.mp4?v=overnight)
 
-[Open the interactive demo](https://e16163.github.io/Discover/) · [Watch the 30-second walkthrough](https://e16163.github.io/Discover/Discover-Review.mp4?v=explained) · [Read the report](https://e16163.github.io/Discover/dashboard.html)
+[Open the interactive demo](https://e16163.github.io/Discover/) · [Watch the 30-second walkthrough](https://e16163.github.io/Discover/Discover-Review.mp4?v=overnight) · [Read the report](https://e16163.github.io/Discover/dashboard.html)
 
-A search update can improve the average while burying papers people used to find. Discover compares each search before and after the change. In this run, a relevant paper entered the top five for 37 searches and fell out for three. The video illustrates the comparison. In the interactive demo, choose **See what changed**, then **Lost** to inspect the regressions. Switch methods to compare all three approaches.
+Give Qualia a research problem before bed. Discover looks for recent papers, selects up to three ideas worth testing on your project, and writes a morning report with the evidence for each one.
 
-The workspace replays a saved SciFact experiment. It reads the individual ranks from `example/result.json` and checks the totals against `example/night.json`. The conversation is illustrative. To run it locally, serve this directory with `python3 -m http.server 8000` and open http://localhost:8000.
+[Walk through one night](https://e16163.github.io/Discover/) or [inspect the individual searches](https://e16163.github.io/Discover/inspect.html). The demo replays an experiment run outside Qualia. The video illustrates the intended workflow. No live jobs run on this site.
+
+The comparison workspace replays a saved SciFact experiment. It reads the individual ranks from `example/result.json` and checks the totals against `example/night.json`. The conversation is illustrative. To run it locally, serve this directory with `python3 -m http.server 8000` and open http://localhost:8000.
 
 ## Use it
 

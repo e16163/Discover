@@ -1,110 +1,85 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Discover · SciFact</title>
-    <link rel="stylesheet" href="workspace.css" />
-    <script defer src="workspace.js"></script>
-  </head>
-  <body>
-    <header>
-      <span>Independent demo</span><strong>◫　SciFact paper search</strong
-      ><a href="https://github.com/e16163/Discover">GitHub ↗</a>
-    </header>
-    <main>
-      <aside>
-        <h2>Chats</h2>
-        <button id="home">
-          ◉　Discover<small>✓　Review search results</small>
-        </button>
-        <h2>Files</h2>
-        <div>⌄　scifact</div>
-        <a href="example/PLAN.md" target="_blank">Test plan ↗</a>
-        <a href="example/result.json" target="_blank">Results ↗</a>
-        <a href="dashboard.html" target="_blank">Morning report ↗</a>
-      </aside>
-      <section aria-label="Research conversation">
-        <strong>Qualia</strong>
-        <p class="question">
-          Can we find the papers our keyword search missed?
-        </p>
-        <p id="response">Opening the SciFact run…</p>
-        <p id="reason"></p>
-        <button id="review" class="primary" disabled>See what changed →</button>
-        <details>
-          <summary>How was this tested?</summary>
-          <p>
-            This is a replay of a saved experiment. The conversation illustrates
-            the workflow. The counts come from the recorded ranks.
-          </p>
-          <p>
-            A hit means a relevant paper appears in the first five results. Each
-            method ran on the same 403 claims. The results are specific to this
-            dataset.
-          </p>
-          <a href="https://github.com/e16163/Discover#limits" target="_blank"
-            >Study limits ↗</a
-          >
-        </details>
-      </section>
-      <article>
-        <nav>
-          <button id="results" aria-pressed="true">Files</button
-          ><button id="sources" aria-pressed="false">Knowledge</button>
-        </nav>
-        <div class="sheet">
-          <div class="tab">◇　Discover</div>
-          <div id="content">
-            <noscript
-              ><a href="README.md">Read the experiment summary</a></noscript
-            >
-            <p id="loading" role="status">Loading results…</p>
-            <div id="study" hidden>
-              <div class="row">
-                <strong class="purple">Discover</strong
-                ><span>SciFact · 403 claims</span>
-              </div>
-              <h1 id="headline"></h1>
-              <p id="explain"></p>
-              <div id="map" aria-hidden="true"></div>
-              <div id="legend" class="row"></div>
-              <div id="example" hidden>
-                <div class="row">
-                  <div id="filters"></div>
-                  <div>
-                    <button aria-label="Previous claim" id="prev">←</button
-                    ><span id="position"></span
-                    ><button aria-label="Next claim" id="next">→</button>
-                  </div>
-                </div>
-                <div aria-live="polite" class="case">
-                  <small id="caseId"></small>
-                  <p id="claim"></p>
-                  <div class="row">
-                    <span>First relevant paper</span><strong id="rank"></strong>
-                  </div>
-                </div>
-                <div class="row">
-                  <label
-                    >Compare
-                    <select id="method"></select></label
-                  ><button id="back">Baseline</button
-                  ><a href="dashboard.html" target="_blank">Full report ↗</a>
-                </div>
-              </div>
-              <button id="open" class="primary">See what changed →</button>
-            </div>
-            <div id="papers" hidden>
-              <h1>Methods</h1>
-              <p>
-                Each method was compared with keyword search on the same
-                questions.
-              </p>
-            </div>
-          </div>
-        </div>
-      </article>
-    </main>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Discover for Qualia · Overnight research</title>
+<style>
+@font-face{font-family:Inter;src:url(skills/discover/inter.woff2)}
+@font-face{font-family:Newsreader;src:url(skills/discover/newsreader.woff2)}
+*{box-sizing:border-box}
+body{font:16px/1.55 Inter,system-ui;color:#242328;background:#f8f8f9;margin:0}
+main,header{max-width:950px;margin:auto;padding:24px}
+header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+a{color:#684786;text-underline-offset:4px}
+header,small{font-size:14px;color:#615f69}
+h1,h2{font:normal clamp(36px,5vw,56px)/1.1 Newsreader,Georgia;letter-spacing:-.035em;margin:12px 0}
+h2{font-size:32px}
+nav{margin:32px 0 14px;justify-content:flex-start;gap:6px}
+a[aria-current],nav a:hover{background:#ede8f4;color:#5f3c80}
+nav a,footer a{padding:10px 16px;text-decoration:none;border-radius:9px;color:#504f57;font-weight:500}
+section{border:1px solid #dedee4;border-radius:16px;padding:clamp(18px,4vw,38px);background:white}
+footer,article{border-top:1px solid #e6e5e8;padding-top:18px;margin-top:18px}
+footer a:last-child{background:#242328;color:white}
+footer a:first-child{padding-left:0}
+article p{margin:5px 0}article strong{color:#654385}
+aside{margin:22px 0 0 auto;max-width:530px;background:#f3f3f5;border-radius:14px;padding:18px 22px}
+@media(max-width:600px){main,header{padding:14px}nav a{font-size:14px;padding:8px}footer{gap:6px}footer a{font-size:14px}}
+</style>
+</head>
+<body>
+<header><strong>Discover for Qualia</strong><a href="Discover-Review.mp4?v=overnight">Watch the 30-second demo</a></header>
+<main>
+<small>Independent demo · One night on the SciFact project</small>
+<h1>What could we try overnight?</h1>
+<p>Discover looks for recent papers that address a problem in your project. It tests up to three ideas on your data and shows you what worked by morning.</p>
+<nav aria-label="Replay stages">
+<a href="#project">Project</a><a href="#papers">Papers</a><a href="#tests">Tests</a><a href="#morning">Morning report</a>
+</nav>
+<section id="project">
+<small>10:48 PM</small>
+<h2>Where is the project stuck?</h2>
+<aside>Our search misses papers that use different words for the same idea. Can you test a few fixes overnight?</aside>
+<p><strong>Discover</strong></p>
+<p>In 96 of 403 searches, the right paper didn’t appear in the first five results. I’ll look for methods that could surface those papers and check whether we lose any results that already work.</p>
+<footer><a href="https://github.com/e16163/Discover/blob/main/skills/discover/SKILL.md">Read the skill</a><a href="#papers">See the three papers</a></footer>
+</section>
+<section id="papers" hidden>
+<small>12:00 AM</small><h2>Three ideas from recent papers</h2>
+<article><strong>Combine keyword and meaning matches</strong><p>Run your current search and SPECTER3, a model released this month that matches by meaning, then merge the two lists.</p><a href="https://arxiv.org/abs/2608.03860" target="_blank" rel="noopener">SciRet: A Compute-Aware Empirical Study of Retrieval and Reranking for Scientific RAG</a></article>
+<article><strong>Search by meaning alone</strong><p>Replace word search with SPECTER3. It finds almost as many papers, but loses more that word search already had right.</p><a href="https://arxiv.org/abs/2612.23488" target="_blank" rel="noopener">SPECTER3: Embeddings for Scientific Search and Patent Retrieval</a></article>
+<article><strong>Add related words</strong><p>Keep word search and add five terms from your own papers to each question. This is the smallest change to your current setup.</p><a href="https://doi.org/10.3390/make8120461" target="_blank" rel="noopener">CRVE: Low-Risk, LLM-Free Query Expansion for Lexical Retrieval from Stored Corpus Contexts</a></article>
+<footer><a href="#project">Project</a><a href="#tests">See how they were tested</a></footer>
+</section>
+<section id="tests" hidden>
+<small>2:15 AM</small><h2>One test for all three ideas</h2>
+<p>The experiment held back 403 questions while the methods were built. Each method then got one attempt on those same questions.</p>
+<article><strong>What counts as a success?</strong><p>A paper that supports or refutes the claim appears in the first five results. The original search succeeded 307 times.</p></article>
+<article><strong>What could go wrong?</strong><p>A higher total can hide a new problem. Discover also checks which searches stopped finding the right paper.</p></article>
+<footer><a href="example/PLAN.md">Read the test plan</a><a href="#morning">Open the morning report</a></footer>
+</section>
+<section id="morning" hidden>
+<small>8:00 AM</small><h2>Combining both methods worked best</h2>
+<p>The combined search found the right paper in the top five for 341 of 403 questions, up from 307. It kept 11 more of the original successes than searching by meaning alone.</p>
+<article><strong>Keywords and meaning · 341 of 403</strong><p>37 searches gained a relevant paper in the top five. 3 lost one.</p></article>
+<article><strong>Meaning alone · 339 of 403</strong><p>46 searches gained a relevant paper in the top five. 14 lost one.</p></article>
+<article><strong>Related words · 321 of 403</strong><p>17 searches gained a relevant paper in the top five. 3 lost one.</p></article>
+<footer><a href="inspect.html">Inspect individual searches</a><a href="dashboard.html">Open full report</a></footer>
+</section>
+<p><small>This replay uses saved results from a run outside Qualia. The times and chat are illustrative. <a href="https://github.com/e16163/Discover">Code and setup</a></small></p>
+</main>
+<script>
+function showStage() {
+  const links = Array.from(document.querySelectorAll('nav a'))
+  const active = links.find(link => link.hash === location.hash) || links[0]
+  for (const link of links) {
+    document.querySelector(link.hash).hidden = link !== active
+    if (link === active) link.setAttribute('aria-current','step')
+    else link.removeAttribute('aria-current')
+  }
+}
+window.addEventListener('hashchange',showStage)
+showStage()
+</script>
+</body>
 </html>

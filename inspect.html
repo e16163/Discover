@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Discover · SciFact</title>
+    <link rel="stylesheet" href="workspace.css" />
+    <script defer src="workspace.js"></script>
+  </head>
+  <body>
+    <header>
+      <span>Independent demo</span><strong>◫　SciFact paper search</strong
+      ><a href="https://github.com/e16163/Discover">GitHub ↗</a>
+    </header>
+    <main>
+      <aside>
+        <h2>Chats</h2>
+        <button id="home">
+          ◉　Discover<small>✓　Review search results</small>
+        </button>
+        <h2>Files</h2>
+        <div>⌄　scifact</div>
+        <a href="example/PLAN.md" target="_blank">Test plan ↗</a>
+        <a href="example/result.json" target="_blank">Results ↗</a>
+        <a href="dashboard.html" target="_blank">Morning report ↗</a>
+      </aside>
+      <section aria-label="Research conversation">
+        <strong>Qualia</strong>
+        <p class="question">
+          Can we find the papers our keyword search missed?
+        </p>
+        <p id="response">Opening the SciFact run…</p>
+        <p id="reason"></p>
+        <button id="review" class="primary" disabled>See what changed →</button>
+        <details>
+          <summary>How was this tested?</summary>
+          <p>
+            This is a replay of a saved experiment. The conversation illustrates
+            the workflow. The counts come from the recorded ranks.
+          </p>
+          <p>
+            A hit means a relevant paper appears in the first five results. Each
+            method ran on the same 403 claims. The results are specific to this
+            dataset.
+          </p>
+          <a href="https://github.com/e16163/Discover#limits" target="_blank"
+            >Study limits ↗</a
+          >
+        </details>
+      </section>
+      <article>
+        <nav>
+          <button id="results" aria-pressed="true">Files</button
+          ><button id="sources" aria-pressed="false">Knowledge</button>
+        </nav>
+        <div class="sheet">
+          <div class="tab">◇　Discover</div>
+          <div id="content">
+            <noscript
+              ><a href="README.md">Read the experiment summary</a></noscript
+            >
+            <p id="loading" role="status">Loading results…</p>
+            <div id="study" hidden>
+              <div class="row">
+                <strong class="purple">Discover</strong
+                ><span>SciFact · 403 claims</span>
+              </div>
+              <h1 id="headline"></h1>
+              <p id="explain"></p>
+              <div id="map" aria-hidden="true"></div>
+              <div id="legend" class="row"></div>
+              <div id="example" hidden>
+                <div class="row">
+                  <div id="filters"></div>
+                  <div>
+                    <button aria-label="Previous claim" id="prev">←</button
+                    ><span id="position"></span
+                    ><button aria-label="Next claim" id="next">→</button>
+                  </div>
+                </div>
+                <div aria-live="polite" class="case">
+                  <small id="caseId"></small>
+                  <p id="claim"></p>
+                  <div class="row">
+                    <span>First relevant paper</span><strong id="rank"></strong>
+                  </div>
+                </div>
+                <div class="row">
+                  <label
+                    >Compare
+                    <select id="method"></select></label
+                  ><button id="back">Baseline</button
+                  ><a href="dashboard.html" target="_blank">Full report ↗</a>
+                </div>
+              </div>
+              <button id="open" class="primary">See what changed →</button>
+            </div>
+            <div id="papers" hidden>
+              <h1>Methods</h1>
+              <p>
+                Each method was compared with keyword search on the same
+                questions.
+              </p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </main>
+  </body>
+</html>
