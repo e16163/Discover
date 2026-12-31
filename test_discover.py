@@ -65,8 +65,11 @@ class Discover(unittest.TestCase):
             folder = Path(tmp) / "project/discover"; (folder / "nights").mkdir(parents=True)
             for name, headline in (("2026-12-31", "Morning run"), ("2026-12-31-2", "Evening run")):
                 (folder / f"nights/{name}.json").write_text(json.dumps({**night, "headline": headline}), encoding="utf-8")
-            subprocess.run([sys.executable, root / "skills/discover/make_page.py", folder], check=True)
-            self.assertIn("<h1>Evening run</h1>", (folder / "dashboard.html").read_text(encoding="utf-8"))
+            for run in ("run-001", "run-002"): (Path(tmp) / "routines/discover" / run).mkdir(parents=True)
+            subprocess.run([sys.executable, root / "skills/discover/make_page.py", "project/discover"], check=True, cwd=tmp)
+            for page in (folder, Path(tmp) / "routines/discover/run-002"):
+                self.assertIn("<h1>Evening run</h1>", (page / "dashboard.html").read_text(encoding="utf-8"))
+            self.assertFalse((Path(tmp) / "routines/discover/run-001/dashboard.html").exists())
 
     def test_page_needs_nothing_from_the_network(self):
         page = mp.make([night], project="example")

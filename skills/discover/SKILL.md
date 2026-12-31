@@ -23,7 +23,7 @@ Everything lives in `discover/` inside the project folder. Leave the project's o
 6. **Build and check.** Use the paper's published settings. Debug on the open half only. If the paper reports a score you can reproduce, compare yours with it.
 7. **Score the sealed half once.** Run every fix after all of them are final. Count what each one fixed and what it broke. Don't change a fix after seeing its score. Always finish this step if at least one fix runs.
 8. **Remember.** Add every paper you tested or skipped to `history.json`, with one plain sentence on why.
-9. **Make the page.** Write the result file described below. Then run `python skills/discover/make_page.py PROJECT/discover`. If a routine gave this run its own folder, add that folder's `dashboard.html` to the end of the command, so the page also opens from the sidebar. If `skills/discover/` is missing from the workspace, copy it from https://github.com/e16163/Discover.
+9. **Make the page.** Write the result file described below. Then run `python skills/discover/make_page.py PROJECT/discover` from the workspace folder. It also updates the copy that opens from the sidebar. If `skills/discover/` is missing from the workspace, copy it from https://github.com/e16163/Discover.
 
 Every number on the page must come from a file this run wrote. Report fixes that failed. If nothing helped, make that the headline.
 

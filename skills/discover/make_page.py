@@ -1,6 +1,7 @@
 """Build the Discover page. Usage: python make_page.py PROJECT/discover [more places to write it]
 
-Reads nights/*.json (oldest first by name) and history.json from that folder and writes dashboard.html there."""
+Run it from the workspace folder. Reads nights/*.json (oldest first by name) and history.json, then writes dashboard.html
+there and in the newest routines/discover run, which is the copy the sidebar opens."""
 import base64, json, sys
 from html import escape as e
 from pathlib import Path
@@ -58,4 +59,5 @@ if __name__ == "__main__":
     nights = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(folder.glob("nights/*.json"), key=lambda p: p.stem)]
     papers = json.loads(history.read_text(encoding="utf-8"))["papers"] if history.exists() else []
     page = make(nights, papers, folder.parent.as_posix())
-    for place in [folder / "dashboard.html", *map(Path, sys.argv[2:])]: place.write_text(page, encoding="utf-8")
+    runs = sorted(p for p in Path("routines/discover").glob("*") if p.is_dir())
+    for place in [folder / "dashboard.html", *(run / "dashboard.html" for run in runs[-1:]), *map(Path, sys.argv[2:])]: place.write_text(page, encoding="utf-8")
