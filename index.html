@@ -48,12 +48,26 @@ nav .label {margin:0 auto 0 0}
 section > button {height:36px;padding:0 14px}
 .label + h2 {margin-top:12px}
 @media(max-width:600px){nav .label{width:100%}}
+#routes{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+#routes svg{width:200px;height:304px;margin:auto}
+#choices{flex:1;min-width:238px}
+#choices button{display:flex;justify-content:space-between;align-items:center;width:100%;background:transparent;color:inherit;margin:3px 0;height:46px;gap:6px}
+#choices button[aria-pressed=true]{background:#eeeaf6;color:#503a79}
+#choices button:hover{text-decoration:underline}
+#choices p{min-height:68px}
 </style>
 </head>
 <body>
 <main>
-<nav><span class="label">Discover for Qualia</span><a href="Discover-Review.mp4?v=morning">Watch the 30-second demo</a><a href="https://github.com/e16163/Discover#use-it">Set up in Qualia</a></nav>
-<section class="intro"><h1><label for="problem">What are you stuck on?</label></h1><p>Each night, Discover looks for recent papers and tests up to three ideas on your project. In the morning, you can see what worked and decide what to try.</p><textarea id="problem" rows="3" placeholder="My search misses papers that use different words for the same thing"></textarea><button id="start" data-idea="Discover run" data-project=".">Find and test fixes</button><p class="quiet" role="status"></p><p class="quiet" id="hint">On this page, buttons copy instructions to paste into Qualia. Experiments run in your workspace.</p></section>
+<nav><span class="label">Discover for Qualia</span><a href="Discover-Review.mp4?v=routes">Watch the 30-second demo</a><a href="https://github.com/e16163/Discover#use-it">Set up in Qualia</a></nav>
+<section class="intro"><h1><label for="problem">What are you stuck on?</label></h1><p>Each night, Discover looks for recent papers and tests up to three ideas on your project. In the morning, you can see what worked and decide what to try.</p><textarea id="problem" rows="3" placeholder="Describe a problem in your project, like a delivery route that takes too long."></textarea><button id="start" data-idea="Discover run" data-project=".">Find and test fixes</button><p class="quiet" role="status"></p><p class="quiet" id="hint">On this page, buttons copy instructions to paste into Qualia. Experiments run in your workspace.</p></section>
+<section><p class="label">Historical replay · Traveling salesman problem</p>
+<h2>Can you shorten a trip through 14 cities?</h2>
+<p>Start in city 1, visit every other city once and return home. Always going to the nearest unvisited city takes 4,048 km. Pick a method to see how it changes the route.</p>
+<div id="routes"><svg viewBox="-18 -18 306 586" role="img" aria-label="Round trip through 14 cities"><polyline fill="none" stroke="#9478bb" stroke-width="5" stroke-linejoin="round"/></svg>
+<div id="choices"><button aria-pressed="true">Nearest neighbor <b>4,048 km</b></button><button>Cheapest insertion <b>3,588 km</b></button><button>2-opt <b>3,371 km</b></button><button>Farthest insertion <b>3,323 km</b></button><p class="quiet" aria-live="polite"></p></div></div>
+<p>Planning around distant cities first saved 725 km. An exact calculation confirmed that no shorter tour exists for this example.</p>
+<p class="quiet">This replay uses classic papers from <a href="https://doi.org/10.1287/opre.6.6.791">1958</a> and <a href="https://doi.org/10.1137/0206041">1977</a>. The nightly routine searches the last six months. <a href="https://github.com/e16163/Discover/blob/main/routes.py">Reproduce the results</a></p></section>
 <section><p class="label">Example morning report · SciFact</p><h2>Combining keywords and meaning worked best</h2><p>With keyword search, the right paper appeared in the top five for 307 of 403 questions. Adding a search by meaning raised that to 341.</p><p class="quiet">Saved results from a run outside Qualia. <a href="inspect.html">Explore the individual searches</a></p></section>
 <section><h2>Combine word search with a science model</h2><p>Run your current search and SPECTER3, a model that matches by meaning, then merge the two lists.</p><dl><div><dt>Before</dt><dd>307</dd></div><div><dt>After</dt><dd>341</dd></div><div><dt>Fixed</dt><dd>37</dd></div><div><dt>Broke</dt><dd>3</dd></div></dl><p>For the claim “Traditional reviews are biased in their interpretations”, the right paper moved from 107th to 5th.</p><p class="quiet">Recommended. It has the best total and broke only 3. Paper: <a href="https://arxiv.org/abs/2608.03860" target="_blank" rel="noopener">SciRet: A Compute-Aware Empirical Study of Retrieval and Reranking for Scientific RAG</a></p><button data-idea="Merge SPECTER3 with BM25" data-ask="Add a second search to this project. Embed every document with allenai/specter3-base, formatted as &quot;Title: &lt;title&gt;\n\nAbstract: &lt;abstract&gt;&quot;. Embed each question with the prompt &quot;Instruct: Given a scientific claim, find scientific papers using their title and abstract that support or refute it.\nQuery: &quot;. Merge its ranking with the current BM25 ranking by reciprocal rank fusion with k = 60. Keep the current search as the default until you have compared both on this project&#x27;s own questions, and show me which questions got better and which got worse.">Try this fix</button><p class="quiet" role="status"></p></section>
 <section><h2>Use the science model alone</h2><p>Replace word search with SPECTER3. It finds almost as many papers, but loses more that word search already had right.</p><dl><div><dt>Before</dt><dd>307</dd></div><div><dt>After</dt><dd>339</dd></div><div><dt>Fixed</dt><dd>46</dd></div><div><dt>Broke</dt><dd>14</dd></div></dl><p class="quiet">Clear gain. Paper: <a href="https://arxiv.org/abs/2612.23488" target="_blank" rel="noopener">SPECTER3: Embeddings for Scientific Search and Patent Retrieval</a></p></section>
@@ -61,6 +75,34 @@ section > button {height:36px;padding:0 14px}
 
 <section><details><summary>How this was tested</summary><ul><li>These are real results from the public SciFact dataset. The 403 questions were locked away while the fixes were built, then scored once.</li></ul></details></section></main>
 <script>
+const routes = {"points": [[96.16666666666666, 16.78333333333333], [94.73333333333333, 16.78333333333333], [92.9, 20.15], [93.61666666666667, 22.650000000000002], [97.39999999999999, 25.383333333333333], [96.08333333333333, 22.0], [97.03333333333333, 20.78333333333333], [96.48333333333335, 17.333333333333332], [97.63333333333333, 16.5], [98.2, 14.083333333333334], [97.63333333333333, 16.883333333333336], [95.98333333333333, 21.866666666666667], [97.21666666666665, 19.683333333333334], [94.91666666666666, 20.15]], "paths": [[0, 7, 10, 8, 9, 1, 13, 2, 3, 11, 5, 6, 12, 4], [0, 9, 8, 10, 12, 6, 5, 11, 4, 3, 13, 2, 7, 1], [0, 1, 13, 2, 3, 4, 5, 11, 6, 12, 7, 10, 8, 9], [0, 7, 12, 6, 11, 5, 4, 3, 2, 13, 1, 9, 8, 10]], "km": [4048, 3588, 3323, 3371]};
+const plot = document.querySelector("#routes svg");
+const points = routes.points.map(([lon,lat]) => [(lon-92.9)*48,(25.39-lat)*48]);
+points.forEach(([x,y],i)=>{
+  const dot = document.createElementNS("http://www.w3.org/2000/svg","circle");
+  dot.setAttribute("cx",x);
+  dot.setAttribute("cy",y);
+  dot.setAttribute("r",i ? 7 : 12);
+  dot.setAttribute("fill","#796099");
+  dot.setAttribute("stroke","white");
+  dot.setAttribute("stroke-width",2);
+  plot.appendChild(dot);
+});
+const choices = [...document.querySelectorAll("#choices button")];
+const explanations = [
+  "Start with the closest city each time. That leaves a long trip back home.",
+  "Add the stop that costs the fewest extra kilometers. This saves 460 km.",
+  "Cut two legs and reconnect the route when that makes it shorter. Repeat to save 677 km.",
+  "Add the city farthest from the route wherever it adds the least distance. This saves 725 km."
+];
+function showRoute(i) {
+  choices.forEach((button,j)=>button.setAttribute("aria-pressed",String(i===j)));
+  plot.querySelector("polyline").setAttribute("points",[...routes.paths[i],0].map(j=>points[j].join(",")).join(" "));
+  document.querySelector("#choices p").textContent = explanations[i];
+}
+choices.forEach((button,i)=>button.onclick=()=>showRoute(i));
+showRoute(0);
+
 // The page is plain HTML, so it can be read before Qualia lets this script run. Only the buttons need it.
 const problem = document.getElementById("problem");
 const buttons = [...document.querySelectorAll("button[data-idea]")];

@@ -4,9 +4,9 @@ Wake up to progress on your research.
 
 While you sleep, Discover finds new papers that might fix what your project is stuck on. It tests up to three of them and shows you what worked in the morning.
 
-[Watch the 30-second demo](https://e16163.github.io/Discover/Discover-Review.mp4?v=morning) · [Open Discover](https://e16163.github.io/Discover/?v=morning) · [Inspect the searches](https://e16163.github.io/Discover/inspect.html)
+[Watch the 30-second demo](https://e16163.github.io/Discover/Discover-Review.mp4?v=routes) · [Open Discover](https://e16163.github.io/Discover/?v=routes) · [Inspect the searches](https://e16163.github.io/Discover/inspect.html)
 
-The video illustrates the Qualia workflow using saved SciFact results. The public page copies prompts for your workspace. It does not run experiments in the browser.
+The video replays the traveling salesman problem with two classic papers. Run `python3 routes.py` to reproduce all four routes and verify the optimum independently. The three alternatives use the same 14 cities from TSPLIB. This historical illustration was run locally. The actual nightly skill looks for recent papers and uses held-out examples, as shown in the SciFact report. The public page copies prompts for your workspace. It does not run experiments in the browser.
 
 ## Use it
 
