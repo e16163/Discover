@@ -5,7 +5,9 @@ description: Find new papers that might fix what this project is stuck on, test 
 
 # Discover
 
-Run these steps without stopping to ask questions. Work in a new folder, `discover/YYYY-MM-DD/`. Leave the project's own files alone.
+Run these steps without stopping to ask questions. Work in the routine's run folder, or in `discover/YYYY-MM-DD/` if there isn't one. Leave the project's own files alone.
+
+Two files carry over between nights: `discover/split.json` and `discover/history.json`, inside the project folder. Always read and write them there, even when a routine gives this run its own folder. If they reset, old papers get tested again and the win rule stops being true.
 
 1. **Find one problem.** Read the project's recent results, Knowledge and failed ideas. Pick one failure you can count, such as "the right paper is missing from the top five on 90 of 403 questions". If nothing can be counted, say so and stop.
 2. **Split the examples.** If `discover/split.json` exists, reuse it. Otherwise put half the examples in an open half and seal the rest. Keep near-duplicates in the same half. Look at failures only in the open half.
@@ -15,7 +17,7 @@ Run these steps without stopping to ask questions. Work in a new folder, `discov
 6. **Build and check.** Use the paper's published settings. Debug on the open half only. If the paper reports a score you can reproduce, compare yours with it.
 7. **Score the sealed half once.** Run every fix after all of them are final. Count what each one fixed and what it broke. Don't change a fix after seeing its score.
 8. **Make the page.** Write `night.json`, then run `python make_page.py night.json dashboard.html` using the script in this skill's folder. If the skill has no folder, use `skills/discover/` in the workspace. If that's missing too, copy it from https://github.com/e16163/Discover. Open `dashboard.html` for the user.
-9. **Remember.** Add every paper you tested or rejected to `discover/history.json` with one line on why.
+9. **Remember.** Add every paper you tested or rejected to `discover/history.json` with one line on why. Say which ones were scored on the sealed half, so the next night can count them.
 
 Every number on the page must come from a file this run wrote. Report fixes that failed. If nothing helped, make that the headline.
 
@@ -39,7 +41,7 @@ Every number on the page must come from a file this run wrote. Report fixes that
       "apply": "Only for the one fix you recommend, and only if it won. Full instructions for an agent. The page's button turns this into a Qualia idea"
     }
   ],
-  "notes": ["How it was tested, and anything that limits the result"]
+  "notes": ["Up to four short notes, one or two sentences each. How it was tested, and what limits the result"]
 }
 ```
 

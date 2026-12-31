@@ -37,73 +37,47 @@ textarea { display: block; width: 100%; height: 120px; margin-top: 12px; padding
 </style>
 </head>
 <body>
-<main></main>
-<script type="application/json" id="night">{"date": "December 31, 2026", "headline": "Your search missed the right paper on 96 questions. A new method fixed 37 of them.", "stuck": "This project searches 5,183 science abstracts for the paper that supports or refutes a claim. It matches words, so it misses papers that say the same thing differently. On 403 questions, the right paper was outside the top five 96 times.", "questions": 403, "results": [{"fix": "merged", "title": "Combine word search with a science model", "summary": "Run your current search and SPECTER3, a model released this month that matches by meaning, then merge the two lists.", "before": 307, "after": 341, "fixed": 37, "broke": 3, "example": "For the claim “Traditional reviews are biased in their interpretations”, the right paper moved from 107th to 5th.", "verdict": "Recommended. It has the best total and broke only 3.", "paper": {"title": "SciRet: A Compute-Aware Empirical Study of Retrieval and Reranking for Scientific RAG", "url": "https://arxiv.org/abs/2608.03860"}, "idea": "Merge SPECTER3 with BM25", "apply": "Add a second search to this project. Embed every document with allenai/specter3-base, formatted as \"Title: \u003ctitle>\\n\\nAbstract: \u003cabstract>\". Embed each question with the prompt \"Instruct: Given a scientific claim, find scientific papers using their title and abstract that support or refute it.\\nQuery: \". Merge its ranking with the current BM25 ranking by reciprocal rank fusion with k = 60. Keep the current search as the default until you have compared both on this project's own questions, and show me which questions got better and which got worse."}, {"fix": "specter3", "title": "Use the science model alone", "summary": "Replace word search with SPECTER3. It finds almost as many papers, but loses more that word search already had right.", "before": 307, "after": 339, "fixed": 46, "broke": 14, "verdict": "Clear gain.", "paper": {"title": "SPECTER3: Embeddings for Scientific Search and Patent Retrieval", "url": "https://arxiv.org/abs/2612.23488"}}, {"fix": "crve", "title": "Add related words to each question", "summary": "Keep word search and add five terms from your own papers to each question. This is the smallest change to your current setup.", "before": 307, "after": 321, "fixed": 17, "broke": 3, "verdict": "Clear gain, but smaller.", "paper": {"title": "CRVE: Low-Risk, LLM-Free Query Expansion for Lexical Retrieval from Stored Corpus Contexts", "url": "https://doi.org/10.3390/make8120461"}}], "notes": ["These are real results from the public SciFact dataset. The 403 questions were locked away while the fixes were built, then scored once."]}</script>
+<main><p class="date">Discover · December 31, 2026</p><h1>Your search missed the right paper on 96 questions. A new method fixed 37 of them.</h1><p>This project searches 5,183 science abstracts for the paper that supports or refutes a claim. It matches words, so it misses papers that say the same thing differently. On 403 questions, the right paper was outside the top five 96 times.</p>
+<section><h2>Combine word search with a science model</h2><p>Run your current search and SPECTER3, a model released this month that matches by meaning, then merge the two lists.</p><dl><div><dt>Before</dt><dd>307</dd></div><div><dt>After</dt><dd>341</dd></div><div><dt>Fixed</dt><dd>37</dd></div><div><dt>Broke</dt><dd>3</dd></div></dl><p>For the claim “Traditional reviews are biased in their interpretations”, the right paper moved from 107th to 5th.</p><p class="quiet">Recommended. It has the best total and broke only 3. Paper: <a href="https://arxiv.org/abs/2608.03860" target="_blank" rel="noopener">SciRet: A Compute-Aware Empirical Study of Retrieval and Reranking for Scientific RAG</a></p><button data-idea="Merge SPECTER3 with BM25" data-apply="Add a second search to this project. Embed every document with allenai/specter3-base, formatted as &quot;Title: &lt;title&gt;\n\nAbstract: &lt;abstract&gt;&quot;. Embed each question with the prompt &quot;Instruct: Given a scientific claim, find scientific papers using their title and abstract that support or refute it.\nQuery: &quot;. Merge its ranking with the current BM25 ranking by reciprocal rank fusion with k = 60. Keep the current search as the default until you have compared both on this project&#x27;s own questions, and show me which questions got better and which got worse.">Copy request for Qualia</button><div class="quiet" role="status"></div></section>
+<section><h2>Use the science model alone</h2><p>Replace word search with SPECTER3. It finds almost as many papers, but loses more that word search already had right.</p><dl><div><dt>Before</dt><dd>307</dd></div><div><dt>After</dt><dd>339</dd></div><div><dt>Fixed</dt><dd>46</dd></div><div><dt>Broke</dt><dd>14</dd></div></dl><p class="quiet">Clear gain. Paper: <a href="https://arxiv.org/abs/2612.23488" target="_blank" rel="noopener">SPECTER3: Embeddings for Scientific Search and Patent Retrieval</a></p></section>
+<section><h2>Add related words to each question</h2><p>Keep word search and add five terms from your own papers to each question. This is the smallest change to your current setup.</p><dl><div><dt>Before</dt><dd>307</dd></div><div><dt>After</dt><dd>321</dd></div><div><dt>Fixed</dt><dd>17</dd></div><div><dt>Broke</dt><dd>3</dd></div></dl><p class="quiet">Clear gain, but smaller. Paper: <a href="https://doi.org/10.3390/make8120461" target="_blank" rel="noopener">CRVE: Low-Risk, LLM-Free Query Expansion for Lexical Retrieval from Stored Corpus Contexts</a></p></section>
+<section><p class="quiet">These are real results from the public SciFact dataset. The 403 questions were locked away while the fixes were built, then scored once.</p></section></main>
 <script>
-const night = JSON.parse(document.getElementById("night").textContent);
-const main = document.querySelector("main");
-function add(parent, tag, text, cls) {
-  const node = document.createElement(tag);
-  if (text != null) node.textContent = text;
-  if (cls) node.className = cls;
-  return parent.appendChild(node);
-}
-add(main, "p", "Discover · " + night.date, "date");
-add(main, "h1", night.headline);
-add(main, "p", night.stuck);
-async function show() {
-await window.qualia?.ready;
-for (const r of night.results) {
-  const box = add(main, "section");
-  add(box, "h2", r.title);
-  add(box, "p", r.summary);
-  const stats = add(box, "dl");
-  for (const [label, value] of [["Before", r.before], ["After", r.after], ["Fixed", r.fixed], ["Broke", r.broke]]) {
-    const cell = add(stats, "div");
-    add(cell, "dt", label);
-    add(cell, "dd", value);
-  }
-  if (r.example) add(box, "p", r.example);
-  const source = add(box, "p", r.verdict + " Paper: ", "quiet");
-  const link = add(source, "a", r.paper.title);
-  link.href = r.paper.url;
-  link.target = "_blank";
-  link.rel = "noopener";
-  if (r.apply) {
-    const inQualia = window.qualia?.viewer?.canWrite;
-    const button = add(box, "button", inQualia ? "Add to Ideas" : "Copy request for Qualia");
-    const status = add(box, "p", null, "quiet");
-    status.setAttribute("role", "status");
-    button.onclick = async () => {
-      if (inQualia) {
-        button.disabled = true;
-        try {
-          await window.qualia.ideas.create({ title: r.idea, objective: r.apply });
-          button.textContent = "Added to Ideas";
-        } catch (error) {
-          button.disabled = false;
-          status.textContent = "Qualia couldn't add it: " + error.message;
-        }
-        return;
-      }
+// The report is plain HTML so it can be read before Qualia is allowed to run this script. Only the button needs it.
+for (const button of document.querySelectorAll("button")) {
+  const { idea, apply } = button.dataset;
+  const status = button.nextElementSibling;
+  let inQualia = false;
+  window.qualia?.ready.then(() => {
+    inQualia = window.qualia.viewer.canWrite;
+    if (inQualia) button.textContent = "Add to Ideas";
+  });
+  button.onclick = async () => {
+    if (inQualia) {
+      button.disabled = true;
       try {
-        await navigator.clipboard.writeText(r.apply);
-        button.textContent = "Copied. Paste it into Qualia chat";
-      } catch {
-        if (box.querySelector("textarea")) return;
-        const area = add(box, "textarea");
-        area.readOnly = true;
-        area.value = r.apply;
-        area.setAttribute("aria-label", "Request to paste into Qualia chat");
-        area.select();
+        await window.qualia.ideas.create({ title: idea, objective: apply });
+        button.textContent = "Added to Ideas";
+        status.textContent = "";
+      } catch (error) {
+        button.disabled = false;
+        status.textContent = "Qualia couldn't add it: " + error.message;
       }
-    };
-  }
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(apply);
+      button.textContent = "Copied. Paste it into Qualia chat";
+    } catch {
+      if (status.querySelector("textarea")) return;
+      const area = status.appendChild(document.createElement("textarea"));
+      area.readOnly = true;
+      area.value = apply;
+      area.setAttribute("aria-label", "Request to paste into Qualia chat");
+      area.select();
+    }
+  };
 }
-const foot = add(main, "section");
-for (const line of night.notes) add(foot, "p", line, "quiet");
-}
-show();
 </script>
 </body>
 </html>

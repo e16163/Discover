@@ -37,73 +37,43 @@ textarea { display: block; width: 100%; height: 120px; margin-top: 12px; padding
 </style>
 </head>
 <body>
-<main></main>
-<script type="application/json" id="night">{}</script>
+<main>{}</main>
 <script>
-const night = JSON.parse(document.getElementById("night").textContent);
-const main = document.querySelector("main");
-function add(parent, tag, text, cls) {
-  const node = document.createElement(tag);
-  if (text != null) node.textContent = text;
-  if (cls) node.className = cls;
-  return parent.appendChild(node);
-}
-add(main, "p", "Discover · " + night.date, "date");
-add(main, "h1", night.headline);
-add(main, "p", night.stuck);
-async function show() {
-await window.qualia?.ready;
-for (const r of night.results) {
-  const box = add(main, "section");
-  add(box, "h2", r.title);
-  add(box, "p", r.summary);
-  const stats = add(box, "dl");
-  for (const [label, value] of [["Before", r.before], ["After", r.after], ["Fixed", r.fixed], ["Broke", r.broke]]) {
-    const cell = add(stats, "div");
-    add(cell, "dt", label);
-    add(cell, "dd", value);
-  }
-  if (r.example) add(box, "p", r.example);
-  const source = add(box, "p", r.verdict + " Paper: ", "quiet");
-  const link = add(source, "a", r.paper.title);
-  link.href = r.paper.url;
-  link.target = "_blank";
-  link.rel = "noopener";
-  if (r.apply) {
-    const inQualia = window.qualia?.viewer?.canWrite;
-    const button = add(box, "button", inQualia ? "Add to Ideas" : "Copy request for Qualia");
-    const status = add(box, "p", null, "quiet");
-    status.setAttribute("role", "status");
-    button.onclick = async () => {
-      if (inQualia) {
-        button.disabled = true;
-        try {
-          await window.qualia.ideas.create({ title: r.idea, objective: r.apply });
-          button.textContent = "Added to Ideas";
-        } catch (error) {
-          button.disabled = false;
-          status.textContent = "Qualia couldn't add it: " + error.message;
-        }
-        return;
-      }
+// The report is plain HTML so it can be read before Qualia is allowed to run this script. Only the button needs it.
+for (const button of document.querySelectorAll("button")) {
+  const { idea, apply } = button.dataset;
+  const status = button.nextElementSibling;
+  let inQualia = false;
+  window.qualia?.ready.then(() => {
+    inQualia = window.qualia.viewer.canWrite;
+    if (inQualia) button.textContent = "Add to Ideas";
+  });
+  button.onclick = async () => {
+    if (inQualia) {
+      button.disabled = true;
       try {
-        await navigator.clipboard.writeText(r.apply);
-        button.textContent = "Copied. Paste it into Qualia chat";
-      } catch {
-        if (box.querySelector("textarea")) return;
-        const area = add(box, "textarea");
-        area.readOnly = true;
-        area.value = r.apply;
-        area.setAttribute("aria-label", "Request to paste into Qualia chat");
-        area.select();
+        await window.qualia.ideas.create({ title: idea, objective: apply });
+        button.textContent = "Added to Ideas";
+        status.textContent = "";
+      } catch (error) {
+        button.disabled = false;
+        status.textContent = "Qualia couldn't add it: " + error.message;
       }
-    };
-  }
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(apply);
+      button.textContent = "Copied. Paste it into Qualia chat";
+    } catch {
+      if (status.querySelector("textarea")) return;
+      const area = status.appendChild(document.createElement("textarea"));
+      area.readOnly = true;
+      area.value = apply;
+      area.setAttribute("aria-label", "Request to paste into Qualia chat");
+      area.select();
+    }
+  };
 }
-const foot = add(main, "section");
-for (const line of night.notes) add(foot, "p", line, "quiet");
-}
-show();
 </script>
 </body>
 </html>

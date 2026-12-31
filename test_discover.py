@@ -44,9 +44,14 @@ class Discover(unittest.TestCase):
             bad = copy.deepcopy(night); bad["results"][0][key] = value
             with self.assertRaises(AssertionError): mp.make(bad)
 
-    def test_paper_text_cannot_break_out_of_the_data_block(self):
-        bad = copy.deepcopy(night); bad["results"][0]["title"] = "</script><script>alert(1)</script>"
-        self.assertNotIn("<script>alert(1)", mp.make(bad))
+    def test_paper_text_cannot_become_markup(self):
+        for key, value in (("title", "<script>alert(1)</script>"), ("apply", '"><script>alert(1)</script>')):
+            bad = copy.deepcopy(night); bad["results"][0][key] = value
+            self.assertNotIn("<script>alert(1)", mp.make(bad))
+
+    def test_report_reads_without_scripts(self):
+        body = mp.make(night).split("<script>")[0]
+        for text in (night["headline"], "341", night["results"][2]["title"]): self.assertIn(text, body)
 
     def test_page_needs_nothing_from_the_network(self):
         page = mp.make(night)
